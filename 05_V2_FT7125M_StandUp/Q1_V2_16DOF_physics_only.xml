@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="Q1 V2 16DOF Diagnostic (4x FT7125M + 10x MG996R + 2x ankle_roll)">
+  <compiler angle="radian" meshdir="../sim_meshes" autolimits="true" />
+  <option timestep="0.002" integrator="implicitfast" iterations="60" cone="elliptic" gravity="0 0 -9.81" />
+  <default>
+    <joint damping=".055" armature=".00025" frictionloss=".009" />
+    <default class="shell">
+      <geom type="mesh" mass="0" contype="0" conaffinity="0" group="1" />
+    </default>
+    <default class="collision">
+      <geom mass="0" contype="2" conaffinity="3" group="3" friction=".8 .008 .0002" condim="4" rgba=".30 .58 .76 .45" />
+    </default>
+  </default>
+  <visual>
+    <global azimuth="138" elevation="-17" />
+    <headlight ambient=".45 .45 .45" diffuse=".64 .64 .64" specular=".13 .13 .13" />
+    <map znear="0.002" zfar="45" />
+  </visual>
+  <asset>
+    <texture name="floor_grid" type="2d" builtin="checker" width="128" height="128" rgb1=".18 .23 .26" rgb2=".25 .31 .35" />
+    <material name="ground_material" texture="floor_grid" texrepeat="8 8" texuniform="true" reflectance=".07" />
+    <material name="source_swatch_0" rgba="0.941176471 0.941176471 0.921568627 1" specular=".18" shininess=".14" />
+    <material name="source_swatch_1" rgba="0.443137255 0.474509804 0.525490196 1" specular=".18" shininess=".14" />
+    <material name="source_swatch_2" rgba="0.0784313725 0.0941176471 0.125490196 1" specular=".18" shininess=".14" />
+    <material name="source_swatch_3" rgba="0.678431373 0.788235294 1 1" specular=".18" shininess=".14" />
+    <material name="source_swatch_4" rgba="0.62745098 0.647058824 0.678431373 1" specular=".18" shininess=".14" />
+    <material name="source_swatch_5" rgba="0.333333333 0.349019608 0.376470588 1" specular=".18" shininess=".14" />
+    <material name="source_swatch_6" rgba="0.568627451 0.91372549 0.68627451 1" specular=".18" shininess=".14" />
+    <material name="source_swatch_7" rgba="0.568627451 0.780392157 1 1" specular=".18" shininess=".14" />
+    <material name="source_swatch_8" rgba="0.466666667 0.490196078 0.517647059 1" specular=".18" shininess=".14" />
+  </asset>
+  <worldbody>
+    <light name="key" pos="0 -1 2" dir="0 .4 -1" diffuse=".68 .68 .68" />
+    <geom name="ground" type="plane" size="0 0 .07" material="ground_material" contype="1" conaffinity="2" condim="4" friction=".95 .01 .0002" priority="1" />
+    <body name="base" pos="0 0 0.2742">
+      <freejoint name="root" />
+      <site name="base_imu" pos="0 0 .10" size=".005" rgba="0 0 0 0" />
+      <camera name="track" mode="trackcom" pos="1.0 -1.3 .36" xyaxes=".799 .601 0 -.171 .229 .958" />
+      <camera name="side" mode="trackcom" pos=".05 -1.42 .18" xyaxes="1 0 0 0 .2 1" />
+      <inertial pos="-0.00564570776 8.24875818e-06 0.134780463" mass="0.908942028" fullinertia="0.00374779658 0.00353882583 0.000897254618 2.26104189e-07 4.95163824e-05 4.90519219e-08" />
+      <geom class="collision" name="base_pelvis_collision" type="box" pos="0 0 0.0282" size="0.029 0.04 0.028" friction="1.0 0.01 0.0005" />
+      <geom class="collision" name="base_torso_collision" type="box" pos="-0.007 0 0.1512" size="0.043 0.047 0.059" friction="1.0 0.01 0.0005" />
+      <geom class="collision" name="base_head_collision" type="ellipsoid" pos="0.005 0 0.2692" size="0.033 0.027 0.044" friction="1.0 0.01 0.0005" />
+      <body name="L_hip_pitch" pos="0.0009975 0.0449926 0.0142144">
+        <joint name="L_hip_pitch" type="hinge" axis="0 0.939693 -0.34202" limited="true" range="-1.483530 1.483530" />
+        <inertial pos="-0.00211324257 0.013890281 -0.0288918965" mass="0.147707726" fullinertia="8.93652119e-05 9.09751621e-05 4.28001316e-05 -6.23190573e-07 -9.35779493e-07 2.24278377e-06" />
+        <geom class="collision" name="L_hip_pitch_body_collision" type="box" pos="2.5e-06 0.0140074 -0.0100144" size="0.018 0.018 0.024" friction="1.0 0.01 0.0005" />
+        <body name="L_hip_roll" pos="0 0.0152382 -0.0296764">
+          <joint name="L_hip_roll" type="hinge" axis="1 0 0" limited="true" range="-0.139626 0.349066" />
+          <inertial pos="-0.0026120357 0.00028445738 -0.0599615454" mass="0.242823241" fullinertia="0.000255377208 0.000254816677 7.65364715e-05 2.42180112e-08 -4.4728962e-06 1.97419601e-08" />
+          <geom class="collision" name="L_hip_roll_body_collision" type="capsule" fromto="-0.0019975 -3.08e-05 -0.018338 -0.0069975 -3.08e-05 -0.092338" size="0.021" friction="1.0 0.01 0.0005" />
+          <body name="L_knee_pitch" pos="-0.009975 0 -0.109892">
+            <joint name="L_knee_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.034907 2.129302" />
+            <inertial pos="0.00613024956 0.000514801157 -0.0572081356" mass="0.21403924" fullinertia="0.000222445073 0.000232203281 5.77278313e-05 2.8677667e-07 1.60111473e-06 -9.89569246e-07" />
+            <geom class="collision" name="L_knee_pitch_body_collision" type="capsule" fromto="0.0019775 -3.08e-05 -0.008446 0.0089775 -3.08e-05 -0.101446" size="0.019" friction="1.0 0.01 0.0005" />
+            <body name="L_ankle_pitch" pos="0.009985 0 -0.113043">
+              <joint name="L_ankle_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.872665 0.600393" />
+              <inertial pos="-0.00126920442 6.40788311e-05 -0.00706687369" mass="0.057779" fullinertia="6.87246715e-06 6.05649204e-06 6.38304426e-06 5.5669899e-08 -1.26286012e-07 2.21705308e-08" />
+              <geom class="collision" name="L_ankle_pitch_body_collision" type="box" pos="-0.0010075 -3.08e-05 -0.007403" size="0.013 0.014 0.012" friction="1.0 0.01 0.0005" />
+              <body name="L_ankle_roll" pos="-0.0045885 -1.08e-05 -0.0133">
+                <joint name="L_ankle_roll" type="hinge" axis="1 0 0" limited="true" range="-0.383972 0.383972" />
+                <inertial pos="0.0155715638 -0.000103741934 -0.0086712269" mass="0.150796841" fullinertia="3.5703582e-05 0.00015368985 0.000158536038 -8.71312916e-08 -1.63169906e-06 -4.54043968e-08" />
+                <geom class="collision" name="L_ankle_roll_sole_collision" type="box" pos="0.019581 0 -0.016103" size="0.052 0.0205 0.0055" priority="1" friction="1.0 0.01 0.0005" />
+                <site name="L_sole" type="box" pos="0.019581 0 -0.016103" size=".054 .0225 .008" rgba="0 0 0 0" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="L_shoulder_pitch" pos="-0.0056525 0.057746 0.202752">
+        <joint name="L_shoulder_pitch" type="hinge" axis="0 0.996195 0.087156" limited="true" range="-2.181662 0.959931" />
+        <inertial pos="0.00111384524 0.0114974057 0.00140876064" mass="0.0975857345" fullinertia="3.79611862e-05 2.33665759e-05 3.49932922e-05 1.55468789e-06 3.30859673e-07 -1.41130961e-06" />
+        <geom class="collision" name="L_shoulder_pitch_body_collision" type="box" pos="-4.75e-05 0.015254 0.001448" size="0.012 0.013 0.016" friction="1.0 0.01 0.0005" />
+        <body name="L_shoulder_roll" pos="0 0.023716 0.002075">
+          <joint name="L_shoulder_roll" type="hinge" axis="1 0 0" limited="true" range="0.052360 1.658063" />
+          <inertial pos="0.000643222058 -0.000393930195 -0.0307315108" mass="0.139405271" fullinertia="0.000148389552 0.000157630173 2.90155061e-05 1.19930163e-07 2.29067641e-06 -2.32757564e-06" />
+          <geom class="collision" name="L_shoulder_roll_body_collision" type="capsule" fromto="-0.0023475 3.8e-05 -0.011627 0.0006525 3.8e-05 -0.080627" size="0.016" friction="1.0 0.01 0.0005" />
+          <body name="L_elbow_pitch" pos="0.00665 0 -0.095893">
+            <joint name="L_elbow_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.949459 2.094395" />
+            <inertial pos="0.0582084401 -6.0574622e-05 -0.00546504179" mass="0.0839564942" fullinertia="1.66621792e-05 0.000118879187 0.000119740833 -4.65084763e-07 1.2758107e-06 4.49687943e-08" />
+            <geom class="collision" name="L_elbow_pitch_body_collision" type="capsule" fromto="0.0170025 3.8e-05 -0.003734 0.1170025 -0.001462 -0.007734" size="0.015" friction="1.0 0.01 0.0005" />
+          </body>
+        </body>
+      </body>
+      <body name="R_hip_pitch" pos="0.0009975 -0.0449926 0.0142144">
+        <joint name="R_hip_pitch" type="hinge" axis="0 -0.939693 -0.34202" limited="true" range="-1.483530 1.483530" />
+        <inertial pos="-0.00211324257 -0.0138902733 -0.0288918965" mass="0.147707726" fullinertia="8.93652345e-05 9.09751621e-05 4.28001542e-05 6.23187236e-07 -9.35779493e-07 -2.24279317e-06" />
+        <geom class="collision" name="R_hip_pitch_body_collision" type="box" pos="2.5e-06 -0.0140074 -0.0100144" size="0.018 0.018 0.024" friction="1.0 0.01 0.0005" />
+        <body name="R_hip_roll" pos="0 -0.0152382 -0.0296764">
+          <joint name="R_hip_roll" type="hinge" axis="1 0 0" limited="true" range="-0.349066 0.139626" />
+          <inertial pos="-0.0026120357 -0.000284369903 -0.0599615454" mass="0.242823241" fullinertia="0.000255376518 0.000254816677 7.65357815e-05 -2.4277498e-08 -4.4728962e-06 -1.9652635e-08" />
+          <geom class="collision" name="R_hip_roll_body_collision" type="capsule" fromto="-0.0019975 3.08e-05 -0.018338 -0.0069975 3.08e-05 -0.092338" size="0.021" friction="1.0 0.01 0.0005" />
+          <body name="R_knee_pitch" pos="-0.009975 0 -0.109892">
+            <joint name="R_knee_pitch" type="hinge" axis="0 -1 0" limited="true" range="-2.129302 0.034907" />
+            <inertial pos="0.00613024957 -0.000514800924 -0.0572081356" mass="0.21403924" fullinertia="0.000222445072 0.000232203281 5.77278303e-05 -2.86776698e-07 1.60111472e-06 9.89568543e-07" />
+            <geom class="collision" name="R_knee_pitch_body_collision" type="capsule" fromto="0.0019775 3.08e-05 -0.008446 0.0089775 3.08e-05 -0.101446" size="0.019" friction="1.0 0.01 0.0005" />
+            <body name="R_ankle_pitch" pos="0.009985 0 -0.113043">
+              <joint name="R_ankle_pitch" type="hinge" axis="0 -1 0" limited="true" range="-0.600393 0.872665" />
+              <inertial pos="-0.00126948916 -6.40788311e-05 -0.00706687369" mass="0.057779" fullinertia="6.87246715e-06 6.05687373e-06 6.38342594e-06 -5.57129035e-08 -1.26376417e-07 -2.21705308e-08" />
+              <geom class="collision" name="R_ankle_pitch_body_collision" type="box" pos="-0.0010075 3.08e-05 -0.007403" size="0.013 0.014 0.012" friction="1.0 0.01 0.0005" />
+              <body name="R_ankle_roll" pos="-0.0045885 1.08e-05 -0.0133">
+                <joint name="R_ankle_roll" type="hinge" axis="1 0 0" limited="true" range="-0.383972 0.383972" />
+                <inertial pos="0.0155715638 0.000103741934 -0.0086712269" mass="0.150796841" fullinertia="3.5703582e-05 0.00015368985 0.000158536038 8.71312916e-08 -1.63169906e-06 4.54043968e-08" />
+                <geom class="collision" name="R_ankle_roll_sole_collision" type="box" pos="0.019581 0 -0.016103" size="0.052 0.0205 0.0055" priority="1" friction="1.0 0.01 0.0005" />
+                <site name="R_sole" type="box" pos="0.019581 0 -0.016103" size=".054 .0225 .008" rgba="0 0 0 0" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="R_shoulder_pitch" pos="-0.0056525 -0.057746 0.202752">
+        <joint name="R_shoulder_pitch" type="hinge" axis="0 -0.996195 0.087156" limited="true" range="-0.959931 2.181662" />
+        <inertial pos="0.00111384527 -0.0114974057 0.00140876075" mass="0.0975857345" fullinertia="3.79611843e-05 2.33665759e-05 3.49932921e-05 -1.55468801e-06 3.30859577e-07 1.41130917e-06" />
+        <geom class="collision" name="R_shoulder_pitch_body_collision" type="box" pos="-4.75e-05 -0.015254 0.001448" size="0.012 0.013 0.016" friction="1.0 0.01 0.0005" />
+        <body name="R_shoulder_roll" pos="0 -0.023716 0.002075">
+          <joint name="R_shoulder_roll" type="hinge" axis="1 0 0" limited="true" range="-1.658063 -0.052360" />
+          <inertial pos="0.000643222058 0.000393930195 -0.0307315108" mass="0.139405271" fullinertia="0.000148389552 0.000157630173 2.90155061e-05 -1.19930163e-07 2.29067641e-06 2.32757564e-06" />
+          <geom class="collision" name="R_shoulder_roll_body_collision" type="capsule" fromto="-0.0023475 -3.8e-05 -0.011627 0.0006525 -3.8e-05 -0.080627" size="0.016" friction="1.0 0.01 0.0005" />
+          <body name="R_elbow_pitch" pos="0.00665 0 -0.095893">
+            <joint name="R_elbow_pitch" type="hinge" axis="0 -1 0" limited="true" range="-2.094395 0.949459" />
+            <inertial pos="0.0582084401 6.0574622e-05 -0.00546504179" mass="0.0839564942" fullinertia="1.66621792e-05 0.000118879187 0.000119740833 4.65084763e-07 1.2758107e-06 -4.49687943e-08" />
+            <geom class="collision" name="R_elbow_pitch_body_collision" type="capsule" fromto="0.0170025 -3.8e-05 -0.003734 0.1170025 0.001462 -0.007734" size="0.015" friction="1.0 0.01 0.0005" />
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="base" body2="L_hip_roll" />
+    <exclude body1="base" body2="L_shoulder_roll" />
+    <exclude body1="L_knee_pitch" body2="L_ankle_roll" />
+    <exclude body1="base" body2="R_hip_roll" />
+    <exclude body1="base" body2="R_shoulder_roll" />
+    <exclude body1="R_knee_pitch" body2="R_ankle_roll" />
+  </contact>
+  <actuator>
+    <position name="L_hip_pitch_servo" joint="L_hip_pitch" kp="22.0" kv="0.35" ctrlrange="-1.483530 1.483530" ctrllimited="true" forcelimited="true" forcerange="-2.080 2.080" />
+    <position name="L_hip_roll_servo" joint="L_hip_roll" kp="18.0" kv="0.30" ctrlrange="-0.139626 0.349066" ctrllimited="true" forcelimited="true" forcerange="-2.290 2.290" />
+    <position name="L_knee_pitch_servo" joint="L_knee_pitch" kp="24.0" kv="0.38" ctrlrange="-0.034907 2.129302" ctrllimited="true" forcelimited="true" forcerange="-2.710 2.710" />
+    <position name="L_ankle_pitch_servo" joint="L_ankle_pitch" kp="16.0" kv="0.25" ctrlrange="-0.872665 0.600393" ctrllimited="true" forcelimited="true" forcerange="-1.510 1.510" />
+    <position name="L_shoulder_pitch_servo" joint="L_shoulder_pitch" kp="9.0" kv="0.18" ctrlrange="-2.181662 0.959931" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="L_shoulder_roll_servo" joint="L_shoulder_roll" kp="9.0" kv="0.18" ctrlrange="0.052360 1.658063" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="L_elbow_pitch_servo" joint="L_elbow_pitch" kp="9.0" kv="0.18" ctrlrange="-0.949459 2.094395" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="R_hip_pitch_servo" joint="R_hip_pitch" kp="22.0" kv="0.35" ctrlrange="-1.483530 1.483530" ctrllimited="true" forcelimited="true" forcerange="-2.080 2.080" />
+    <position name="R_hip_roll_servo" joint="R_hip_roll" kp="18.0" kv="0.30" ctrlrange="-0.349066 0.139626" ctrllimited="true" forcelimited="true" forcerange="-2.290 2.290" />
+    <position name="R_knee_pitch_servo" joint="R_knee_pitch" kp="24.0" kv="0.38" ctrlrange="-2.129302 0.034907" ctrllimited="true" forcelimited="true" forcerange="-2.710 2.710" />
+    <position name="R_ankle_pitch_servo" joint="R_ankle_pitch" kp="16.0" kv="0.25" ctrlrange="-0.600393 0.872665" ctrllimited="true" forcelimited="true" forcerange="-1.510 1.510" />
+    <position name="R_shoulder_pitch_servo" joint="R_shoulder_pitch" kp="9.0" kv="0.18" ctrlrange="-0.959931 2.181662" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="R_shoulder_roll_servo" joint="R_shoulder_roll" kp="9.0" kv="0.18" ctrlrange="-1.658063 -0.052360" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="R_elbow_pitch_servo" joint="R_elbow_pitch" kp="9.0" kv="0.18" ctrlrange="-2.094395 0.949459" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="L_ankle_roll_servo" joint="L_ankle_roll" kp="16.0" kv="0.25" ctrlrange="-0.383972 0.383972" ctrllimited="true" forcelimited="true" forcerange="-0.290 0.290" />
+    <position name="R_ankle_roll_servo" joint="R_ankle_roll" kp="16.0" kv="0.25" ctrlrange="-0.383972 0.383972" ctrllimited="true" forcelimited="true" forcerange="-0.290 0.290" />
+  </actuator>
+  <sensor>
+    <gyro name="base_gyro" site="base_imu" />
+    <accelerometer name="base_accel" site="base_imu" />
+    <touch name="L_foot_touch" site="L_sole" />
+    <touch name="R_foot_touch" site="R_sole" />
+  </sensor>
+  <keyframe>
+    </keyframe>
+</mujoco>

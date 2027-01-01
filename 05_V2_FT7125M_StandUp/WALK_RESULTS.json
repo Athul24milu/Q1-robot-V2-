@@ -1,0 +1,97 @@
+{
+  "open_loop_baseline": {
+    "score": -1.24,
+    "survived": false,
+    "t_s": 0.94,
+    "dist_x_m": -0.075,
+    "dist_y_m": 0.101,
+    "speed_mps": -0.08,
+    "steps": 3,
+    "foot_hits": 0,
+    "min_z_mm": 263.5,
+    "max_tilt_deg": 38.1,
+    "peaks_pct": {
+      "L_hip_pitch": 100.0,
+      "L_hip_roll": 100.0,
+      "L_knee_pitch": 100.0,
+      "L_ankle_pitch": 85.8,
+      "L_shoulder_pitch": 48.9,
+      "L_shoulder_roll": 23.7,
+      "L_elbow_pitch": 100.0
+    }
+  },
+  "params": [
+    1.7950507584449775,
+    29.6542536332074,
+    15.701789609037641,
+    15.996794454188187,
+    2.7321781489902515,
+    4.003469284508296,
+    8.644653943931733,
+    -0.22612096222585992,
+    2.5020354015878628,
+    -7.3749875732626675,
+    20.06636528061272,
+    0.5510651405071405,
+    0.8432738334144015,
+    0.15480580592297977
+  ],
+  "param_names": [
+    "freq",
+    "crouch_kp",
+    "hip_swing",
+    "knee_lift",
+    "ankle_swing",
+    "hr_base",
+    "hr_sway",
+    "hr_phase",
+    "hp_bias",
+    "ap_bias",
+    "arm_swing",
+    "imu_p_kp",
+    "imu_r_kp",
+    "imu_kd"
+  ],
+  "walk_10s": {
+    "score": 0.856,
+    "survived": false,
+    "t_s": 2.13,
+    "dist_x_m": 0.285,
+    "dist_y_m": 0.134,
+    "speed_mps": 0.134,
+    "steps": 28,
+    "foot_hits": 0,
+    "min_z_mm": 256.0,
+    "max_tilt_deg": 38.1,
+    "peaks_pct": {
+      "L_hip_pitch": 100.0,
+      "L_hip_roll": 100.0,
+      "L_knee_pitch": 94.1,
+      "L_ankle_pitch": 100.0,
+      "L_shoulder_pitch": 67.6,
+      "L_shoulder_roll": 71.8,
+      "L_elbow_pitch": 100.0
+    }
+  },
+  "walk_15s": {
+    "score": 0.856,
+    "survived": false,
+    "t_s": 2.13,
+    "dist_x_m": 0.285,
+    "dist_y_m": 0.134,
+    "speed_mps": 0.134,
+    "steps": 28,
+    "foot_hits": 0,
+    "min_z_mm": 256.0,
+    "max_tilt_deg": 38.1,
+    "peaks_pct": {
+      "L_hip_pitch": 100.0,
+      "L_hip_roll": 100.0,
+      "L_knee_pitch": 94.1,
+      "L_ankle_pitch": 100.0,
+      "L_shoulder_pitch": 67.6,
+      "L_shoulder_roll": 71.8,
+      "L_elbow_pitch": 100.0
+    }
+  }
+}

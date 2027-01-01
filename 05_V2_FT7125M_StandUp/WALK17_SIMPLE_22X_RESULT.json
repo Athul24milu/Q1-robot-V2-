@@ -1,0 +1,41 @@
+{
+  "video": "17_WALK_V2_SIMPLE_2.2xAnkle_PASS.mp4",
+  "dur_s": 14.0,
+  "frames": 294,
+  "size_mb": 2.09,
+  "ap_ratio": 2.2,
+  "ap_tau_nm": 2.024,
+  "ap_sat_pct": 0.0,
+  "arm_sw_deg": 12.0,
+  "el_base_deg": 74.0,
+  "el_amp_deg": 8.0,
+  "sr_fixed_deg": 14.0,
+  "dx_m": 3.141,
+  "dy_m": 0.148,
+  "speed_mps": 0.224,
+  "steps": 45,
+  "hits": 0,
+  "min_z_mm": 265.6,
+  "avg_roll_deg": 3.63,
+  "max_roll_deg": 13.72,
+  "max_tilt_deg": 13.73,
+  "avg_rms_pct": 20.0,
+  "rms_pct": {
+    "hip_pitch": 36.8,
+    "knee_pitch": 15.4,
+    "hip_roll": 30.4,
+    "ankle_pitch": 35.0,
+    "shoulder_pitch": 10.3,
+    "shoulder_roll": 5.3,
+    "elbow_pitch": 7.0
+  },
+  "pk_pct": {
+    "hip_pitch": 88.7,
+    "knee_pitch": 75.8,
+    "hip_roll": 81.4,
+    "ankle_pitch": 90.2,
+    "shoulder_pitch": 23.9,
+    "shoulder_roll": 13.0,
+    "elbow_pitch": 12.5
+  }
+}

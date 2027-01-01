@@ -1,0 +1,41 @@
+{
+  "video": "15_WALK_V2_16DOF_ANKLE_ROLL_DIAG.mp4",
+  "dur_s": 14.0,
+  "frames": 294,
+  "size_mb": 2.21,
+  "tier": "T3_Mini_1.5x_geared",
+  "ar_tau_nm": 0.44,
+  "extra_mass_g_total": 60,
+  "dx_m": 2.135,
+  "dy_m": 0.07,
+  "speed_mps": 0.153,
+  "steps_deb": 59,
+  "steps_raw": 89,
+  "hits": 0,
+  "min_z_mm": 267.3,
+  "avg_roll_deg": 5.61,
+  "max_roll_deg": 9.46,
+  "avg_pitch_deg": 1.44,
+  "max_pitch_deg": 3.14,
+  "avg_rms_pct": 31.8,
+  "rms_pct": {
+    "hip_pitch": 29.6,
+    "knee_pitch": 19.5,
+    "hip_roll": 41.4,
+    "ankle_pitch": 31.8,
+    "ankle_roll": 83.8,
+    "shoulder_pitch": 15.2,
+    "shoulder_roll": 21.7,
+    "elbow_pitch": 11.2
+  },
+  "pk_pct": {
+    "hip_pitch": 80.1,
+    "knee_pitch": 92.5,
+    "hip_roll": 100.0,
+    "ankle_pitch": 100.0,
+    "ankle_roll": 100.0,
+    "shoulder_pitch": 74.7,
+    "shoulder_roll": 84.7,
+    "elbow_pitch": 80.2
+  }
+}

@@ -1,0 +1,725 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="Q1 V2 Stand-Up Hybrid (4x FT7125M + 10x MG996R, fixed ankle roll)">
+  <compiler angle="radian" meshdir="../sim_meshes" autolimits="true" />
+  <option timestep="0.002" integrator="implicitfast" iterations="60" cone="elliptic" gravity="0 0 -9.81" />
+  <default>
+    <joint damping=".055" armature=".00025" frictionloss=".009" />
+    <default class="shell">
+      <geom type="mesh" mass="0" contype="0" conaffinity="0" group="1" />
+    </default>
+    <default class="collision">
+      <geom mass="0" contype="2" conaffinity="3" group="3" friction=".8 .008 .0002" condim="4" rgba=".30 .58 .76 .45" />
+    </default>
+  </default>
+  <visual>
+    <global azimuth="138" elevation="-17" />
+    <headlight ambient=".45 .45 .45" diffuse=".64 .64 .64" specular=".13 .13 .13" />
+    <map znear="0.002" zfar="45" />
+  </visual>
+  <asset>
+    <texture name="floor_grid" type="2d" builtin="checker" width="128" height="128" rgb1=".18 .23 .26" rgb2=".25 .31 .35" />
+    <material name="ground_material" texture="floor_grid" texrepeat="8 8" texuniform="true" reflectance=".07" />
+    <mesh name="head_head_0" file="head_head_0.obj" inertia="shell" />
+    <material name="source_swatch_0" rgba="0.941176471 0.941176471 0.921568627 1" specular=".18" shininess=".14" />
+    <mesh name="head_head_3" file="head_head_3.obj" inertia="shell" />
+    <material name="source_swatch_1" rgba="0.443137255 0.474509804 0.525490196 1" specular=".18" shininess=".14" />
+    <mesh name="head_head_4" file="head_head_4.obj" inertia="shell" />
+    <material name="source_swatch_2" rgba="0.0784313725 0.0941176471 0.125490196 1" specular=".18" shininess=".14" />
+    <mesh name="head_left_eye" file="head_left_eye.obj" inertia="shell" />
+    <material name="source_swatch_3" rgba="0.678431373 0.788235294 1 1" specular=".18" shininess=".14" />
+    <mesh name="head_right_eye" file="head_right_eye.obj" inertia="shell" />
+    <mesh name="head_camera_graphic" file="head_camera_graphic.obj" inertia="shell" />
+    <mesh name="torso_torso_0" file="torso_torso_0.obj" inertia="shell" />
+    <mesh name="torso_torso_1" file="torso_torso_1.obj" inertia="shell" />
+    <material name="source_swatch_4" rgba="0.62745098 0.647058824 0.678431373 1" specular=".18" shininess=".14" />
+    <mesh name="torso_torso_2" file="torso_torso_2.obj" inertia="shell" />
+    <material name="source_swatch_5" rgba="0.333333333 0.349019608 0.376470588 1" specular=".18" shininess=".14" />
+    <mesh name="torso_torso_4" file="torso_torso_4.obj" inertia="shell" />
+    <mesh name="torso_torso_7" file="torso_torso_7.obj" inertia="shell" />
+    <material name="source_swatch_6" rgba="0.568627451 0.91372549 0.68627451 1" specular=".18" shininess=".14" />
+    <mesh name="torso_blue_chest_indicator" file="torso_blue_chest_indicator.obj" inertia="shell" />
+    <material name="source_swatch_7" rgba="0.568627451 0.780392157 1 1" specular=".18" shininess=".14" />
+    <mesh name="torso_slate_waist" file="torso_slate_waist.obj" inertia="shell" />
+    <material name="source_swatch_8" rgba="0.466666667 0.490196078 0.517647059 1" specular=".18" shininess=".14" />
+    <mesh name="torso_cosmetic_fixed_waist_trim" file="torso_cosmetic_fixed_waist_trim.obj" inertia="shell" />
+    <mesh name="pelvis_pelvis_0" file="pelvis_pelvis_0.obj" inertia="shell" />
+    <mesh name="pelvis_pelvis_1" file="pelvis_pelvis_1.obj" inertia="shell" />
+    <mesh name="hip_pitch_L_hip_pitch_0" file="hip_pitch_L_hip_pitch_0.obj" inertia="shell" />
+    <mesh name="hip_pitch_L_hip_pitch_1" file="hip_pitch_L_hip_pitch_1.obj" inertia="shell" />
+    <mesh name="thigh_L_hip_roll" file="thigh_L_hip_roll.obj" inertia="shell" />
+    <mesh name="thigh_L_thigh" file="thigh_L_thigh.obj" inertia="shell" />
+    <mesh name="shin_L_knee_and_shin_0" file="shin_L_knee_and_shin_0.obj" inertia="shell" />
+    <mesh name="shin_L_knee_and_shin_1" file="shin_L_knee_and_shin_1.obj" inertia="shell" />
+    <mesh name="ankle_L_ankle" file="ankle_L_ankle.obj" inertia="shell" />
+    <mesh name="foot_L_foot_upper" file="foot_L_foot_upper.obj" inertia="shell" />
+    <mesh name="foot_L_foot_sole" file="foot_L_foot_sole.obj" inertia="shell" />
+    <mesh name="shoulder_pitch_L_shoulder" file="shoulder_pitch_L_shoulder.obj" inertia="shell" />
+    <mesh name="upper_arm_L_shoulder_roll" file="upper_arm_L_shoulder_roll.obj" inertia="shell" />
+    <mesh name="upper_arm_L_upper_arm" file="upper_arm_L_upper_arm.obj" inertia="shell" />
+    <mesh name="forearm_L_stock_forearm_and_hand_0" file="forearm_L_stock_forearm_and_hand_0.obj" inertia="shell" />
+    <mesh name="forearm_L_stock_forearm_and_hand_1" file="forearm_L_stock_forearm_and_hand_1.obj" inertia="shell" />
+    <mesh name="hip_pitch_R_hip_pitch_0" file="hip_pitch_R_hip_pitch_0.obj" inertia="shell" />
+    <mesh name="hip_pitch_R_hip_pitch_1" file="hip_pitch_R_hip_pitch_1.obj" inertia="shell" />
+    <mesh name="thigh_R_hip_roll" file="thigh_R_hip_roll.obj" inertia="shell" />
+    <mesh name="thigh_R_thigh" file="thigh_R_thigh.obj" inertia="shell" />
+    <mesh name="shin_R_knee_and_shin_0" file="shin_R_knee_and_shin_0.obj" inertia="shell" />
+    <mesh name="shin_R_knee_and_shin_1" file="shin_R_knee_and_shin_1.obj" inertia="shell" />
+    <mesh name="ankle_R_ankle" file="ankle_R_ankle.obj" inertia="shell" />
+    <mesh name="foot_R_foot_upper" file="foot_R_foot_upper.obj" inertia="shell" />
+    <mesh name="foot_R_foot_sole" file="foot_R_foot_sole.obj" inertia="shell" />
+    <mesh name="shoulder_pitch_R_shoulder" file="shoulder_pitch_R_shoulder.obj" inertia="shell" />
+    <mesh name="upper_arm_R_shoulder_roll" file="upper_arm_R_shoulder_roll.obj" inertia="shell" />
+    <mesh name="upper_arm_R_upper_arm" file="upper_arm_R_upper_arm.obj" inertia="shell" />
+    <mesh name="forearm_R_stock_forearm_and_hand_0" file="forearm_R_stock_forearm_and_hand_0.obj" inertia="shell" />
+    <mesh name="forearm_R_stock_forearm_and_hand_1" file="forearm_R_stock_forearm_and_hand_1.obj" inertia="shell" />
+    <mesh name="L_hip_roll_servo" file="L_hip_roll_servo.obj" inertia="shell" />
+    <mesh name="L_hip_roll_carrier" file="L_hip_roll_carrier.obj" inertia="shell" />
+    <mesh name="L_hip_roll_u_bracket" file="L_hip_roll_u_bracket.obj" inertia="shell" />
+    <mesh name="L_hip_roll_bearing" file="L_hip_roll_bearing.obj" inertia="shell" />
+    <mesh name="L_hip_roll_idler_pin" file="L_hip_roll_idler_pin.obj" inertia="shell" />
+    <mesh name="L_hip_roll_horn_reference" file="L_hip_roll_horn_reference.obj" inertia="shell" />
+    <mesh name="L_hip_roll_idler_spacer" file="L_hip_roll_idler_spacer.obj" inertia="shell" />
+    <mesh name="R_hip_roll_servo" file="R_hip_roll_servo.obj" inertia="shell" />
+    <mesh name="R_hip_roll_carrier" file="R_hip_roll_carrier.obj" inertia="shell" />
+    <mesh name="R_hip_roll_u_bracket" file="R_hip_roll_u_bracket.obj" inertia="shell" />
+    <mesh name="R_hip_roll_bearing" file="R_hip_roll_bearing.obj" inertia="shell" />
+    <mesh name="R_hip_roll_idler_pin" file="R_hip_roll_idler_pin.obj" inertia="shell" />
+    <mesh name="R_hip_roll_horn_reference" file="R_hip_roll_horn_reference.obj" inertia="shell" />
+    <mesh name="R_hip_roll_idler_spacer" file="R_hip_roll_idler_spacer.obj" inertia="shell" />
+    <mesh name="L_shoulder_pitch_servo" file="L_shoulder_pitch_servo.obj" inertia="shell" />
+    <mesh name="L_shoulder_pitch_carrier" file="L_shoulder_pitch_carrier.obj" inertia="shell" />
+    <mesh name="L_shoulder_pitch_u_bracket" file="L_shoulder_pitch_u_bracket.obj" inertia="shell" />
+    <mesh name="L_shoulder_pitch_bearing" file="L_shoulder_pitch_bearing.obj" inertia="shell" />
+    <mesh name="L_shoulder_pitch_idler_pin" file="L_shoulder_pitch_idler_pin.obj" inertia="shell" />
+    <mesh name="L_shoulder_pitch_horn_reference" file="L_shoulder_pitch_horn_reference.obj" inertia="shell" />
+    <mesh name="R_shoulder_pitch_servo" file="R_shoulder_pitch_servo.obj" inertia="shell" />
+    <mesh name="R_shoulder_pitch_carrier" file="R_shoulder_pitch_carrier.obj" inertia="shell" />
+    <mesh name="R_shoulder_pitch_u_bracket" file="R_shoulder_pitch_u_bracket.obj" inertia="shell" />
+    <mesh name="R_shoulder_pitch_bearing" file="R_shoulder_pitch_bearing.obj" inertia="shell" />
+    <mesh name="R_shoulder_pitch_idler_pin" file="R_shoulder_pitch_idler_pin.obj" inertia="shell" />
+    <mesh name="R_shoulder_pitch_horn_reference" file="R_shoulder_pitch_horn_reference.obj" inertia="shell" />
+    <mesh name="L_shoulder_roll_servo" file="L_shoulder_roll_servo.obj" inertia="shell" />
+    <mesh name="L_shoulder_roll_carrier" file="L_shoulder_roll_carrier.obj" inertia="shell" />
+    <mesh name="L_shoulder_roll_u_bracket" file="L_shoulder_roll_u_bracket.obj" inertia="shell" />
+    <mesh name="L_shoulder_roll_bearing" file="L_shoulder_roll_bearing.obj" inertia="shell" />
+    <mesh name="L_shoulder_roll_idler_pin" file="L_shoulder_roll_idler_pin.obj" inertia="shell" />
+    <mesh name="L_shoulder_roll_horn_reference" file="L_shoulder_roll_horn_reference.obj" inertia="shell" />
+    <mesh name="R_shoulder_roll_servo" file="R_shoulder_roll_servo.obj" inertia="shell" />
+    <mesh name="R_shoulder_roll_carrier" file="R_shoulder_roll_carrier.obj" inertia="shell" />
+    <mesh name="R_shoulder_roll_u_bracket" file="R_shoulder_roll_u_bracket.obj" inertia="shell" />
+    <mesh name="R_shoulder_roll_bearing" file="R_shoulder_roll_bearing.obj" inertia="shell" />
+    <mesh name="R_shoulder_roll_idler_pin" file="R_shoulder_roll_idler_pin.obj" inertia="shell" />
+    <mesh name="R_shoulder_roll_horn_reference" file="R_shoulder_roll_horn_reference.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_servo" file="L_elbow_pitch_servo.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_servo" file="R_elbow_pitch_servo.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_torso_mount" file="L_elbow_pitch_torso_mount.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_torso_mount" file="R_elbow_pitch_torso_mount.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_motor_drum" file="L_elbow_pitch_motor_drum.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_motor_drum" file="R_elbow_pitch_motor_drum.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_pivot_saddle" file="L_elbow_pitch_pivot_saddle.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_pivot_saddle" file="R_elbow_pitch_pivot_saddle.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_pivot_left_bushing" file="L_elbow_pitch_pivot_left_bushing.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_pivot_left_bushing" file="R_elbow_pitch_pivot_left_bushing.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_pivot_right_bushing" file="L_elbow_pitch_pivot_right_bushing.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_pivot_right_bushing" file="R_elbow_pitch_pivot_right_bushing.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_pivot_leaf" file="L_elbow_pitch_pivot_leaf.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_pivot_leaf" file="R_elbow_pitch_pivot_leaf.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_pivot_pin" file="L_elbow_pitch_pivot_pin.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_pivot_pin" file="R_elbow_pitch_pivot_pin.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_servo" file="L_hip_pitch_servo.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_servo" file="R_hip_pitch_servo.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_torso_mount" file="L_hip_pitch_torso_mount.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_torso_mount" file="R_hip_pitch_torso_mount.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_motor_drum" file="L_hip_pitch_motor_drum.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_motor_drum" file="R_hip_pitch_motor_drum.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_pivot_left_bushing" file="L_hip_pitch_pivot_left_bushing.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_pivot_left_bushing" file="R_hip_pitch_pivot_left_bushing.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_pivot_right_bushing" file="L_hip_pitch_pivot_right_bushing.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_pivot_right_bushing" file="R_hip_pitch_pivot_right_bushing.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_pivot_pin" file="L_hip_pitch_pivot_pin.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_pivot_pin" file="R_hip_pitch_pivot_pin.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_pivot_retainer" file="L_hip_pitch_pivot_retainer.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_pivot_retainer" file="R_hip_pitch_pivot_retainer.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_pivot_left_spacer" file="L_hip_pitch_pivot_left_spacer.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_pivot_left_spacer" file="R_hip_pitch_pivot_left_spacer.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_pivot_right_spacer" file="L_hip_pitch_pivot_right_spacer.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_pivot_right_spacer" file="R_hip_pitch_pivot_right_spacer.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_servo" file="L_knee_pitch_servo.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_servo" file="R_knee_pitch_servo.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_torso_mount" file="L_knee_pitch_torso_mount.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_torso_mount" file="R_knee_pitch_torso_mount.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_motor_drum" file="L_knee_pitch_motor_drum.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_motor_drum" file="R_knee_pitch_motor_drum.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_pivot_left_bushing" file="L_knee_pitch_pivot_left_bushing.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_pivot_left_bushing" file="R_knee_pitch_pivot_left_bushing.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_pivot_right_bushing" file="L_knee_pitch_pivot_right_bushing.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_pivot_right_bushing" file="R_knee_pitch_pivot_right_bushing.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_pivot_pin" file="L_knee_pitch_pivot_pin.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_pivot_pin" file="R_knee_pitch_pivot_pin.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_pivot_retainer" file="L_knee_pitch_pivot_retainer.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_pivot_retainer" file="R_knee_pitch_pivot_retainer.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_pivot_left_spacer" file="L_knee_pitch_pivot_left_spacer.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_pivot_left_spacer" file="R_knee_pitch_pivot_left_spacer.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_pivot_right_spacer" file="L_knee_pitch_pivot_right_spacer.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_pivot_right_spacer" file="R_knee_pitch_pivot_right_spacer.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_servo" file="L_ankle_pitch_servo.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_servo" file="R_ankle_pitch_servo.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_torso_mount" file="L_ankle_pitch_torso_mount.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_torso_mount" file="R_ankle_pitch_torso_mount.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_motor_drum" file="L_ankle_pitch_motor_drum.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_motor_drum" file="R_ankle_pitch_motor_drum.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_pivot_left_bushing" file="L_ankle_pitch_pivot_left_bushing.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_pivot_left_bushing" file="R_ankle_pitch_pivot_left_bushing.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_pivot_right_bushing" file="L_ankle_pitch_pivot_right_bushing.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_pivot_right_bushing" file="R_ankle_pitch_pivot_right_bushing.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_pivot_pin" file="L_ankle_pitch_pivot_pin.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_pivot_pin" file="R_ankle_pitch_pivot_pin.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_pivot_retainer" file="L_ankle_pitch_pivot_retainer.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_pivot_retainer" file="R_ankle_pitch_pivot_retainer.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_pivot_left_spacer" file="L_ankle_pitch_pivot_left_spacer.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_pivot_left_spacer" file="R_ankle_pitch_pivot_left_spacer.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_pivot_right_spacer" file="L_ankle_pitch_pivot_right_spacer.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_pivot_right_spacer" file="R_ankle_pitch_pivot_right_spacer.obj" inertia="shell" />
+    <mesh name="mount_L_shoulder_pitch_servo_ear_pad_1" file="mount_L_shoulder_pitch_servo_ear_pad_1.obj" inertia="shell" />
+    <mesh name="mount_R_shoulder_pitch_servo_ear_pad_1" file="mount_R_shoulder_pitch_servo_ear_pad_1.obj" inertia="shell" />
+    <mesh name="mount_L_shoulder_pitch_servo_ear_pad_2" file="mount_L_shoulder_pitch_servo_ear_pad_2.obj" inertia="shell" />
+    <mesh name="mount_R_shoulder_pitch_servo_ear_pad_2" file="mount_R_shoulder_pitch_servo_ear_pad_2.obj" inertia="shell" />
+    <mesh name="mount_L_shoulder_roll_carrier_pad" file="mount_L_shoulder_roll_carrier_pad.obj" inertia="shell" />
+    <mesh name="mount_R_shoulder_roll_carrier_pad" file="mount_R_shoulder_roll_carrier_pad.obj" inertia="shell" />
+    <mesh name="mount_L_shoulder_pitch_roll_bridge" file="mount_L_shoulder_pitch_roll_bridge.obj" inertia="shell" />
+    <mesh name="mount_R_shoulder_pitch_roll_bridge" file="mount_R_shoulder_pitch_roll_bridge.obj" inertia="shell" />
+    <mesh name="mount_rear_slot_screen" file="mount_rear_slot_screen.obj" inertia="shell" />
+    <mesh name="mount_head_neck_collar" file="mount_head_neck_collar.obj" inertia="shell" />
+    <mesh name="mount_head_esp32_tray" file="mount_head_esp32_tray.obj" inertia="shell" />
+    <mesh name="mount_head_oled_camera_carrier" file="mount_head_oled_camera_carrier.obj" inertia="shell" />
+    <mesh name="mount_head_speaker_ring" file="mount_head_speaker_ring.obj" inertia="shell" />
+    <mesh name="mount_head_amp_clip" file="mount_head_amp_clip.obj" inertia="shell" />
+    <mesh name="mount_chest_electronics_tray" file="mount_chest_electronics_tray.obj" inertia="shell" />
+    <mesh name="mount_back_battery_bay_frame" file="mount_back_battery_bay_frame.obj" inertia="shell" />
+    <mesh name="mount_back_battery_cartridge" file="mount_back_battery_cartridge.obj" inertia="shell" />
+    <mesh name="mount_back_led_diffuser" file="mount_back_led_diffuser.obj" inertia="shell" />
+    <mesh name="mount_back_dc_jack_bezel" file="mount_back_dc_jack_bezel.obj" inertia="shell" />
+    <mesh name="mount_chest_lower_truss" file="mount_chest_lower_truss.obj" inertia="shell" />
+    <mesh name="mount_chest_upper_truss" file="mount_chest_upper_truss.obj" inertia="shell" />
+    <mesh name="mount_L_upper_arm_bowden_stop" file="mount_L_upper_arm_bowden_stop.obj" inertia="shell" />
+    <mesh name="mount_R_upper_arm_bowden_stop" file="mount_R_upper_arm_bowden_stop.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_pushrod" file="L_knee_pitch_pushrod.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_pushrod" file="R_knee_pitch_pushrod.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_ball_link_drum" file="L_knee_pitch_ball_link_drum.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_ball_link_drum" file="R_knee_pitch_ball_link_drum.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_ball_link_leaf" file="L_knee_pitch_ball_link_leaf.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_ball_link_leaf" file="R_knee_pitch_ball_link_leaf.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_pushrod" file="L_ankle_pitch_pushrod.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_pushrod" file="R_ankle_pitch_pushrod.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_ball_link_drum" file="L_ankle_pitch_ball_link_drum.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_ball_link_drum" file="R_ankle_pitch_ball_link_drum.obj" inertia="shell" />
+    <mesh name="L_ankle_pitch_ball_link_leaf" file="L_ankle_pitch_ball_link_leaf.obj" inertia="shell" />
+    <mesh name="R_ankle_pitch_ball_link_leaf" file="R_ankle_pitch_ball_link_leaf.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_conn_top_brass_a" file="L_hip_pitch_bowden_conn_top_brass_a.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_conn_top_brass_a" file="R_hip_pitch_bowden_conn_top_brass_a.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_conn_top_collet_a" file="L_hip_pitch_bowden_conn_top_collet_a.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_conn_top_collet_a" file="R_hip_pitch_bowden_conn_top_collet_a.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_conn_bot_brass_a" file="L_hip_pitch_bowden_conn_bot_brass_a.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_conn_bot_brass_a" file="R_hip_pitch_bowden_conn_bot_brass_a.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_conn_bot_collet_a" file="L_hip_pitch_bowden_conn_bot_collet_a.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_conn_bot_collet_a" file="R_hip_pitch_bowden_conn_bot_collet_a.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_sheath_a" file="L_hip_pitch_bowden_sheath_a.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_sheath_a" file="R_hip_pitch_bowden_sheath_a.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_cable_a" file="L_hip_pitch_bowden_cable_a.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_cable_a" file="R_hip_pitch_bowden_cable_a.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_conn_top_brass_b" file="L_hip_pitch_bowden_conn_top_brass_b.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_conn_top_brass_b" file="R_hip_pitch_bowden_conn_top_brass_b.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_conn_top_collet_b" file="L_hip_pitch_bowden_conn_top_collet_b.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_conn_top_collet_b" file="R_hip_pitch_bowden_conn_top_collet_b.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_conn_bot_brass_b" file="L_hip_pitch_bowden_conn_bot_brass_b.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_conn_bot_brass_b" file="R_hip_pitch_bowden_conn_bot_brass_b.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_conn_bot_collet_b" file="L_hip_pitch_bowden_conn_bot_collet_b.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_conn_bot_collet_b" file="R_hip_pitch_bowden_conn_bot_collet_b.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_sheath_b" file="L_hip_pitch_bowden_sheath_b.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_sheath_b" file="R_hip_pitch_bowden_sheath_b.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_bowden_cable_b" file="L_hip_pitch_bowden_cable_b.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_bowden_cable_b" file="R_hip_pitch_bowden_cable_b.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_conn_chest_brass_a" file="L_elbow_pitch_bowden_conn_chest_brass_a.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_conn_chest_brass_a" file="R_elbow_pitch_bowden_conn_chest_brass_a.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_conn_chest_collet_a" file="L_elbow_pitch_bowden_conn_chest_collet_a.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_conn_chest_collet_a" file="R_elbow_pitch_bowden_conn_chest_collet_a.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_conn_arm_brass_a" file="L_elbow_pitch_bowden_conn_arm_brass_a.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_conn_arm_brass_a" file="R_elbow_pitch_bowden_conn_arm_brass_a.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_conn_arm_collet_a" file="L_elbow_pitch_bowden_conn_arm_collet_a.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_conn_arm_collet_a" file="R_elbow_pitch_bowden_conn_arm_collet_a.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_sheath_a" file="L_elbow_pitch_bowden_sheath_a.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_sheath_a" file="R_elbow_pitch_bowden_sheath_a.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_cable_a" file="L_elbow_pitch_bowden_cable_a.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_cable_a" file="R_elbow_pitch_bowden_cable_a.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_arm_cable_a" file="L_elbow_pitch_arm_cable_a.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_arm_cable_a" file="R_elbow_pitch_arm_cable_a.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_conn_chest_brass_b" file="L_elbow_pitch_bowden_conn_chest_brass_b.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_conn_chest_brass_b" file="R_elbow_pitch_bowden_conn_chest_brass_b.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_conn_chest_collet_b" file="L_elbow_pitch_bowden_conn_chest_collet_b.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_conn_chest_collet_b" file="R_elbow_pitch_bowden_conn_chest_collet_b.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_conn_arm_brass_b" file="L_elbow_pitch_bowden_conn_arm_brass_b.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_conn_arm_brass_b" file="R_elbow_pitch_bowden_conn_arm_brass_b.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_conn_arm_collet_b" file="L_elbow_pitch_bowden_conn_arm_collet_b.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_conn_arm_collet_b" file="R_elbow_pitch_bowden_conn_arm_collet_b.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_sheath_b" file="L_elbow_pitch_bowden_sheath_b.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_sheath_b" file="R_elbow_pitch_bowden_sheath_b.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_bowden_cable_b" file="L_elbow_pitch_bowden_cable_b.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_bowden_cable_b" file="R_elbow_pitch_bowden_cable_b.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_arm_cable_b" file="L_elbow_pitch_arm_cable_b.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_arm_cable_b" file="R_elbow_pitch_arm_cable_b.obj" inertia="shell" />
+    <mesh name="L_foot_monolith" file="L_foot_monolith.obj" inertia="shell" />
+    <mesh name="R_foot_monolith" file="R_foot_monolith.obj" inertia="shell" />
+    <mesh name="L_shin_monolith" file="L_shin_monolith.obj" inertia="shell" />
+    <mesh name="R_shin_monolith" file="R_shin_monolith.obj" inertia="shell" />
+    <mesh name="L_thigh_monolith" file="L_thigh_monolith.obj" inertia="shell" />
+    <mesh name="R_thigh_monolith" file="R_thigh_monolith.obj" inertia="shell" />
+    <mesh name="L_hip_roll_bridge_monolith" file="L_hip_roll_bridge_monolith.obj" inertia="shell" />
+    <mesh name="R_hip_roll_bridge_monolith" file="R_hip_roll_bridge_monolith.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_saddle_stop" file="L_hip_pitch_saddle_stop.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_saddle_stop" file="R_hip_pitch_saddle_stop.obj" inertia="shell" />
+    <mesh name="mount_pelvis_waist_monolith" file="mount_pelvis_waist_monolith.obj" inertia="shell" />
+    <mesh name="L_elbow_pitch_m3_fasteners" file="L_elbow_pitch_m3_fasteners.obj" inertia="shell" />
+    <mesh name="L_hip_pitch_m3_fasteners" file="L_hip_pitch_m3_fasteners.obj" inertia="shell" />
+    <mesh name="L_hip_roll_m3_fasteners" file="L_hip_roll_m3_fasteners.obj" inertia="shell" />
+    <mesh name="L_hip_roll_servo_m3_fasteners" file="L_hip_roll_servo_m3_fasteners.obj" inertia="shell" />
+    <mesh name="L_knee_pitch_m3_fasteners" file="L_knee_pitch_m3_fasteners.obj" inertia="shell" />
+    <mesh name="L_shoulder_pitch_m3_fasteners" file="L_shoulder_pitch_m3_fasteners.obj" inertia="shell" />
+    <mesh name="L_shoulder_roll_m3_fasteners" file="L_shoulder_roll_m3_fasteners.obj" inertia="shell" />
+    <mesh name="R_elbow_pitch_m3_fasteners" file="R_elbow_pitch_m3_fasteners.obj" inertia="shell" />
+    <mesh name="R_hip_pitch_m3_fasteners" file="R_hip_pitch_m3_fasteners.obj" inertia="shell" />
+    <mesh name="R_hip_roll_m3_fasteners" file="R_hip_roll_m3_fasteners.obj" inertia="shell" />
+    <mesh name="R_hip_roll_servo_m3_fasteners" file="R_hip_roll_servo_m3_fasteners.obj" inertia="shell" />
+    <mesh name="R_knee_pitch_m3_fasteners" file="R_knee_pitch_m3_fasteners.obj" inertia="shell" />
+    <mesh name="R_shoulder_pitch_m3_fasteners" file="R_shoulder_pitch_m3_fasteners.obj" inertia="shell" />
+    <mesh name="R_shoulder_roll_m3_fasteners" file="R_shoulder_roll_m3_fasteners.obj" inertia="shell" />
+    <mesh name="brass_L_ankle_pitch" file="brass_L_ankle_pitch.obj" inertia="shell" />
+    <mesh name="brass_L_hip_pitch" file="brass_L_hip_pitch.obj" inertia="shell" />
+    <mesh name="brass_L_hip_roll" file="brass_L_hip_roll.obj" inertia="shell" />
+    <mesh name="brass_L_knee_pitch" file="brass_L_knee_pitch.obj" inertia="shell" />
+    <mesh name="brass_R_ankle_pitch" file="brass_R_ankle_pitch.obj" inertia="shell" />
+    <mesh name="brass_R_hip_pitch" file="brass_R_hip_pitch.obj" inertia="shell" />
+    <mesh name="brass_R_hip_roll" file="brass_R_hip_roll.obj" inertia="shell" />
+    <mesh name="brass_R_knee_pitch" file="brass_R_knee_pitch.obj" inertia="shell" />
+    <mesh name="brass_base" file="brass_base.obj" inertia="shell" />
+    <mesh name="cover_screw_L_ankle_pitch" file="cover_screw_L_ankle_pitch.obj" inertia="shell" />
+    <mesh name="cover_screw_L_hip_pitch" file="cover_screw_L_hip_pitch.obj" inertia="shell" />
+    <mesh name="cover_screw_L_hip_roll" file="cover_screw_L_hip_roll.obj" inertia="shell" />
+    <mesh name="cover_screw_L_knee_pitch" file="cover_screw_L_knee_pitch.obj" inertia="shell" />
+    <mesh name="cover_screw_R_ankle_pitch" file="cover_screw_R_ankle_pitch.obj" inertia="shell" />
+    <mesh name="cover_screw_R_hip_pitch" file="cover_screw_R_hip_pitch.obj" inertia="shell" />
+    <mesh name="cover_screw_R_hip_roll" file="cover_screw_R_hip_roll.obj" inertia="shell" />
+    <mesh name="cover_screw_R_knee_pitch" file="cover_screw_R_knee_pitch.obj" inertia="shell" />
+    <mesh name="cover_screw_base" file="cover_screw_base.obj" inertia="shell" />
+    <mesh name="mount_waist_pelvis_m3_fasteners" file="mount_waist_pelvis_m3_fasteners.obj" inertia="shell" />
+  </asset>
+  <worldbody>
+    <light name="key" pos="0 -1 2" dir="0 .4 -1" diffuse=".68 .68 .68" />
+    <geom name="ground" type="plane" size="0 0 .07" material="ground_material" contype="1" conaffinity="2" condim="4" friction=".95 .01 .0002" priority="1" />
+    <body name="base" pos="0 0 0.2742">
+      <freejoint name="root" />
+      <site name="base_imu" pos="0 0 .10" size=".005" rgba="0 0 0 0" />
+      <camera name="track" mode="trackcom" pos="1.0 -1.3 .36" xyaxes=".799 .601 0 -.171 .229 .958" />
+      <camera name="side" mode="trackcom" pos=".05 -1.42 .18" xyaxes="1 0 0 0 .2 1" />
+      <inertial pos="-0.00564570776 8.24875818e-06 0.134780463" mass="0.908942028" fullinertia="0.00374779658 0.00353882583 0.000897254618 2.26104189e-07 4.95163824e-05 4.90519219e-08" />
+      <geom class="collision" name="base_pelvis_collision" type="box" pos="0 0 0.0282" size="0.029 0.04 0.028" friction="1.0 0.01 0.0005" />
+      <geom class="collision" name="base_torso_collision" type="box" pos="-0.007 0 0.1512" size="0.043 0.047 0.059" friction="1.0 0.01 0.0005" />
+      <geom class="collision" name="base_head_collision" type="ellipsoid" pos="0.005 0 0.2692" size="0.033 0.027 0.044" friction="1.0 0.01 0.0005" />
+      <body name="L_hip_pitch" pos="0.0009975 0.0449926 0.0142144">
+        <joint name="L_hip_pitch" type="hinge" axis="0 0.939693 -0.34202" limited="true" range="-1.483530 1.483530" />
+        <inertial pos="-0.00211324257 0.013890281 -0.0288918965" mass="0.147707726" fullinertia="8.93652119e-05 9.09751621e-05 4.28001316e-05 -6.23190573e-07 -9.35779493e-07 2.24278377e-06" />
+        <geom class="collision" name="L_hip_pitch_body_collision" type="box" pos="2.5e-06 0.0140074 -0.0100144" size="0.018 0.018 0.024" friction="1.0 0.01 0.0005" />
+        <body name="L_hip_roll" pos="0 0.0152382 -0.0296764">
+          <joint name="L_hip_roll" type="hinge" axis="1 0 0" limited="true" range="-0.139626 0.349066" />
+          <inertial pos="-0.0026120357 0.00028445738 -0.0599615454" mass="0.242823241" fullinertia="0.000255377208 0.000254816677 7.65364715e-05 2.42180112e-08 -4.4728962e-06 1.97419601e-08" />
+          <geom class="collision" name="L_hip_roll_body_collision" type="capsule" fromto="-0.0019975 -3.08e-05 -0.018338 -0.0069975 -3.08e-05 -0.092338" size="0.021" friction="1.0 0.01 0.0005" />
+          <body name="L_knee_pitch" pos="-0.009975 0 -0.109892">
+            <joint name="L_knee_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.034907 2.129302" />
+            <inertial pos="0.00613024956 0.000514801157 -0.0572081356" mass="0.21403924" fullinertia="0.000222445073 0.000232203281 5.77278313e-05 2.8677667e-07 1.60111473e-06 -9.89569246e-07" />
+            <geom class="collision" name="L_knee_pitch_body_collision" type="capsule" fromto="0.0019775 -3.08e-05 -0.008446 0.0089775 -3.08e-05 -0.101446" size="0.019" friction="1.0 0.01 0.0005" />
+            <body name="L_ankle_pitch" pos="0.009985 0 -0.113043">
+              <joint name="L_ankle_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.872665 0.600393" />
+              <inertial pos="-0.00126920442 6.40788311e-05 -0.00706687369" mass="0.0327788231" fullinertia="6.87246715e-06 6.05649204e-06 6.38304426e-06 5.5669899e-08 -1.26286012e-07 2.21705308e-08" />
+              <geom class="collision" name="L_ankle_pitch_body_collision" type="box" pos="-0.0010075 -3.08e-05 -0.007403" size="0.013 0.014 0.012" friction="1.0 0.01 0.0005" />
+              <body name="L_ankle_roll" pos="-0.0045885 -1.08e-05 -0.0133">
+                <inertial pos="0.0155715638 -0.000103741934 -0.0086712269" mass="0.150796841" fullinertia="3.5703582e-05 0.00015368985 0.000158536038 -8.71312916e-08 -1.63169906e-06 -4.54043968e-08" />
+                <geom class="collision" name="L_ankle_roll_sole_collision" type="box" pos="0.019581 0 -0.016103" size="0.052 0.0205 0.0055" priority="1" friction="1.0 0.01 0.0005" />
+                <site name="L_sole" type="box" pos="0.019581 0 -0.016103" size=".054 .0225 .008" rgba="0 0 0 0" />
+                <geom class="shell" name="skin_foot_L_foot_upper" mesh="foot_L_foot_upper" material="source_swatch_0" />
+                <geom class="shell" name="skin_foot_L_foot_sole" mesh="foot_L_foot_sole" material="source_swatch_5" />
+                <geom class="shell" name="hardware_L_foot_monolith" mesh="L_foot_monolith" rgba="0.28 0.34 0.4 1" group="2" />
+              </body>
+              <geom class="shell" name="skin_ankle_L_ankle" mesh="ankle_L_ankle" material="source_swatch_4" />
+              <geom class="shell" name="hardware_L_ankle_pitch_pivot_pin" mesh="L_ankle_pitch_pivot_pin" rgba="0.5 0.54 0.58 1" group="2" />
+              <geom class="shell" name="hardware_L_ankle_pitch_pivot_retainer" mesh="L_ankle_pitch_pivot_retainer" rgba="0.4 0.44 0.5 1" group="2" />
+              <geom class="shell" name="hardware_L_ankle_pitch_pivot_left_spacer" mesh="L_ankle_pitch_pivot_left_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+              <geom class="shell" name="hardware_L_ankle_pitch_pivot_right_spacer" mesh="L_ankle_pitch_pivot_right_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+              <geom class="shell" name="hardware_L_ankle_pitch_ball_link_leaf" mesh="L_ankle_pitch_ball_link_leaf" rgba="0.84 0.22 0.16 1" group="2" />
+              <geom class="shell" name="hardware_brass_L_ankle_pitch" mesh="brass_L_ankle_pitch" rgba="0.84 0.67 0.24 1" group="2" />
+              <geom class="shell" name="hardware_cover_screw_L_ankle_pitch" mesh="cover_screw_L_ankle_pitch" rgba="0.88 0.89 0.91 1" group="2" />
+            </body>
+            <geom class="shell" name="skin_shin_L_knee_and_shin_0" mesh="shin_L_knee_and_shin_0" material="source_swatch_0" />
+            <geom class="shell" name="skin_shin_L_knee_and_shin_1" mesh="shin_L_knee_and_shin_1" material="source_swatch_4" />
+            <geom class="shell" name="hardware_L_knee_pitch_pivot_pin" mesh="L_knee_pitch_pivot_pin" rgba="0.5 0.54 0.58 1" group="2" />
+            <geom class="shell" name="hardware_L_knee_pitch_pivot_retainer" mesh="L_knee_pitch_pivot_retainer" rgba="0.4 0.44 0.5 1" group="2" />
+            <geom class="shell" name="hardware_L_knee_pitch_pivot_left_spacer" mesh="L_knee_pitch_pivot_left_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+            <geom class="shell" name="hardware_L_knee_pitch_pivot_right_spacer" mesh="L_knee_pitch_pivot_right_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+            <geom class="shell" name="hardware_L_ankle_pitch_servo" mesh="L_ankle_pitch_servo" rgba="0.15 0.33 0.43 1" group="2" />
+            <geom class="shell" name="hardware_L_ankle_pitch_torso_mount" mesh="L_ankle_pitch_torso_mount" rgba="0.18 0.21 0.25 1" group="2" />
+            <geom class="shell" name="hardware_L_ankle_pitch_motor_drum" mesh="L_ankle_pitch_motor_drum" rgba="0.86 0.64 0.22 1" group="2" />
+            <geom class="shell" name="hardware_L_ankle_pitch_pivot_left_bushing" mesh="L_ankle_pitch_pivot_left_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+            <geom class="shell" name="hardware_L_ankle_pitch_pivot_right_bushing" mesh="L_ankle_pitch_pivot_right_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+            <geom class="shell" name="hardware_L_knee_pitch_ball_link_leaf" mesh="L_knee_pitch_ball_link_leaf" rgba="0.84 0.22 0.16 1" group="2" />
+            <geom class="shell" name="hardware_L_ankle_pitch_pushrod" mesh="L_ankle_pitch_pushrod" rgba="0.18 0.22 0.28 1" group="2" />
+            <geom class="shell" name="hardware_L_ankle_pitch_ball_link_drum" mesh="L_ankle_pitch_ball_link_drum" rgba="0.84 0.22 0.16 1" group="2" />
+            <geom class="shell" name="hardware_L_shin_monolith" mesh="L_shin_monolith" rgba="0.32 0.39 0.45 1" group="2" />
+            <geom class="shell" name="hardware_L_knee_pitch_m3_fasteners" mesh="L_knee_pitch_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+            <geom class="shell" name="hardware_brass_L_knee_pitch" mesh="brass_L_knee_pitch" rgba="0.84 0.67 0.24 1" group="2" />
+            <geom class="shell" name="hardware_cover_screw_L_knee_pitch" mesh="cover_screw_L_knee_pitch" rgba="0.88 0.89 0.91 1" group="2" />
+          </body>
+          <geom class="shell" name="skin_thigh_L_hip_roll" mesh="thigh_L_hip_roll" material="source_swatch_0" />
+          <geom class="shell" name="skin_thigh_L_thigh" mesh="thigh_L_thigh" material="source_swatch_0" />
+          <geom class="shell" name="hardware_L_hip_roll_u_bracket" mesh="L_hip_roll_u_bracket" rgba="0.8 0.47 0.2 1" group="2" />
+          <geom class="shell" name="hardware_L_hip_roll_idler_pin" mesh="L_hip_roll_idler_pin" rgba="0.67 0.69 0.71 1" group="2" />
+          <geom class="shell" name="hardware_L_hip_roll_horn_reference" mesh="L_hip_roll_horn_reference" rgba="0.79 0.66 0.34 1" group="2" />
+          <geom class="shell" name="hardware_L_hip_roll_idler_spacer" mesh="L_hip_roll_idler_spacer" rgba="0.74 0.76 0.78 1" group="2" />
+          <geom class="shell" name="hardware_L_knee_pitch_servo" mesh="L_knee_pitch_servo" rgba="0.15 0.33 0.43 1" group="2" />
+          <geom class="shell" name="hardware_L_knee_pitch_torso_mount" mesh="L_knee_pitch_torso_mount" rgba="0.18 0.21 0.25 1" group="2" />
+          <geom class="shell" name="hardware_L_knee_pitch_motor_drum" mesh="L_knee_pitch_motor_drum" rgba="0.86 0.64 0.22 1" group="2" />
+          <geom class="shell" name="hardware_L_knee_pitch_pivot_left_bushing" mesh="L_knee_pitch_pivot_left_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+          <geom class="shell" name="hardware_L_knee_pitch_pivot_right_bushing" mesh="L_knee_pitch_pivot_right_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+          <geom class="shell" name="hardware_L_knee_pitch_pushrod" mesh="L_knee_pitch_pushrod" rgba="0.18 0.22 0.28 1" group="2" />
+          <geom class="shell" name="hardware_L_knee_pitch_ball_link_drum" mesh="L_knee_pitch_ball_link_drum" rgba="0.84 0.22 0.16 1" group="2" />
+          <geom class="shell" name="hardware_L_thigh_monolith" mesh="L_thigh_monolith" rgba="0.3 0.37 0.43 1" group="2" />
+          <geom class="shell" name="hardware_L_hip_roll_m3_fasteners" mesh="L_hip_roll_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+          <geom class="shell" name="hardware_brass_L_hip_roll" mesh="brass_L_hip_roll" rgba="0.84 0.67 0.24 1" group="2" />
+          <geom class="shell" name="hardware_cover_screw_L_hip_roll" mesh="cover_screw_L_hip_roll" rgba="0.88 0.89 0.91 1" group="2" />
+        </body>
+        <geom class="shell" name="skin_hip_pitch_L_hip_pitch_0" mesh="hip_pitch_L_hip_pitch_0" material="source_swatch_0" />
+        <geom class="shell" name="skin_hip_pitch_L_hip_pitch_1" mesh="hip_pitch_L_hip_pitch_1" material="source_swatch_4" />
+        <geom class="shell" name="hardware_L_hip_roll_servo" mesh="L_hip_roll_servo" rgba="0.15 0.33 0.43 1" group="2" />
+        <geom class="shell" name="hardware_L_hip_roll_carrier" mesh="L_hip_roll_carrier" rgba="0.25 0.55 0.65 1" group="2" />
+        <geom class="shell" name="hardware_L_hip_roll_bearing" mesh="L_hip_roll_bearing" rgba="0.53 0.56 0.57 1" group="2" />
+        <geom class="shell" name="hardware_L_hip_pitch_pivot_pin" mesh="L_hip_pitch_pivot_pin" rgba="0.5 0.54 0.58 1" group="2" />
+        <geom class="shell" name="hardware_L_hip_pitch_pivot_retainer" mesh="L_hip_pitch_pivot_retainer" rgba="0.4 0.44 0.5 1" group="2" />
+        <geom class="shell" name="hardware_L_hip_pitch_pivot_left_spacer" mesh="L_hip_pitch_pivot_left_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+        <geom class="shell" name="hardware_L_hip_pitch_pivot_right_spacer" mesh="L_hip_pitch_pivot_right_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+        <geom class="shell" name="hardware_L_hip_roll_bridge_monolith" mesh="L_hip_roll_bridge_monolith" rgba="0.34 0.41 0.47 1" group="2" />
+        <geom class="shell" name="hardware_L_hip_roll_servo_m3_fasteners" mesh="L_hip_roll_servo_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+        <geom class="shell" name="hardware_brass_L_hip_pitch" mesh="brass_L_hip_pitch" rgba="0.84 0.67 0.24 1" group="2" />
+        <geom class="shell" name="hardware_cover_screw_L_hip_pitch" mesh="cover_screw_L_hip_pitch" rgba="0.88 0.89 0.91 1" group="2" />
+      </body>
+      <body name="L_shoulder_pitch" pos="-0.0056525 0.057746 0.202752">
+        <joint name="L_shoulder_pitch" type="hinge" axis="0 0.996195 0.087156" limited="true" range="-2.181662 0.959931" />
+        <inertial pos="0.00111384524 0.0114974057 0.00140876064" mass="0.0975857345" fullinertia="3.79611862e-05 2.33665759e-05 3.49932922e-05 1.55468789e-06 3.30859673e-07 -1.41130961e-06" />
+        <geom class="collision" name="L_shoulder_pitch_body_collision" type="box" pos="-4.75e-05 0.015254 0.001448" size="0.012 0.013 0.016" friction="1.0 0.01 0.0005" />
+        <body name="L_shoulder_roll" pos="0 0.023716 0.002075">
+          <joint name="L_shoulder_roll" type="hinge" axis="1 0 0" limited="true" range="0.052360 1.658063" />
+          <inertial pos="0.000643222058 -0.000393930195 -0.0307315108" mass="0.139405271" fullinertia="0.000148389552 0.000157630173 2.90155061e-05 1.19930163e-07 2.29067641e-06 -2.32757564e-06" />
+          <geom class="collision" name="L_shoulder_roll_body_collision" type="capsule" fromto="-0.0023475 3.8e-05 -0.011627 0.0006525 3.8e-05 -0.080627" size="0.016" friction="1.0 0.01 0.0005" />
+          <body name="L_elbow_pitch" pos="0.00665 0 -0.095893">
+            <joint name="L_elbow_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.949459 2.094395" />
+            <inertial pos="0.0582084401 -6.0574622e-05 -0.00546504179" mass="0.0839564942" fullinertia="1.66621792e-05 0.000118879187 0.000119740833 -4.65084763e-07 1.2758107e-06 4.49687943e-08" />
+            <geom class="collision" name="L_elbow_pitch_body_collision" type="capsule" fromto="0.0170025 3.8e-05 -0.003734 0.1170025 -0.001462 -0.007734" size="0.015" friction="1.0 0.01 0.0005" />
+            <geom class="shell" name="skin_forearm_L_stock_forearm_and_hand_0" mesh="forearm_L_stock_forearm_and_hand_0" material="source_swatch_0" />
+            <geom class="shell" name="skin_forearm_L_stock_forearm_and_hand_1" mesh="forearm_L_stock_forearm_and_hand_1" material="source_swatch_4" />
+            <geom class="shell" name="hardware_L_elbow_pitch_pivot_leaf" mesh="L_elbow_pitch_pivot_leaf" rgba="0.86 0.64 0.22 1" group="2" />
+            <geom class="shell" name="hardware_L_elbow_pitch_pivot_pin" mesh="L_elbow_pitch_pivot_pin" rgba="0.5 0.54 0.58 1" group="2" />
+          </body>
+          <geom class="shell" name="skin_upper_arm_L_shoulder_roll" mesh="upper_arm_L_shoulder_roll" material="source_swatch_0" />
+          <geom class="shell" name="skin_upper_arm_L_upper_arm" mesh="upper_arm_L_upper_arm" material="source_swatch_0" />
+          <geom class="shell" name="hardware_L_shoulder_roll_servo" mesh="L_shoulder_roll_servo" rgba="0.15 0.33 0.43 1" group="2" />
+          <geom class="shell" name="hardware_L_shoulder_roll_carrier" mesh="L_shoulder_roll_carrier" rgba="0.25 0.55 0.65 1" group="2" />
+          <geom class="shell" name="hardware_L_shoulder_roll_bearing" mesh="L_shoulder_roll_bearing" rgba="0.53 0.56 0.57 1" group="2" />
+          <geom class="shell" name="hardware_L_elbow_pitch_pivot_saddle" mesh="L_elbow_pitch_pivot_saddle" rgba="0.68 0.72 0.77 1" group="2" />
+          <geom class="shell" name="hardware_L_elbow_pitch_pivot_left_bushing" mesh="L_elbow_pitch_pivot_left_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+          <geom class="shell" name="hardware_L_elbow_pitch_pivot_right_bushing" mesh="L_elbow_pitch_pivot_right_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+          <geom class="shell" name="hardware_mount_L_shoulder_roll_carrier_pad" mesh="mount_L_shoulder_roll_carrier_pad" rgba="0.3 0.37 0.43 1" group="2" />
+          <geom class="shell" name="hardware_mount_L_upper_arm_bowden_stop" mesh="mount_L_upper_arm_bowden_stop" rgba="0.28 0.34 0.4 1" group="2" />
+          <geom class="shell" name="hardware_L_elbow_pitch_bowden_conn_arm_brass_a" mesh="L_elbow_pitch_bowden_conn_arm_brass_a" rgba="0.76 0.58 0.22 1" group="2" />
+          <geom class="shell" name="hardware_L_elbow_pitch_bowden_conn_arm_collet_a" mesh="L_elbow_pitch_bowden_conn_arm_collet_a" rgba="0.1 0.36 0.78 1" group="2" />
+          <geom class="shell" name="hardware_L_elbow_pitch_arm_cable_a" mesh="L_elbow_pitch_arm_cable_a" rgba="0.06 0.58 0.96 1" group="2" />
+          <geom class="shell" name="hardware_L_elbow_pitch_bowden_conn_arm_brass_b" mesh="L_elbow_pitch_bowden_conn_arm_brass_b" rgba="0.76 0.58 0.22 1" group="2" />
+          <geom class="shell" name="hardware_L_elbow_pitch_bowden_conn_arm_collet_b" mesh="L_elbow_pitch_bowden_conn_arm_collet_b" rgba="0.1 0.36 0.78 1" group="2" />
+          <geom class="shell" name="hardware_L_elbow_pitch_arm_cable_b" mesh="L_elbow_pitch_arm_cable_b" rgba="0.06 0.58 0.96 1" group="2" />
+          <geom class="shell" name="hardware_L_shoulder_roll_m3_fasteners" mesh="L_shoulder_roll_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+        </body>
+        <geom class="shell" name="skin_shoulder_pitch_L_shoulder" mesh="shoulder_pitch_L_shoulder" material="source_swatch_4" />
+        <geom class="shell" name="hardware_L_shoulder_pitch_u_bracket" mesh="L_shoulder_pitch_u_bracket" rgba="0.8 0.47 0.2 1" group="2" />
+        <geom class="shell" name="hardware_L_shoulder_pitch_idler_pin" mesh="L_shoulder_pitch_idler_pin" rgba="0.67 0.69 0.71 1" group="2" />
+        <geom class="shell" name="hardware_L_shoulder_pitch_horn_reference" mesh="L_shoulder_pitch_horn_reference" rgba="0.79 0.66 0.34 1" group="2" />
+        <geom class="shell" name="hardware_L_shoulder_roll_u_bracket" mesh="L_shoulder_roll_u_bracket" rgba="0.8 0.47 0.2 1" group="2" />
+        <geom class="shell" name="hardware_L_shoulder_roll_idler_pin" mesh="L_shoulder_roll_idler_pin" rgba="0.67 0.69 0.71 1" group="2" />
+        <geom class="shell" name="hardware_L_shoulder_roll_horn_reference" mesh="L_shoulder_roll_horn_reference" rgba="0.79 0.66 0.34 1" group="2" />
+        <geom class="shell" name="hardware_mount_L_shoulder_pitch_roll_bridge" mesh="mount_L_shoulder_pitch_roll_bridge" rgba="0.3 0.37 0.43 1" group="2" />
+      </body>
+      <body name="R_hip_pitch" pos="0.0009975 -0.0449926 0.0142144">
+        <joint name="R_hip_pitch" type="hinge" axis="0 -0.939693 -0.34202" limited="true" range="-1.483530 1.483530" />
+        <inertial pos="-0.00211324257 -0.0138902733 -0.0288918965" mass="0.147707726" fullinertia="8.93652345e-05 9.09751621e-05 4.28001542e-05 6.23187236e-07 -9.35779493e-07 -2.24279317e-06" />
+        <geom class="collision" name="R_hip_pitch_body_collision" type="box" pos="2.5e-06 -0.0140074 -0.0100144" size="0.018 0.018 0.024" friction="1.0 0.01 0.0005" />
+        <body name="R_hip_roll" pos="0 -0.0152382 -0.0296764">
+          <joint name="R_hip_roll" type="hinge" axis="1 0 0" limited="true" range="-0.349066 0.139626" />
+          <inertial pos="-0.0026120357 -0.000284369903 -0.0599615454" mass="0.242823241" fullinertia="0.000255376518 0.000254816677 7.65357815e-05 -2.4277498e-08 -4.4728962e-06 -1.9652635e-08" />
+          <geom class="collision" name="R_hip_roll_body_collision" type="capsule" fromto="-0.0019975 3.08e-05 -0.018338 -0.0069975 3.08e-05 -0.092338" size="0.021" friction="1.0 0.01 0.0005" />
+          <body name="R_knee_pitch" pos="-0.009975 0 -0.109892">
+            <joint name="R_knee_pitch" type="hinge" axis="0 -1 0" limited="true" range="-2.129302 0.034907" />
+            <inertial pos="0.00613024957 -0.000514800924 -0.0572081356" mass="0.21403924" fullinertia="0.000222445072 0.000232203281 5.77278303e-05 -2.86776698e-07 1.60111472e-06 9.89568543e-07" />
+            <geom class="collision" name="R_knee_pitch_body_collision" type="capsule" fromto="0.0019775 3.08e-05 -0.008446 0.0089775 3.08e-05 -0.101446" size="0.019" friction="1.0 0.01 0.0005" />
+            <body name="R_ankle_pitch" pos="0.009985 0 -0.113043">
+              <joint name="R_ankle_pitch" type="hinge" axis="0 -1 0" limited="true" range="-0.600393 0.872665" />
+              <inertial pos="-0.00126948916 -6.40788311e-05 -0.00706687369" mass="0.0327788231" fullinertia="6.87246715e-06 6.05687373e-06 6.38342594e-06 -5.57129035e-08 -1.26376417e-07 -2.21705308e-08" />
+              <geom class="collision" name="R_ankle_pitch_body_collision" type="box" pos="-0.0010075 3.08e-05 -0.007403" size="0.013 0.014 0.012" friction="1.0 0.01 0.0005" />
+              <body name="R_ankle_roll" pos="-0.0045885 1.08e-05 -0.0133">
+                <inertial pos="0.0155715638 0.000103741934 -0.0086712269" mass="0.150796841" fullinertia="3.5703582e-05 0.00015368985 0.000158536038 8.71312916e-08 -1.63169906e-06 4.54043968e-08" />
+                <geom class="collision" name="R_ankle_roll_sole_collision" type="box" pos="0.019581 0 -0.016103" size="0.052 0.0205 0.0055" priority="1" friction="1.0 0.01 0.0005" />
+                <site name="R_sole" type="box" pos="0.019581 0 -0.016103" size=".054 .0225 .008" rgba="0 0 0 0" />
+                <geom class="shell" name="skin_foot_R_foot_upper" mesh="foot_R_foot_upper" material="source_swatch_0" />
+                <geom class="shell" name="skin_foot_R_foot_sole" mesh="foot_R_foot_sole" material="source_swatch_5" />
+                <geom class="shell" name="hardware_R_foot_monolith" mesh="R_foot_monolith" rgba="0.28 0.34 0.4 1" group="2" />
+              </body>
+              <geom class="shell" name="skin_ankle_R_ankle" mesh="ankle_R_ankle" material="source_swatch_4" />
+              <geom class="shell" name="hardware_R_ankle_pitch_pivot_pin" mesh="R_ankle_pitch_pivot_pin" rgba="0.5 0.54 0.58 1" group="2" />
+              <geom class="shell" name="hardware_R_ankle_pitch_pivot_retainer" mesh="R_ankle_pitch_pivot_retainer" rgba="0.4 0.44 0.5 1" group="2" />
+              <geom class="shell" name="hardware_R_ankle_pitch_pivot_left_spacer" mesh="R_ankle_pitch_pivot_left_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+              <geom class="shell" name="hardware_R_ankle_pitch_pivot_right_spacer" mesh="R_ankle_pitch_pivot_right_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+              <geom class="shell" name="hardware_R_ankle_pitch_ball_link_leaf" mesh="R_ankle_pitch_ball_link_leaf" rgba="0.84 0.22 0.16 1" group="2" />
+              <geom class="shell" name="hardware_brass_R_ankle_pitch" mesh="brass_R_ankle_pitch" rgba="0.84 0.67 0.24 1" group="2" />
+              <geom class="shell" name="hardware_cover_screw_R_ankle_pitch" mesh="cover_screw_R_ankle_pitch" rgba="0.88 0.89 0.91 1" group="2" />
+            </body>
+            <geom class="shell" name="skin_shin_R_knee_and_shin_0" mesh="shin_R_knee_and_shin_0" material="source_swatch_0" />
+            <geom class="shell" name="skin_shin_R_knee_and_shin_1" mesh="shin_R_knee_and_shin_1" material="source_swatch_4" />
+            <geom class="shell" name="hardware_R_knee_pitch_pivot_pin" mesh="R_knee_pitch_pivot_pin" rgba="0.5 0.54 0.58 1" group="2" />
+            <geom class="shell" name="hardware_R_knee_pitch_pivot_retainer" mesh="R_knee_pitch_pivot_retainer" rgba="0.4 0.44 0.5 1" group="2" />
+            <geom class="shell" name="hardware_R_knee_pitch_pivot_left_spacer" mesh="R_knee_pitch_pivot_left_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+            <geom class="shell" name="hardware_R_knee_pitch_pivot_right_spacer" mesh="R_knee_pitch_pivot_right_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+            <geom class="shell" name="hardware_R_ankle_pitch_servo" mesh="R_ankle_pitch_servo" rgba="0.15 0.33 0.43 1" group="2" />
+            <geom class="shell" name="hardware_R_ankle_pitch_torso_mount" mesh="R_ankle_pitch_torso_mount" rgba="0.18 0.21 0.25 1" group="2" />
+            <geom class="shell" name="hardware_R_ankle_pitch_motor_drum" mesh="R_ankle_pitch_motor_drum" rgba="0.86 0.64 0.22 1" group="2" />
+            <geom class="shell" name="hardware_R_ankle_pitch_pivot_left_bushing" mesh="R_ankle_pitch_pivot_left_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+            <geom class="shell" name="hardware_R_ankle_pitch_pivot_right_bushing" mesh="R_ankle_pitch_pivot_right_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+            <geom class="shell" name="hardware_R_knee_pitch_ball_link_leaf" mesh="R_knee_pitch_ball_link_leaf" rgba="0.84 0.22 0.16 1" group="2" />
+            <geom class="shell" name="hardware_R_ankle_pitch_pushrod" mesh="R_ankle_pitch_pushrod" rgba="0.18 0.22 0.28 1" group="2" />
+            <geom class="shell" name="hardware_R_ankle_pitch_ball_link_drum" mesh="R_ankle_pitch_ball_link_drum" rgba="0.84 0.22 0.16 1" group="2" />
+            <geom class="shell" name="hardware_R_shin_monolith" mesh="R_shin_monolith" rgba="0.32 0.39 0.45 1" group="2" />
+            <geom class="shell" name="hardware_R_knee_pitch_m3_fasteners" mesh="R_knee_pitch_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+            <geom class="shell" name="hardware_brass_R_knee_pitch" mesh="brass_R_knee_pitch" rgba="0.84 0.67 0.24 1" group="2" />
+            <geom class="shell" name="hardware_cover_screw_R_knee_pitch" mesh="cover_screw_R_knee_pitch" rgba="0.88 0.89 0.91 1" group="2" />
+          </body>
+          <geom class="shell" name="skin_thigh_R_hip_roll" mesh="thigh_R_hip_roll" material="source_swatch_0" />
+          <geom class="shell" name="skin_thigh_R_thigh" mesh="thigh_R_thigh" material="source_swatch_0" />
+          <geom class="shell" name="hardware_R_hip_roll_u_bracket" mesh="R_hip_roll_u_bracket" rgba="0.8 0.47 0.2 1" group="2" />
+          <geom class="shell" name="hardware_R_hip_roll_idler_pin" mesh="R_hip_roll_idler_pin" rgba="0.67 0.69 0.71 1" group="2" />
+          <geom class="shell" name="hardware_R_hip_roll_horn_reference" mesh="R_hip_roll_horn_reference" rgba="0.79 0.66 0.34 1" group="2" />
+          <geom class="shell" name="hardware_R_hip_roll_idler_spacer" mesh="R_hip_roll_idler_spacer" rgba="0.74 0.76 0.78 1" group="2" />
+          <geom class="shell" name="hardware_R_knee_pitch_servo" mesh="R_knee_pitch_servo" rgba="0.15 0.33 0.43 1" group="2" />
+          <geom class="shell" name="hardware_R_knee_pitch_torso_mount" mesh="R_knee_pitch_torso_mount" rgba="0.18 0.21 0.25 1" group="2" />
+          <geom class="shell" name="hardware_R_knee_pitch_motor_drum" mesh="R_knee_pitch_motor_drum" rgba="0.86 0.64 0.22 1" group="2" />
+          <geom class="shell" name="hardware_R_knee_pitch_pivot_left_bushing" mesh="R_knee_pitch_pivot_left_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+          <geom class="shell" name="hardware_R_knee_pitch_pivot_right_bushing" mesh="R_knee_pitch_pivot_right_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+          <geom class="shell" name="hardware_R_knee_pitch_pushrod" mesh="R_knee_pitch_pushrod" rgba="0.18 0.22 0.28 1" group="2" />
+          <geom class="shell" name="hardware_R_knee_pitch_ball_link_drum" mesh="R_knee_pitch_ball_link_drum" rgba="0.84 0.22 0.16 1" group="2" />
+          <geom class="shell" name="hardware_R_thigh_monolith" mesh="R_thigh_monolith" rgba="0.3 0.37 0.43 1" group="2" />
+          <geom class="shell" name="hardware_R_hip_roll_m3_fasteners" mesh="R_hip_roll_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+          <geom class="shell" name="hardware_brass_R_hip_roll" mesh="brass_R_hip_roll" rgba="0.84 0.67 0.24 1" group="2" />
+          <geom class="shell" name="hardware_cover_screw_R_hip_roll" mesh="cover_screw_R_hip_roll" rgba="0.88 0.89 0.91 1" group="2" />
+        </body>
+        <geom class="shell" name="skin_hip_pitch_R_hip_pitch_0" mesh="hip_pitch_R_hip_pitch_0" material="source_swatch_0" />
+        <geom class="shell" name="skin_hip_pitch_R_hip_pitch_1" mesh="hip_pitch_R_hip_pitch_1" material="source_swatch_4" />
+        <geom class="shell" name="hardware_R_hip_roll_servo" mesh="R_hip_roll_servo" rgba="0.15 0.33 0.43 1" group="2" />
+        <geom class="shell" name="hardware_R_hip_roll_carrier" mesh="R_hip_roll_carrier" rgba="0.25 0.55 0.65 1" group="2" />
+        <geom class="shell" name="hardware_R_hip_roll_bearing" mesh="R_hip_roll_bearing" rgba="0.53 0.56 0.57 1" group="2" />
+        <geom class="shell" name="hardware_R_hip_pitch_pivot_pin" mesh="R_hip_pitch_pivot_pin" rgba="0.5 0.54 0.58 1" group="2" />
+        <geom class="shell" name="hardware_R_hip_pitch_pivot_retainer" mesh="R_hip_pitch_pivot_retainer" rgba="0.4 0.44 0.5 1" group="2" />
+        <geom class="shell" name="hardware_R_hip_pitch_pivot_left_spacer" mesh="R_hip_pitch_pivot_left_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+        <geom class="shell" name="hardware_R_hip_pitch_pivot_right_spacer" mesh="R_hip_pitch_pivot_right_spacer" rgba="0.3 0.37 0.43 1" group="2" />
+        <geom class="shell" name="hardware_R_hip_roll_bridge_monolith" mesh="R_hip_roll_bridge_monolith" rgba="0.34 0.41 0.47 1" group="2" />
+        <geom class="shell" name="hardware_R_hip_roll_servo_m3_fasteners" mesh="R_hip_roll_servo_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+        <geom class="shell" name="hardware_brass_R_hip_pitch" mesh="brass_R_hip_pitch" rgba="0.84 0.67 0.24 1" group="2" />
+        <geom class="shell" name="hardware_cover_screw_R_hip_pitch" mesh="cover_screw_R_hip_pitch" rgba="0.88 0.89 0.91 1" group="2" />
+      </body>
+      <body name="R_shoulder_pitch" pos="-0.0056525 -0.057746 0.202752">
+        <joint name="R_shoulder_pitch" type="hinge" axis="0 -0.996195 0.087156" limited="true" range="-0.959931 2.181662" />
+        <inertial pos="0.00111384527 -0.0114974057 0.00140876075" mass="0.0975857345" fullinertia="3.79611843e-05 2.33665759e-05 3.49932921e-05 -1.55468801e-06 3.30859577e-07 1.41130917e-06" />
+        <geom class="collision" name="R_shoulder_pitch_body_collision" type="box" pos="-4.75e-05 -0.015254 0.001448" size="0.012 0.013 0.016" friction="1.0 0.01 0.0005" />
+        <body name="R_shoulder_roll" pos="0 -0.023716 0.002075">
+          <joint name="R_shoulder_roll" type="hinge" axis="1 0 0" limited="true" range="-1.658063 -0.052360" />
+          <inertial pos="0.000643222058 0.000393930195 -0.0307315108" mass="0.139405271" fullinertia="0.000148389552 0.000157630173 2.90155061e-05 -1.19930163e-07 2.29067641e-06 2.32757564e-06" />
+          <geom class="collision" name="R_shoulder_roll_body_collision" type="capsule" fromto="-0.0023475 -3.8e-05 -0.011627 0.0006525 -3.8e-05 -0.080627" size="0.016" friction="1.0 0.01 0.0005" />
+          <body name="R_elbow_pitch" pos="0.00665 0 -0.095893">
+            <joint name="R_elbow_pitch" type="hinge" axis="0 -1 0" limited="true" range="-2.094395 0.949459" />
+            <inertial pos="0.0582084401 6.0574622e-05 -0.00546504179" mass="0.0839564942" fullinertia="1.66621792e-05 0.000118879187 0.000119740833 4.65084763e-07 1.2758107e-06 -4.49687943e-08" />
+            <geom class="collision" name="R_elbow_pitch_body_collision" type="capsule" fromto="0.0170025 -3.8e-05 -0.003734 0.1170025 0.001462 -0.007734" size="0.015" friction="1.0 0.01 0.0005" />
+            <geom class="shell" name="skin_forearm_R_stock_forearm_and_hand_0" mesh="forearm_R_stock_forearm_and_hand_0" material="source_swatch_0" />
+            <geom class="shell" name="skin_forearm_R_stock_forearm_and_hand_1" mesh="forearm_R_stock_forearm_and_hand_1" material="source_swatch_4" />
+            <geom class="shell" name="hardware_R_elbow_pitch_pivot_leaf" mesh="R_elbow_pitch_pivot_leaf" rgba="0.86 0.64 0.22 1" group="2" />
+            <geom class="shell" name="hardware_R_elbow_pitch_pivot_pin" mesh="R_elbow_pitch_pivot_pin" rgba="0.5 0.54 0.58 1" group="2" />
+          </body>
+          <geom class="shell" name="skin_upper_arm_R_shoulder_roll" mesh="upper_arm_R_shoulder_roll" material="source_swatch_0" />
+          <geom class="shell" name="skin_upper_arm_R_upper_arm" mesh="upper_arm_R_upper_arm" material="source_swatch_0" />
+          <geom class="shell" name="hardware_R_shoulder_roll_servo" mesh="R_shoulder_roll_servo" rgba="0.15 0.33 0.43 1" group="2" />
+          <geom class="shell" name="hardware_R_shoulder_roll_carrier" mesh="R_shoulder_roll_carrier" rgba="0.25 0.55 0.65 1" group="2" />
+          <geom class="shell" name="hardware_R_shoulder_roll_bearing" mesh="R_shoulder_roll_bearing" rgba="0.53 0.56 0.57 1" group="2" />
+          <geom class="shell" name="hardware_R_elbow_pitch_pivot_saddle" mesh="R_elbow_pitch_pivot_saddle" rgba="0.68 0.72 0.77 1" group="2" />
+          <geom class="shell" name="hardware_R_elbow_pitch_pivot_left_bushing" mesh="R_elbow_pitch_pivot_left_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+          <geom class="shell" name="hardware_R_elbow_pitch_pivot_right_bushing" mesh="R_elbow_pitch_pivot_right_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+          <geom class="shell" name="hardware_mount_R_shoulder_roll_carrier_pad" mesh="mount_R_shoulder_roll_carrier_pad" rgba="0.3 0.37 0.43 1" group="2" />
+          <geom class="shell" name="hardware_mount_R_upper_arm_bowden_stop" mesh="mount_R_upper_arm_bowden_stop" rgba="0.28 0.34 0.4 1" group="2" />
+          <geom class="shell" name="hardware_R_elbow_pitch_bowden_conn_arm_brass_a" mesh="R_elbow_pitch_bowden_conn_arm_brass_a" rgba="0.76 0.58 0.22 1" group="2" />
+          <geom class="shell" name="hardware_R_elbow_pitch_bowden_conn_arm_collet_a" mesh="R_elbow_pitch_bowden_conn_arm_collet_a" rgba="0.1 0.36 0.78 1" group="2" />
+          <geom class="shell" name="hardware_R_elbow_pitch_arm_cable_a" mesh="R_elbow_pitch_arm_cable_a" rgba="0.06 0.58 0.96 1" group="2" />
+          <geom class="shell" name="hardware_R_elbow_pitch_bowden_conn_arm_brass_b" mesh="R_elbow_pitch_bowden_conn_arm_brass_b" rgba="0.76 0.58 0.22 1" group="2" />
+          <geom class="shell" name="hardware_R_elbow_pitch_bowden_conn_arm_collet_b" mesh="R_elbow_pitch_bowden_conn_arm_collet_b" rgba="0.1 0.36 0.78 1" group="2" />
+          <geom class="shell" name="hardware_R_elbow_pitch_arm_cable_b" mesh="R_elbow_pitch_arm_cable_b" rgba="0.06 0.58 0.96 1" group="2" />
+          <geom class="shell" name="hardware_R_shoulder_roll_m3_fasteners" mesh="R_shoulder_roll_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+        </body>
+        <geom class="shell" name="skin_shoulder_pitch_R_shoulder" mesh="shoulder_pitch_R_shoulder" material="source_swatch_4" />
+        <geom class="shell" name="hardware_R_shoulder_pitch_u_bracket" mesh="R_shoulder_pitch_u_bracket" rgba="0.8 0.47 0.2 1" group="2" />
+        <geom class="shell" name="hardware_R_shoulder_pitch_idler_pin" mesh="R_shoulder_pitch_idler_pin" rgba="0.67 0.69 0.71 1" group="2" />
+        <geom class="shell" name="hardware_R_shoulder_pitch_horn_reference" mesh="R_shoulder_pitch_horn_reference" rgba="0.79 0.66 0.34 1" group="2" />
+        <geom class="shell" name="hardware_R_shoulder_roll_u_bracket" mesh="R_shoulder_roll_u_bracket" rgba="0.8 0.47 0.2 1" group="2" />
+        <geom class="shell" name="hardware_R_shoulder_roll_idler_pin" mesh="R_shoulder_roll_idler_pin" rgba="0.67 0.69 0.71 1" group="2" />
+        <geom class="shell" name="hardware_R_shoulder_roll_horn_reference" mesh="R_shoulder_roll_horn_reference" rgba="0.79 0.66 0.34 1" group="2" />
+        <geom class="shell" name="hardware_mount_R_shoulder_pitch_roll_bridge" mesh="mount_R_shoulder_pitch_roll_bridge" rgba="0.3 0.37 0.43 1" group="2" />
+      </body>
+      <geom class="shell" name="skin_head_head_0" mesh="head_head_0" material="source_swatch_0" />
+      <geom class="shell" name="skin_head_head_3" mesh="head_head_3" material="source_swatch_1" />
+      <geom class="shell" name="skin_head_head_4" mesh="head_head_4" material="source_swatch_2" />
+      <geom class="shell" name="skin_head_left_eye" mesh="head_left_eye" material="source_swatch_3" />
+      <geom class="shell" name="skin_head_right_eye" mesh="head_right_eye" material="source_swatch_3" />
+      <geom class="shell" name="skin_head_camera_graphic" mesh="head_camera_graphic" material="source_swatch_2" />
+      <geom class="shell" name="skin_torso_torso_0" mesh="torso_torso_0" material="source_swatch_0" />
+      <geom class="shell" name="skin_torso_torso_1" mesh="torso_torso_1" material="source_swatch_4" />
+      <geom class="shell" name="skin_torso_torso_2" mesh="torso_torso_2" material="source_swatch_5" />
+      <geom class="shell" name="skin_torso_torso_4" mesh="torso_torso_4" material="source_swatch_2" />
+      <geom class="shell" name="skin_torso_torso_7" mesh="torso_torso_7" material="source_swatch_6" />
+      <geom class="shell" name="skin_torso_blue_chest_indicator" mesh="torso_blue_chest_indicator" material="source_swatch_7" />
+      <geom class="shell" name="skin_torso_slate_waist" mesh="torso_slate_waist" material="source_swatch_8" />
+      <geom class="shell" name="skin_torso_cosmetic_fixed_waist_trim" mesh="torso_cosmetic_fixed_waist_trim" material="source_swatch_8" />
+      <geom class="shell" name="skin_pelvis_pelvis_0" mesh="pelvis_pelvis_0" material="source_swatch_0" />
+      <geom class="shell" name="skin_pelvis_pelvis_1" mesh="pelvis_pelvis_1" material="source_swatch_4" />
+      <geom class="shell" name="hardware_L_shoulder_pitch_servo" mesh="L_shoulder_pitch_servo" rgba="0.15 0.33 0.43 1" group="2" />
+      <geom class="shell" name="hardware_L_shoulder_pitch_carrier" mesh="L_shoulder_pitch_carrier" rgba="0.25 0.55 0.65 1" group="2" />
+      <geom class="shell" name="hardware_L_shoulder_pitch_bearing" mesh="L_shoulder_pitch_bearing" rgba="0.53 0.56 0.57 1" group="2" />
+      <geom class="shell" name="hardware_R_shoulder_pitch_servo" mesh="R_shoulder_pitch_servo" rgba="0.15 0.33 0.43 1" group="2" />
+      <geom class="shell" name="hardware_R_shoulder_pitch_carrier" mesh="R_shoulder_pitch_carrier" rgba="0.25 0.55 0.65 1" group="2" />
+      <geom class="shell" name="hardware_R_shoulder_pitch_bearing" mesh="R_shoulder_pitch_bearing" rgba="0.53 0.56 0.57 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_servo" mesh="L_elbow_pitch_servo" rgba="0.15 0.33 0.43 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_servo" mesh="R_elbow_pitch_servo" rgba="0.15 0.33 0.43 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_torso_mount" mesh="L_elbow_pitch_torso_mount" rgba="0.18 0.21 0.25 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_torso_mount" mesh="R_elbow_pitch_torso_mount" rgba="0.18 0.21 0.25 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_motor_drum" mesh="L_elbow_pitch_motor_drum" rgba="0.86 0.64 0.22 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_motor_drum" mesh="R_elbow_pitch_motor_drum" rgba="0.86 0.64 0.22 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_servo" mesh="L_hip_pitch_servo" rgba="0.15 0.33 0.43 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_servo" mesh="R_hip_pitch_servo" rgba="0.15 0.33 0.43 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_torso_mount" mesh="L_hip_pitch_torso_mount" rgba="0.18 0.21 0.25 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_torso_mount" mesh="R_hip_pitch_torso_mount" rgba="0.18 0.21 0.25 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_motor_drum" mesh="L_hip_pitch_motor_drum" rgba="0.86 0.64 0.22 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_motor_drum" mesh="R_hip_pitch_motor_drum" rgba="0.86 0.64 0.22 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_pivot_left_bushing" mesh="L_hip_pitch_pivot_left_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_pivot_left_bushing" mesh="R_hip_pitch_pivot_left_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_pivot_right_bushing" mesh="L_hip_pitch_pivot_right_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_pivot_right_bushing" mesh="R_hip_pitch_pivot_right_bushing" rgba="0.62 0.48 0.24 1" group="2" />
+      <geom class="shell" name="hardware_mount_L_shoulder_pitch_servo_ear_pad_1" mesh="mount_L_shoulder_pitch_servo_ear_pad_1" rgba="0.3 0.37 0.43 1" group="2" />
+      <geom class="shell" name="hardware_mount_R_shoulder_pitch_servo_ear_pad_1" mesh="mount_R_shoulder_pitch_servo_ear_pad_1" rgba="0.3 0.37 0.43 1" group="2" />
+      <geom class="shell" name="hardware_mount_L_shoulder_pitch_servo_ear_pad_2" mesh="mount_L_shoulder_pitch_servo_ear_pad_2" rgba="0.3 0.37 0.43 1" group="2" />
+      <geom class="shell" name="hardware_mount_R_shoulder_pitch_servo_ear_pad_2" mesh="mount_R_shoulder_pitch_servo_ear_pad_2" rgba="0.3 0.37 0.43 1" group="2" />
+      <geom class="shell" name="hardware_mount_rear_slot_screen" mesh="mount_rear_slot_screen" rgba="0.12 0.14 0.17 1" group="2" />
+      <geom class="shell" name="hardware_mount_head_neck_collar" mesh="mount_head_neck_collar" rgba="0.26 0.3 0.35 1" group="2" />
+      <geom class="shell" name="hardware_mount_head_esp32_tray" mesh="mount_head_esp32_tray" rgba="0.28 0.31 0.36 1" group="2" />
+      <geom class="shell" name="hardware_mount_head_oled_camera_carrier" mesh="mount_head_oled_camera_carrier" rgba="0.22 0.25 0.3 1" group="2" />
+      <geom class="shell" name="hardware_mount_head_speaker_ring" mesh="mount_head_speaker_ring" rgba="0.3 0.33 0.38 1" group="2" />
+      <geom class="shell" name="hardware_mount_head_amp_clip" mesh="mount_head_amp_clip" rgba="0.26 0.29 0.34 1" group="2" />
+      <geom class="shell" name="hardware_mount_chest_electronics_tray" mesh="mount_chest_electronics_tray" rgba="0.24 0.28 0.33 1" group="2" />
+      <geom class="shell" name="hardware_mount_back_battery_bay_frame" mesh="mount_back_battery_bay_frame" rgba="0.22 0.26 0.31 1" group="2" />
+      <geom class="shell" name="hardware_mount_back_battery_cartridge" mesh="mount_back_battery_cartridge" rgba="0.94 0.94 0.92 1" group="2" />
+      <geom class="shell" name="hardware_mount_back_led_diffuser" mesh="mount_back_led_diffuser" rgba="0.45 0.88 0.56 1" group="2" />
+      <geom class="shell" name="hardware_mount_back_dc_jack_bezel" mesh="mount_back_dc_jack_bezel" rgba="0.1 0.11 0.13 1" group="2" />
+      <geom class="shell" name="hardware_mount_chest_lower_truss" mesh="mount_chest_lower_truss" rgba="0.28 0.34 0.4 1" group="2" />
+      <geom class="shell" name="hardware_mount_chest_upper_truss" mesh="mount_chest_upper_truss" rgba="0.28 0.34 0.4 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_conn_top_brass_a" mesh="L_hip_pitch_bowden_conn_top_brass_a" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_conn_top_brass_a" mesh="R_hip_pitch_bowden_conn_top_brass_a" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_conn_top_collet_a" mesh="L_hip_pitch_bowden_conn_top_collet_a" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_conn_top_collet_a" mesh="R_hip_pitch_bowden_conn_top_collet_a" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_conn_bot_brass_a" mesh="L_hip_pitch_bowden_conn_bot_brass_a" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_conn_bot_brass_a" mesh="R_hip_pitch_bowden_conn_bot_brass_a" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_conn_bot_collet_a" mesh="L_hip_pitch_bowden_conn_bot_collet_a" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_conn_bot_collet_a" mesh="R_hip_pitch_bowden_conn_bot_collet_a" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_sheath_a" mesh="L_hip_pitch_bowden_sheath_a" rgba="0.9 0.44 0.1 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_sheath_a" mesh="R_hip_pitch_bowden_sheath_a" rgba="0.9 0.44 0.1 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_cable_a" mesh="L_hip_pitch_bowden_cable_a" rgba="0.06 0.58 0.96 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_cable_a" mesh="R_hip_pitch_bowden_cable_a" rgba="0.06 0.58 0.96 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_conn_top_brass_b" mesh="L_hip_pitch_bowden_conn_top_brass_b" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_conn_top_brass_b" mesh="R_hip_pitch_bowden_conn_top_brass_b" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_conn_top_collet_b" mesh="L_hip_pitch_bowden_conn_top_collet_b" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_conn_top_collet_b" mesh="R_hip_pitch_bowden_conn_top_collet_b" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_conn_bot_brass_b" mesh="L_hip_pitch_bowden_conn_bot_brass_b" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_conn_bot_brass_b" mesh="R_hip_pitch_bowden_conn_bot_brass_b" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_conn_bot_collet_b" mesh="L_hip_pitch_bowden_conn_bot_collet_b" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_conn_bot_collet_b" mesh="R_hip_pitch_bowden_conn_bot_collet_b" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_sheath_b" mesh="L_hip_pitch_bowden_sheath_b" rgba="0.9 0.44 0.1 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_sheath_b" mesh="R_hip_pitch_bowden_sheath_b" rgba="0.9 0.44 0.1 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_bowden_cable_b" mesh="L_hip_pitch_bowden_cable_b" rgba="0.06 0.58 0.96 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_bowden_cable_b" mesh="R_hip_pitch_bowden_cable_b" rgba="0.06 0.58 0.96 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_bowden_conn_chest_brass_a" mesh="L_elbow_pitch_bowden_conn_chest_brass_a" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_bowden_conn_chest_brass_a" mesh="R_elbow_pitch_bowden_conn_chest_brass_a" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_bowden_conn_chest_collet_a" mesh="L_elbow_pitch_bowden_conn_chest_collet_a" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_bowden_conn_chest_collet_a" mesh="R_elbow_pitch_bowden_conn_chest_collet_a" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_bowden_sheath_a" mesh="L_elbow_pitch_bowden_sheath_a" rgba="0.9 0.44 0.1 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_bowden_sheath_a" mesh="R_elbow_pitch_bowden_sheath_a" rgba="0.9 0.44 0.1 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_bowden_cable_a" mesh="L_elbow_pitch_bowden_cable_a" rgba="0.06 0.58 0.96 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_bowden_cable_a" mesh="R_elbow_pitch_bowden_cable_a" rgba="0.06 0.58 0.96 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_bowden_conn_chest_brass_b" mesh="L_elbow_pitch_bowden_conn_chest_brass_b" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_bowden_conn_chest_brass_b" mesh="R_elbow_pitch_bowden_conn_chest_brass_b" rgba="0.76 0.58 0.22 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_bowden_conn_chest_collet_b" mesh="L_elbow_pitch_bowden_conn_chest_collet_b" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_bowden_conn_chest_collet_b" mesh="R_elbow_pitch_bowden_conn_chest_collet_b" rgba="0.1 0.36 0.78 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_bowden_sheath_b" mesh="L_elbow_pitch_bowden_sheath_b" rgba="0.9 0.44 0.1 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_bowden_sheath_b" mesh="R_elbow_pitch_bowden_sheath_b" rgba="0.9 0.44 0.1 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_bowden_cable_b" mesh="L_elbow_pitch_bowden_cable_b" rgba="0.06 0.58 0.96 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_bowden_cable_b" mesh="R_elbow_pitch_bowden_cable_b" rgba="0.06 0.58 0.96 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_saddle_stop" mesh="L_hip_pitch_saddle_stop" rgba="0.48 0.54 0.6 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_saddle_stop" mesh="R_hip_pitch_saddle_stop" rgba="0.48 0.54 0.6 1" group="2" />
+      <geom class="shell" name="hardware_mount_pelvis_waist_monolith" mesh="mount_pelvis_waist_monolith" rgba="0.3 0.36 0.42 1" group="2" />
+      <geom class="shell" name="hardware_L_elbow_pitch_m3_fasteners" mesh="L_elbow_pitch_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+      <geom class="shell" name="hardware_L_hip_pitch_m3_fasteners" mesh="L_hip_pitch_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+      <geom class="shell" name="hardware_L_shoulder_pitch_m3_fasteners" mesh="L_shoulder_pitch_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+      <geom class="shell" name="hardware_R_elbow_pitch_m3_fasteners" mesh="R_elbow_pitch_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+      <geom class="shell" name="hardware_R_hip_pitch_m3_fasteners" mesh="R_hip_pitch_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+      <geom class="shell" name="hardware_R_shoulder_pitch_m3_fasteners" mesh="R_shoulder_pitch_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+      <geom class="shell" name="hardware_brass_base" mesh="brass_base" rgba="0.84 0.67 0.24 1" group="2" />
+      <geom class="shell" name="hardware_cover_screw_base" mesh="cover_screw_base" rgba="0.88 0.89 0.91 1" group="2" />
+      <geom class="shell" name="hardware_mount_waist_pelvis_m3_fasteners" mesh="mount_waist_pelvis_m3_fasteners" rgba="0.72 0.76 0.82 1" group="2" />
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="base" body2="L_hip_roll" />
+    <exclude body1="base" body2="L_shoulder_roll" />
+    <exclude body1="L_knee_pitch" body2="L_ankle_roll" />
+    <exclude body1="base" body2="R_hip_roll" />
+    <exclude body1="base" body2="R_shoulder_roll" />
+    <exclude body1="R_knee_pitch" body2="R_ankle_roll" />
+  </contact>
+  <actuator>
+    <position name="L_hip_pitch_servo" joint="L_hip_pitch" kp="22.0" kv="0.35" ctrlrange="-1.483530 1.483530" ctrllimited="true" forcelimited="true" forcerange="-2.080 2.080" />
+    <position name="L_hip_roll_servo" joint="L_hip_roll" kp="18.0" kv="0.30" ctrlrange="-0.139626 0.349066" ctrllimited="true" forcelimited="true" forcerange="-2.290 2.290" />
+    <position name="L_knee_pitch_servo" joint="L_knee_pitch" kp="24.0" kv="0.38" ctrlrange="-0.034907 2.129302" ctrllimited="true" forcelimited="true" forcerange="-2.710 2.710" />
+    <position name="L_ankle_pitch_servo" joint="L_ankle_pitch" kp="16.0" kv="0.25" ctrlrange="-0.872665 0.600393" ctrllimited="true" forcelimited="true" forcerange="-1.510 1.510" />
+    <position name="L_shoulder_pitch_servo" joint="L_shoulder_pitch" kp="9.0" kv="0.18" ctrlrange="-2.181662 0.959931" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="L_shoulder_roll_servo" joint="L_shoulder_roll" kp="9.0" kv="0.18" ctrlrange="0.052360 1.658063" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="L_elbow_pitch_servo" joint="L_elbow_pitch" kp="9.0" kv="0.18" ctrlrange="-0.949459 2.094395" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="R_hip_pitch_servo" joint="R_hip_pitch" kp="22.0" kv="0.35" ctrlrange="-1.483530 1.483530" ctrllimited="true" forcelimited="true" forcerange="-2.080 2.080" />
+    <position name="R_hip_roll_servo" joint="R_hip_roll" kp="18.0" kv="0.30" ctrlrange="-0.349066 0.139626" ctrllimited="true" forcelimited="true" forcerange="-2.290 2.290" />
+    <position name="R_knee_pitch_servo" joint="R_knee_pitch" kp="24.0" kv="0.38" ctrlrange="-2.129302 0.034907" ctrllimited="true" forcelimited="true" forcerange="-2.710 2.710" />
+    <position name="R_ankle_pitch_servo" joint="R_ankle_pitch" kp="16.0" kv="0.25" ctrlrange="-0.600393 0.872665" ctrllimited="true" forcelimited="true" forcerange="-1.510 1.510" />
+    <position name="R_shoulder_pitch_servo" joint="R_shoulder_pitch" kp="9.0" kv="0.18" ctrlrange="-0.959931 2.181662" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="R_shoulder_roll_servo" joint="R_shoulder_roll" kp="9.0" kv="0.18" ctrlrange="-1.658063 -0.052360" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+    <position name="R_elbow_pitch_servo" joint="R_elbow_pitch" kp="9.0" kv="0.18" ctrlrange="-2.094395 0.949459" ctrllimited="true" forcelimited="true" forcerange="-0.920 0.920" />
+  </actuator>
+  <sensor>
+    <gyro name="base_gyro" site="base_imu" />
+    <accelerometer name="base_accel" site="base_imu" />
+    <touch name="L_foot_touch" site="L_sole" />
+    <touch name="R_foot_touch" site="R_sole" />
+  </sensor>
+  <keyframe>
+    <key name="home" qpos="0 0 0.2742 1 0 0 0 0 0 0 0 0 0.191986 1.50098 -0 -0 -0 -0 -0 -0.191986 -1.50098" ctrl="0 0 0 0 0 0.191986 1.50098 -0 -0 -0 -0 -0 -0.191986 -1.50098" />
+  </keyframe>
+</mujoco>

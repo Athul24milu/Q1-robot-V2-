@@ -1,0 +1,100 @@
+{
+  "params": [
+    1.65,
+    17.93479318033167,
+    13.244880224845605,
+    25.361074556713586,
+    0.42006030787330223,
+    2.277539215948436,
+    4.984527566876619,
+    2.527017084632611,
+    2.311729215616915,
+    -2.2334648710822815,
+    1.7001462438945334,
+    32.25509584431747,
+    0.7219867851694334,
+    1.5961173650546367,
+    1.5554490982821143
+  ],
+  "param_names": [
+    "freq",
+    "crouch_kp",
+    "stride_hp",
+    "lift_kp",
+    "duty",
+    "hr_base",
+    "hr_sway",
+    "hr_phase",
+    "hp_bias",
+    "ap_bias",
+    "ankle_push",
+    "arm_swing",
+    "imu_p_kp",
+    "imu_r_kp",
+    "arm_bal_gain"
+  ],
+  "walk_10s": {
+    "score": 30.901,
+    "survived": true,
+    "fell_dir": "NONE",
+    "t_s": 10.0,
+    "dist_x_m": 3.14,
+    "dist_y_m": 0.299,
+    "speed_mps": 0.314,
+    "steps": 66,
+    "foot_hits": 0,
+    "min_z_mm": 265.6,
+    "avg_tilt": 8.7,
+    "max_tilt_deg": 12.5,
+    "peaks_pct": {
+      "L_hip_pitch": 100.0,
+      "L_hip_roll": 100.0,
+      "L_knee_pitch": 96.8,
+      "L_ankle_pitch": 100.0,
+      "L_shoulder_pitch": 100.0,
+      "L_shoulder_roll": 100.0,
+      "L_elbow_pitch": 100.0
+    },
+    "rms_pct": {
+      "L_hip_pitch": 48.0,
+      "L_hip_roll": 44.0,
+      "L_knee_pitch": 25.4,
+      "L_ankle_pitch": 46.6,
+      "L_shoulder_pitch": 33.9,
+      "L_shoulder_roll": 42.8,
+      "L_elbow_pitch": 16.6
+    }
+  },
+  "walk_20s": {
+    "score": 29.608,
+    "survived": false,
+    "fell_dir": "BACK",
+    "t_s": 19.04,
+    "dist_x_m": 5.845,
+    "dist_y_m": 0.408,
+    "speed_mps": 0.307,
+    "steps": 136,
+    "foot_hits": 0,
+    "min_z_mm": 263.2,
+    "avg_tilt": 9.0,
+    "max_tilt_deg": 28.2,
+    "peaks_pct": {
+      "L_hip_pitch": 100.0,
+      "L_hip_roll": 100.0,
+      "L_knee_pitch": 100.0,
+      "L_ankle_pitch": 100.0,
+      "L_shoulder_pitch": 100.0,
+      "L_shoulder_roll": 100.0,
+      "L_elbow_pitch": 100.0
+    },
+    "rms_pct": {
+      "L_hip_pitch": 51.2,
+      "L_hip_roll": 45.4,
+      "L_knee_pitch": 26.3,
+      "L_ankle_pitch": 47.8,
+      "L_shoulder_pitch": 35.1,
+      "L_shoulder_roll": 43.9,
+      "L_elbow_pitch": 16.9
+    }
+  }
+}

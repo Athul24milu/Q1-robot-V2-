@@ -1,0 +1,37 @@
+{
+  "video": "14_WALK_V2_LOW_LEAN_PASS.mp4",
+  "dur_s": 14.0,
+  "frames": 294,
+  "size_mb": 2.35,
+  "hr_base_deg": 0.8,
+  "hr_sway_deg": 0.8,
+  "dx_m": 1.291,
+  "dy_m": -0.159,
+  "speed_mps": 0.092,
+  "steps": 143,
+  "hits": 0,
+  "min_z_mm": 265.3,
+  "avg_roll_deg": 5.12,
+  "max_roll_deg": 10.93,
+  "avg_pitch_deg": 1.98,
+  "max_pitch_deg": 7.77,
+  "avg_rms_pct": 32.6,
+  "rms_pct": {
+    "hip_pitch": 34.3,
+    "knee_pitch": 22.4,
+    "hip_roll": 45.5,
+    "ankle_pitch": 40.7,
+    "shoulder_pitch": 21.1,
+    "shoulder_roll": 51.4,
+    "elbow_pitch": 12.6
+  },
+  "pk_pct": {
+    "hip_pitch": 100.0,
+    "knee_pitch": 99.4,
+    "hip_roll": 100.0,
+    "ankle_pitch": 100.0,
+    "shoulder_pitch": 85.1,
+    "shoulder_roll": 100.0,
+    "elbow_pitch": 80.2
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "video": "18_WALK_V2_SOFT_2.2x_FINAL.mp4",
+  "dur_s": 14.0,
+  "frames": 294,
+  "size_mb": 2.08,
+  "ap_ratio": 2.2,
+  "ap_kp": 16.0,
+  "ap_kv": 0.55,
+  "ap_sat_pct": 0.0,
+  "dx_m": 3.135,
+  "dy_m": -0.257,
+  "speed_mps": 0.224,
+  "steps": 45,
+  "hits": 0,
+  "min_z_mm": 265.9,
+  "avg_roll_deg": 3.5,
+  "max_roll_deg": 13.26,
+  "pitch_std_deg": 1.53,
+  "max_pitch_deg": 7.9,
+  "max_tilt_deg": 13.32,
+  "avg_rms_pct": 19.0,
+  "rms_pct": {
+    "hip_pitch": 35.7,
+    "knee_pitch": 14.4,
+    "hip_roll": 31.0,
+    "ankle_pitch": 29.7,
+    "shoulder_pitch": 10.1,
+    "shoulder_roll": 5.4,
+    "elbow_pitch": 7.0
+  },
+  "pk_pct": {
+    "hip_pitch": 89.3,
+    "knee_pitch": 78.5,
+    "hip_roll": 78.5,
+    "ankle_pitch": 87.5,
+    "shoulder_pitch": 26.7,
+    "shoulder_roll": 14.3,
+    "elbow_pitch": 13.4
+  }
+}

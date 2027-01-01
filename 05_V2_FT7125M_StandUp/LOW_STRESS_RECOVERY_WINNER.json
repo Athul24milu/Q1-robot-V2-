@@ -1,0 +1,116 @@
+{
+  "winner": "SOFT_arm0.30_ds1.0",
+  "kw": {
+    "ap_ratio": 2.2,
+    "gs": 0.55,
+    "arm_gs": 0.3,
+    "ds": 1.0,
+    "rise_s": 2.8,
+    "cosine": true,
+    "arm_relax_rise": true
+  },
+  "supine": {
+    "ok": true,
+    "t": 8.1,
+    "end": "273mm/0.2\u00b0",
+    "avgRMS": 31.8,
+    "avgSat": 6.7,
+    "maxSat": 29.5,
+    "rms": {
+      "hip_pitch": 32.5,
+      "hip_roll": 19.3,
+      "knee_pitch": 25.4,
+      "ankle_pitch": 10.1,
+      "shoulder_pitch": 56.6,
+      "shoulder_roll": 37.4,
+      "elbow_pitch": 41.2
+    },
+    "sat": {
+      "hip_pitch": 3.6,
+      "hip_roll": 0.2,
+      "knee_pitch": 1.1,
+      "ankle_pitch": 0.0,
+      "shoulder_pitch": 29.5,
+      "shoulder_roll": 7.3,
+      "elbow_pitch": 5.5
+    }
+  },
+  "left_side": {
+    "ok": true,
+    "t": 10.7,
+    "end": "273mm/0.2\u00b0",
+    "avgRMS": 32.2,
+    "avgSat": 7.4,
+    "maxSat": 25.6,
+    "rms": {
+      "hip_pitch": 31.4,
+      "hip_roll": 23.4,
+      "knee_pitch": 22.8,
+      "ankle_pitch": 10.0,
+      "shoulder_pitch": 50.9,
+      "shoulder_roll": 55.3,
+      "elbow_pitch": 31.6
+    },
+    "sat": {
+      "hip_pitch": 2.8,
+      "hip_roll": 0.1,
+      "knee_pitch": 0.8,
+      "ankle_pitch": 0.0,
+      "shoulder_pitch": 20.1,
+      "shoulder_roll": 25.6,
+      "elbow_pitch": 2.4
+    }
+  },
+  "right_side": {
+    "ok": true,
+    "t": 10.7,
+    "end": "273mm/0.2\u00b0",
+    "avgRMS": 32.0,
+    "avgSat": 7.4,
+    "maxSat": 25.6,
+    "rms": {
+      "hip_pitch": 30.9,
+      "hip_roll": 22.9,
+      "knee_pitch": 22.8,
+      "ankle_pitch": 9.6,
+      "shoulder_pitch": 50.9,
+      "shoulder_roll": 55.3,
+      "elbow_pitch": 31.6
+    },
+    "sat": {
+      "hip_pitch": 2.8,
+      "hip_roll": 0.1,
+      "knee_pitch": 0.8,
+      "ankle_pitch": 0.0,
+      "shoulder_pitch": 20.1,
+      "shoulder_roll": 25.6,
+      "elbow_pitch": 2.5
+    }
+  },
+  "prone": {
+    "ok": false,
+    "t": 11.4,
+    "end": "29mm/85.3\u00b0",
+    "avgRMS": 30.5,
+    "avgSat": 5.4,
+    "maxSat": 25.8,
+    "rms": {
+      "hip_pitch": 48.3,
+      "hip_roll": 22.6,
+      "knee_pitch": 21.5,
+      "ankle_pitch": 11.6,
+      "shoulder_pitch": 53.7,
+      "shoulder_roll": 23.9,
+      "elbow_pitch": 31.7
+    },
+    "sat": {
+      "hip_pitch": 7.8,
+      "hip_roll": 0.0,
+      "knee_pitch": 0.0,
+      "ankle_pitch": 0.1,
+      "shoulder_pitch": 25.8,
+      "shoulder_roll": 4.3,
+      "elbow_pitch": 0.0
+    }
+  }
+}

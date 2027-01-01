@@ -1,0 +1,32 @@
+{
+  "video": "19_SUPINE_SOFT_RECOVERY.mp4",
+  "dur_s": 8.09,
+  "frames": 177,
+  "size_mb": 0.86,
+  "caught": false,
+  "end_z_mm": 273.1,
+  "end_tilt_deg": 0.21,
+  "min_z_hold_mm": 273.1,
+  "max_tilt_hold_deg": 0.21,
+  "avg_rms_pct": 31.8,
+  "avg_sat_pct": 6.7,
+  "max_sat_pct": 29.5,
+  "rms_pct": {
+    "hip_pitch": 32.5,
+    "knee_pitch": 25.4,
+    "hip_roll": 19.3,
+    "ankle_pitch": 10.1,
+    "shoulder_pitch": 56.6,
+    "shoulder_roll": 37.4,
+    "elbow_pitch": 41.2
+  },
+  "sat_pct": {
+    "hip_pitch": 3.6,
+    "knee_pitch": 1.1,
+    "hip_roll": 0.2,
+    "ankle_pitch": 0.0,
+    "shoulder_pitch": 29.5,
+    "shoulder_roll": 7.3,
+    "elbow_pitch": 5.5
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "T3_Mini_1.5x_geared": {
+    "ar_tau": 0.44,
+    "extra_mass_g_each": 30,
+    "ar_kp_g": 18.0,
+    "x": [
+      3.31289997281578,
+      1.987830328655353,
+      1.3603993726368362,
+      1.3075285955966363,
+      1.843687935818981,
+      -2.4431940318869336,
+      6.986225322380952,
+      16.680008513962036,
+      1.0590893276628202,
+      0.7550213791795156
+    ],
+    "eval_20s": {
+      "ok": true,
+      "t": 20.0,
+      "dx": 2.46,
+      "dy": 0.38,
+      "steps_deb": 43,
+      "steps_raw": 124,
+      "hits": 0,
+      "min_z": 264.9,
+      "avg_roll": 7.2,
+      "max_roll": 14.73,
+      "avg_pitch": 1.88,
+      "max_pitch": 7.64,
+      "avg_rms": 31.0,
+      "rms": {
+        "hip_pitch": 26.0,
+        "hip_roll": 47.2,
+        "knee_pitch": 20.4,
+        "ankle_pitch": 40.4,
+        "ankle_roll": 76.1,
+        "shoulder_pitch": 16.0,
+        "shoulder_roll": 10.8,
+        "elbow_pitch": 11.3
+      },
+      "pk": {
+        "hip_pitch": 98.6,
+        "hip_roll": 100.0,
+        "knee_pitch": 79.3,
+        "ankle_pitch": 100.0,
+        "ankle_roll": 100.0,
+        "shoulder_pitch": 87.5,
+        "shoulder_roll": 40.4,
+        "elbow_pitch": 84.6
+      }
+    }
+  },
+  "T4_MG996R_0.92Nm": {
+    "ar_tau": 0.92,
+    "extra_mass_g_each": 55,
+    "ar_kp_g": 22.0,
+    "x": [
+      0.428060938149165,
+      3.0520170740186576,
+      1.581062720992347,
+      2.3359568603172782,
+      1.4845862776822891,
+      -2.1673375815081206,
+      6.277288204008859,
+      20.46545820193329,
+      1.0788939359513539,
+      0.8892457955249411
+    ],
+    "eval_20s": {
+      "ok": false,
+      "t": 20.0,
+      "dx": 1.0,
+      "dy": -0.05,
+      "steps_deb": 4,
+      "steps_raw": 191,
+      "hits": 0,
+      "min_z": 266.9,
+      "avg_roll": 4.25,
+      "max_roll": 7.92,
+      "avg_pitch": 0.99,
+      "max_pitch": 4.57,
+      "avg_rms": 29.9,
+      "rms": {
+        "hip_pitch": 27.4,
+        "hip_roll": 53.1,
+        "knee_pitch": 18.5,
+        "ankle_pitch": 36.0,
+        "ankle_roll": 60.1,
+        "shoulder_pitch": 19.6,
+        "shoulder_roll": 12.7,
+        "elbow_pitch": 11.8
+      },
+      "pk": {
+        "hip_pitch": 100.0,
+        "hip_roll": 100.0,
+        "knee_pitch": 90.1,
+        "ankle_pitch": 100.0,
+        "ankle_roll": 100.0,
+        "shoulder_pitch": 88.0,
+        "shoulder_roll": 38.3,
+        "elbow_pitch": 84.6
+      }
+    }
+  },
+  "T5_FT7125M_1.50Nm": {
+    "ar_tau": 1.5,
+    "extra_mass_g_each": 60,
+    "ar_kp_g": 26.0,
+    "x": [
+      1.084112640235269,
+      0.5347744650983011,
+      1.3493770148174011,
+      2.105207733995033,
+      1.9826701946017256,
+      -3.2013542957896153,
+      7.927958870490448,
+      16.206227531828805,
+      1.05,
+      0.7808562286459196
+    ],
+    "eval_20s": {
+      "ok": false,
+      "t": 20.0,
+      "dx": 0.96,
+      "dy": 0.21,
+      "steps_deb": 19,
+      "steps_raw": 205,
+      "hits": 0,
+      "min_z": 266.2,
+      "avg_roll": 4.52,
+      "max_roll": 10.77,
+      "avg_pitch": 1.78,
+      "max_pitch": 6.82,
+      "avg_rms": 29.2,
+      "rms": {
+        "hip_pitch": 34.2,
+        "hip_roll": 52.2,
+        "knee_pitch": 18.5,
+        "ankle_pitch": 42.6,
+        "ankle_roll": 42.7,
+        "shoulder_pitch": 18.6,
+        "shoulder_roll": 13.5,
+        "elbow_pitch": 11.4
+      },
+      "pk": {
+        "hip_pitch": 100.0,
+        "hip_roll": 100.0,
+        "knee_pitch": 87.5,
+        "ankle_pitch": 100.0,
+        "ankle_roll": 100.0,
+        "shoulder_pitch": 100.0,
+        "shoulder_roll": 49.1,
+        "elbow_pitch": 84.8
+      }
+    }
+  }
+}

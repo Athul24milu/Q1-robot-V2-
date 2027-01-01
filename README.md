@@ -266,3 +266,13 @@ Q1-robot-V2-/
 3. Verify all 3 power rails (`2S LiPo`, `6.5–6.8 V ≥12 A` buck, `6.0 V ≥10 A` buck) under load.
 4. Cut/bend `Ø2.0 mm` stainless bicycle spokes (`54.59`, `31.47`, `43.72`, `35.11 mm` C-to-C) + `Ø3.0 mm` steel rod (`94.34 mm` for `R_hip`) and verify smooth manual full-sweep travel before powering servos.
 5. Dry-fit `PETG` tolerances against real `FT7125M`, `DEAO 20kg`, `14× 625ZZ`, `4× 623ZZ`, `Ø5 mm` steel axles, and `M3×5×4` heat-set inserts before setting `fabrication_ready: true` or starting RL training.
+
+## 10. Full V2 Inspection Archive
+
+To keep the repository self-contained for full V2 inspection while excluding V1 assets and superseded STL archives, the following folders are also included:
+
+- **`05_V2_FT7125M_StandUp/`** — Complete FT7125M stand-up, fall-recovery, and locomotion development suite:
+  - `106` root scripts, MuJoCo XMLs (`meshdir` rewritten to `../sim_meshes` inside this repo), test result JSONs (including `WALK18_FINAL_RESULT.json`, `SUPINE19_SOFT_RESULT.json`, `FINAL_4OF4_VERIFIED.json`), and diagnostic PNG keyframe strips (`diag_prone_best.png`, `natural_walk_strip.png`, `prone_cases_ABC_strip.png`, `sit_strip.png`, `supine_final_strip.png`, `try_all_strip.png`, `v2_standup_keyframes.png`).
+  - `videos/` — All **22 MP4 recordings** (`01` through `19` plus full compilation recordings `Q1_V2_ALL_FALLS_STANDUP_PASS_RECORDING.mp4`, `Q1_V2_Prone_StandUp_Test_Recording.mp4`, `Q1_V2_WALKING_TEST_RECORDING.mp4`).
+- **`cad_scripts_v133/`** — Exact `v133` CAD/STL repair, Plate18 re-spacing, VTK sheet rendering, manifest builder, PDF assembly guide builder, and status/README generator scripts (`9` scripts).
+- **Intentionally excluded (kept clean):** V1 directories (`02_CAD_And_Simulation/`, `03_Printable_STLs_Bambu_A1/`, `04_3D_Assembly_Viewer/`, `Q1 ROBOT LEG TEST PRINT/`), `153` superseded/legacy STL dumps (`_superseded_*`, old unused `v108`–`v124` shells), `__pycache__/`, and `concat_*.txt` helper files.

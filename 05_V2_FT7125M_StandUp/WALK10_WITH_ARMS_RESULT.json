@@ -1,0 +1,74 @@
+{
+  "video": "16_WALK_V2_OpenLoop_WithArms_PASS.mp4",
+  "dur_s": 14.0,
+  "frames": 294,
+  "size_mb": 2.15,
+  "arm_sw_deg": 18.0,
+  "el_base_deg": 70.0,
+  "el_amp_deg": 14.0,
+  "sp_bias_deg": 0.0,
+  "check_10s": {
+    "ok": true,
+    "t": 10.0,
+    "dx": 2.225,
+    "dy": 0.128,
+    "v": 0.223,
+    "steps": 32,
+    "hits": 0,
+    "min_z_mm": 264.8,
+    "avg_roll_deg": 3.82,
+    "max_roll_deg": 13.99,
+    "max_tilt_deg": 14.0,
+    "avg_rms_pct": 23.4,
+    "rms_pct": {
+      "hip_pitch": 38.1,
+      "knee_pitch": 11.9,
+      "hip_roll": 30.2,
+      "ankle_pitch": 46.1,
+      "shoulder_pitch": 14.6,
+      "shoulder_roll": 11.0,
+      "elbow_pitch": 11.6
+    },
+    "pk_pct": {
+      "hip_pitch": 88.2,
+      "knee_pitch": 75.5,
+      "hip_roll": 80.4,
+      "ankle_pitch": 100.0,
+      "shoulder_pitch": 34.6,
+      "shoulder_roll": 37.1,
+      "elbow_pitch": 19.6
+    }
+  },
+  "check_20s": {
+    "ok": true,
+    "t": 20.0,
+    "dx": 4.612,
+    "dy": 0.254,
+    "v": 0.231,
+    "steps": 66,
+    "hits": 0,
+    "min_z_mm": 264.8,
+    "avg_roll_deg": 3.7,
+    "max_roll_deg": 13.99,
+    "max_tilt_deg": 14.0,
+    "avg_rms_pct": 23.3,
+    "rms_pct": {
+      "hip_pitch": 37.5,
+      "knee_pitch": 10.9,
+      "hip_roll": 30.3,
+      "ankle_pitch": 47.3,
+      "shoulder_pitch": 14.7,
+      "shoulder_roll": 10.9,
+      "elbow_pitch": 11.7
+    },
+    "pk_pct": {
+      "hip_pitch": 88.2,
+      "knee_pitch": 75.5,
+      "hip_roll": 80.4,
+      "ankle_pitch": 100.0,
+      "shoulder_pitch": 34.6,
+      "shoulder_roll": 37.1,
+      "elbow_pitch": 19.6
+    }
+  }
+}
