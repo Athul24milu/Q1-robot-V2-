@@ -230,7 +230,7 @@ Weight headroom scripts live in `tests_data/` (`test_v2_weight_headroom.py`, `te
 Q1-robot-V2-/
 ├── README.md                              # This file (complete V2 build + 96 OK / 29 FIX status)
 ├── PARTS_STATUS.json                      # Machine-readable 96 green OK / 29 red FIX status list
-├── V2_SPEC.md                             # Original V2 mechanical specification & margin gates
+├── V2_SPEC.md                             # Reconciled v133 spec & torso overlap audit (historical 6-plate note)
 ├── Q1_V2_Complete_Assembly_Guide.pdf      # 18-page PDF build & fastener guide (v131 renders)
 ├── Q1_V2_NoBowden_Hardware.step           # Master CadQuery B-Rep STEP hardware assembly
 ├── Q1_V2_NoBowden.xml                     # MuJoCo V2 model (meshdir="sim_meshes")
@@ -260,6 +260,9 @@ Q1-robot-V2-/
 ---
 
 ## 9. Physical Bench Gates Before Fabrication Sign-Off / RL Training
+
+- **Torso overlap reconciliation (`v133`, exact `manifold3d` check — details in [`V2_SPEC.md`](V2_SPEC.md#1-reconciled-torso--battery-bay-overlap-audit-v133-glb-vs-older-flag)):** The older `1,029.6 mm³` `V1__mount_back_battery_bay_frame` vs spine flag is **resolved** (`V2_back_battery_bay_frame` ^ `V2_chest_spine_backbone` = **`0.0000 mm³`**, `0.041 mm` min gap). Remaining minor items to fix with the 🔴 `Plate01` / `Plate21` updates: `top_L/R` battery-bay M3 pilot bores filled in (`35.25/35.25 mm³`), `side_L_hi/lo` sleeves partially clipped (`16.08/35.25 mm³`), `10.08 mm³` cartridge bottom-lip contact, `2.44 mm³` `front_brace ^ spine` strip, and `56.56 mm³` `V2_chest_front_brace ^ torso_torso_0_front`.
+- **Artifact revision note:** `Q1_V2_NoBowden_Hardware.step` (`15.29 MB`, `2026-12-30`) is the pre-`v131`/`v133` B-Rep baseline (`spine+cradles = 35.29 cm³` vs `v133` `41.37 cm³`), and `Q1_V2_Complete_Assembly_Guide.pdf` holds `v131` renders.
 
 1. Finish refining the **29 red-marked parts** listed in Section 1 and re-slice affected plates (`rc=0`).
 2. Bench-test one **DEAO 20kg** at `6.5–6.8 V` for real torque, backlash, and caliper-check height/ear thickness before ordering all 4.
