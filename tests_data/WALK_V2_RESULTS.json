@@ -1,0 +1,80 @@
+{
+  "params": [
+    1.6747574687093343,
+    31.744596566370046,
+    6.57490519815947,
+    18.79166438321492,
+    0.43220802719344,
+    3.0004994780630687,
+    7.58546782508762,
+    2.851035214329341,
+    2.525445677145191,
+    -6.001586857140134,
+    -3.4897814696899374,
+    8.596439261724955,
+    0.3237106117494021,
+    1.3458787529565297,
+    0.07725625352351104
+  ],
+  "param_names": [
+    "freq",
+    "crouch_kp",
+    "stride_hp",
+    "lift_kp",
+    "duty",
+    "hr_base",
+    "hr_sway",
+    "hr_phase",
+    "hp_bias",
+    "ap_bias",
+    "ankle_push",
+    "arm_swing",
+    "imu_p_kp",
+    "imu_r_kp",
+    "imu_kd"
+  ],
+  "walk_10s": {
+    "score": 29.851,
+    "survived": true,
+    "fell_dir": "NONE",
+    "t_s": 10.0,
+    "dist_x_m": 2.192,
+    "dist_y_m": 0.184,
+    "speed_mps": 0.219,
+    "steps": 36,
+    "foot_hits": 0,
+    "min_z_mm": 264.0,
+    "max_tilt_deg": 20.8,
+    "peaks_pct": {
+      "L_hip_pitch": 100.0,
+      "L_hip_roll": 100.0,
+      "L_knee_pitch": 100.0,
+      "L_ankle_pitch": 100.0,
+      "L_shoulder_pitch": 45.1,
+      "L_shoulder_roll": 73.7,
+      "L_elbow_pitch": 17.1
+    }
+  },
+  "walk_15s": {
+    "score": 38.995,
+    "survived": true,
+    "fell_dir": "NONE",
+    "t_s": 15.0,
+    "dist_x_m": 3.403,
+    "dist_y_m": 0.125,
+    "speed_mps": 0.227,
+    "steps": 53,
+    "foot_hits": 0,
+    "min_z_mm": 264.0,
+    "max_tilt_deg": 20.8,
+    "peaks_pct": {
+      "L_hip_pitch": 100.0,
+      "L_hip_roll": 100.0,
+      "L_knee_pitch": 100.0,
+      "L_ankle_pitch": 100.0,
+      "L_shoulder_pitch": 45.1,
+      "L_shoulder_roll": 75.8,
+      "L_elbow_pitch": 17.1
+    }
+  }
+}

@@ -1,0 +1,827 @@
+{
+  "drivetrain": "2x FT7125M (hip_pitch chest) + 4x DEAO 20kg (earless thigh/shin) + 8x MG996R",
+  "bearings": {
+    "625ZZ_main_joints_and_hip_roll_idler": 14,
+    "623ZZ_ankle_relay": 4
+  },
+  "pushrods": "4x \u00d82.0 mm stainless bicycle rim spokes (Z-bend) + 2x \u00d83.0 mm hardware steel rods (R_hip)",
+  "high_torque_subtotal_inr": 6596,
+  "fabrication_ready": false,
+  "hip_roll_safe_limits_deg": [
+    -5.0,
+    8.5
+  ],
+  "hip_pitch_4bar_limits_deg": [
+    -97.0,
+    46.0
+  ],
+  "rod_lengths_mm": {
+    "L_hip_c2c": 54.59,
+    "R_hip_c2c": 94.34,
+    "knee_c2c": 31.47,
+    "ankle_stg1_c2c": 43.72,
+    "ankle_stg2_c2c": 35.11
+  },
+  "rig_pins_cad_mm": {
+    "L_hp_horn": [
+      8.998,
+      23.875,
+      353.166
+    ],
+    "L_hp_pin": [
+      0.697,
+      27.756,
+      357.689
+    ],
+    "R_hp_horn_m": [
+      8.998,
+      -37.556,
+      390.754
+    ],
+    "R_hp_pin_m": [
+      0.372,
+      -41.73,
+      394.62
+    ],
+    "L_knee_horn": [
+      -0.3,
+      39.9,
+      178.7
+    ],
+    "L_knee_pin": [
+      6.057,
+      37.9,
+      185.76
+    ],
+    "L_ank_horn": [
+      -1.3,
+      41.4,
+      114.2
+    ],
+    "L_ank_pin1": [
+      -5.805,
+      39.65,
+      117.355
+    ],
+    "L_ank_relay": [
+      0.0,
+      44.8,
+      70.5
+    ],
+    "L_ank_pin2": [
+      -6.5,
+      44.8,
+      70.5
+    ]
+  },
+  "crank_clocking_deg": {
+    "hip_L": 146.1,
+    "hip_R": 149.6,
+    "knee": 48.0,
+    "ankle_stg1": 145.0,
+    "ankle_stg2": 180.0
+  },
+  "parts": {
+    "V2_L_hip_pitch_cradle": {
+      "owner": "base",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 6591.3,
+      "ok": true
+    },
+    "V2_R_hip_pitch_cradle": {
+      "owner": "base",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 6591.3,
+      "ok": true
+    },
+    "V2_chest_spine_backbone": {
+      "owner": "base",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 22107.7,
+      "ok": true
+    },
+    "V2_chest_front_brace": {
+      "owner": "base",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 3853.6,
+      "ok": true
+    },
+    "V2_L_hip_pitch_horn_10mm": {
+      "owner": "base",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 180.5,
+      "ok": true
+    },
+    "V2_L_hip_pitch_torque_tube": {
+      "owner": "L_hip_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 1491.5,
+      "ok": true
+    },
+    "V2_R_hip_pitch_torque_tube": {
+      "owner": "R_hip_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 1502.1,
+      "ok": true
+    },
+    "V2_L_hip_pitch_axle_5mm": {
+      "owner": "L_hip_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 775.0,
+      "ok": true
+    },
+    "V2_pelvis_dual_625zz_cradle": {
+      "owner": "base",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 46464.0,
+      "ok": true
+    },
+    "V2_L_hip_pitch_FT7125M_ref": {
+      "owner": "base",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 33679.8,
+      "ok": true
+    },
+    "V2_L_hip_pitch_spoke_rod": {
+      "owner": "base",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 188.1,
+      "ok": true
+    },
+    "V2_R_hip_pitch_steel_rod": {
+      "owner": "base",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 708.8,
+      "ok": true
+    },
+    "V2_L_hip_pitch_625ZZ_1_ref": {
+      "owner": "base",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 907.1,
+      "ok": true
+    },
+    "V2_L_hip_pitch_625ZZ_2_ref": {
+      "owner": "base",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 907.1,
+      "ok": true
+    },
+    "V2_L_knee_universal_carrier": {
+      "owner": "L_hip_roll",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 14298.1,
+      "ok": true
+    },
+    "V2_L_knee_horn_10mm": {
+      "owner": "L_hip_roll",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 147.6,
+      "ok": true
+    },
+    "V2_L_knee_crank_leaf": {
+      "owner": "L_knee_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 1928.3,
+      "ok": true
+    },
+    "V2_L_knee_axle_5mm": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 642.1,
+      "ok": true
+    },
+    "V2_L_knee_DEAO_ref": {
+      "owner": "L_hip_roll",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 33679.8,
+      "ok": true
+    },
+    "V2_L_knee_spoke_rod": {
+      "owner": "L_hip_roll",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 114.5,
+      "ok": true
+    },
+    "V2_L_knee_625ZZ_1_ref": {
+      "owner": "L_hip_roll",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 907.1,
+      "ok": true
+    },
+    "V2_L_knee_625ZZ_2_ref": {
+      "owner": "L_hip_roll",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 907.1,
+      "ok": true
+    },
+    "V2_L_ankle_universal_carrier": {
+      "owner": "L_knee_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 19397.7,
+      "ok": true
+    },
+    "V2_L_ankle_horn_10mm": {
+      "owner": "L_knee_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 71.9,
+      "ok": true
+    },
+    "V2_L_ankle_relay_shaft": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 106.7,
+      "ok": true
+    },
+    "V2_L_ankle_relay_arm_out": {
+      "owner": "L_knee_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 94.4,
+      "ok": true
+    },
+    "V2_L_ankle_relay_arm_in": {
+      "owner": "L_knee_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 130.5,
+      "ok": true
+    },
+    "V2_L_ankle_relay_623ZZ_1_ref": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 285.9,
+      "ok": true
+    },
+    "V2_L_ankle_relay_623ZZ_2_ref": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 285.9,
+      "ok": true
+    },
+    "V2_L_ankle_crank_leaf": {
+      "owner": "L_ankle_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 537.6,
+      "ok": true
+    },
+    "V2_L_ankle_axle_5mm": {
+      "owner": "L_ankle_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 508.8,
+      "ok": true
+    },
+    "V2_L_ankle_DEAO_ref": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 33679.8,
+      "ok": true
+    },
+    "V2_L_ankle_spoke_rod_1": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 150.4,
+      "ok": true
+    },
+    "V2_L_ankle_spoke_rod_2": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 126.0,
+      "ok": true
+    },
+    "V2_L_ankle_625ZZ_1_ref": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 907.1,
+      "ok": true
+    },
+    "V2_L_ankle_625ZZ_2_ref": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 907.1,
+      "ok": true
+    },
+    "V2_L_hip_roll_pelvis_yoke": {
+      "owner": "L_hip_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 17599.2,
+      "ok": true
+    },
+    "V2_L_hip_roll_thigh_cradle": {
+      "owner": "L_hip_roll",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 12026.1,
+      "ok": true
+    },
+    "V2_L_hip_roll_horn_disc": {
+      "owner": "L_hip_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 503.3,
+      "ok": true
+    },
+    "V2_L_hip_roll_625ZZ_ref": {
+      "owner": "L_hip_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 907.1,
+      "ok": true
+    },
+    "V2_L_hip_roll_idler_5mm": {
+      "owner": "L_hip_roll",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 139.1,
+      "ok": true
+    },
+    "V2_L_hip_roll_servo_ref": {
+      "owner": "L_hip_roll",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 33679.8,
+      "ok": true
+    },
+    "V2_L_foot_monolith": {
+      "owner": "L_ankle_pitch",
+      "printable": true,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 39089.2,
+      "ok": true
+    },
+    "V2_pelvis_brass_M3_0_ref": {
+      "owner": "base",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_pelvis_brass_M3_1_ref": {
+      "owner": "base",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_pelvis_brass_M3_2_ref": {
+      "owner": "base",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_pelvis_brass_M3_3_ref": {
+      "owner": "base",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_hip_pitch_brass_M3_0_ref": {
+      "owner": "L_hip_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_hip_pitch_brass_M3_1_ref": {
+      "owner": "L_hip_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_hip_pitch_brass_M3_2_ref": {
+      "owner": "L_hip_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_thigh_brass_M3_0_ref": {
+      "owner": "L_hip_roll",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_thigh_brass_M3_1_ref": {
+      "owner": "L_hip_roll",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_shin_brass_M3_0_ref": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_shin_brass_M3_1_ref": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_shin_brass_M3_2_ref": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_shin_brass_M3_3_ref": {
+      "owner": "L_knee_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_foot_brass_M3_0_ref": {
+      "owner": "L_ankle_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_foot_brass_M3_1_ref": {
+      "owner": "L_ankle_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_foot_brass_M3_2_ref": {
+      "owner": "L_ankle_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    },
+    "V2_L_foot_brass_M3_3_ref": {
+      "owner": "L_ankle_pitch",
+      "printable": false,
+      "valid": true,
+      "n_solids": 1,
+      "vol_mm3": 32.1,
+      "ok": true
+    }
+  },
+  "stls": [
+    {
+      "name": "V2_L_hip_pitch_cradle.stl",
+      "size_kb": 766.8
+    },
+    {
+      "name": "V2_R_hip_pitch_cradle.stl",
+      "size_kb": 765.0
+    },
+    {
+      "name": "V2_chest_spine_backbone.stl",
+      "size_kb": 922.9
+    },
+    {
+      "name": "V2_chest_front_brace.stl",
+      "size_kb": 333.5
+    },
+    {
+      "name": "V2_L_hip_pitch_horn_10mm.stl",
+      "size_kb": 100.5
+    },
+    {
+      "name": "V2_R_hip_pitch_horn_10mm.stl",
+      "size_kb": 103.7
+    },
+    {
+      "name": "V2_L_hip_pitch_torque_tube.stl",
+      "size_kb": 300.5
+    },
+    {
+      "name": "V2_R_hip_pitch_torque_tube.stl",
+      "size_kb": 307.3
+    },
+    {
+      "name": "V2_pelvis_dual_625zz_cradle.stl",
+      "size_kb": 2387.8
+    },
+    {
+      "name": "V2_L_knee_universal_carrier.stl",
+      "size_kb": 1290.3
+    },
+    {
+      "name": "V2_R_knee_universal_carrier.stl",
+      "size_kb": 1290.3
+    },
+    {
+      "name": "V2_L_knee_horn_10mm.stl",
+      "size_kb": 102.5
+    },
+    {
+      "name": "V2_R_knee_horn_10mm.stl",
+      "size_kb": 102.5
+    },
+    {
+      "name": "V2_L_knee_crank_leaf.stl",
+      "size_kb": 432.8
+    },
+    {
+      "name": "V2_R_knee_crank_leaf.stl",
+      "size_kb": 432.8
+    },
+    {
+      "name": "V2_L_ankle_universal_carrier.stl",
+      "size_kb": 1111.9
+    },
+    {
+      "name": "V2_R_ankle_universal_carrier.stl",
+      "size_kb": 1111.9
+    },
+    {
+      "name": "V2_L_ankle_horn_10mm.stl",
+      "size_kb": 96.7
+    },
+    {
+      "name": "V2_R_ankle_horn_10mm.stl",
+      "size_kb": 96.7
+    },
+    {
+      "name": "V2_L_ankle_relay_arm_out.stl",
+      "size_kb": 99.3
+    },
+    {
+      "name": "V2_R_ankle_relay_arm_out.stl",
+      "size_kb": 99.3
+    },
+    {
+      "name": "V2_L_ankle_relay_arm_in.stl",
+      "size_kb": 99.7
+    },
+    {
+      "name": "V2_R_ankle_relay_arm_in.stl",
+      "size_kb": 99.7
+    },
+    {
+      "name": "V2_L_ankle_crank_leaf.stl",
+      "size_kb": 216.5
+    },
+    {
+      "name": "V2_R_ankle_crank_leaf.stl",
+      "size_kb": 216.5
+    },
+    {
+      "name": "V2_L_hip_roll_pelvis_yoke.stl",
+      "size_kb": 594.2
+    },
+    {
+      "name": "V2_R_hip_roll_pelvis_yoke.stl",
+      "size_kb": 594.2
+    },
+    {
+      "name": "V2_L_hip_roll_thigh_cradle.stl",
+      "size_kb": 313.5
+    },
+    {
+      "name": "V2_R_hip_roll_thigh_cradle.stl",
+      "size_kb": 313.5
+    },
+    {
+      "name": "V2_L_hip_roll_horn_disc.stl",
+      "size_kb": 152.1
+    },
+    {
+      "name": "V2_R_hip_roll_horn_disc.stl",
+      "size_kb": 152.1
+    },
+    {
+      "name": "V2_L_foot_monolith.stl",
+      "size_kb": 510.5
+    },
+    {
+      "name": "V2_R_foot_monolith.stl",
+      "size_kb": 510.5
+    }
+  ],
+  "lr_interferences": [],
+  "internal_pocket_hits": [],
+  "hip_pitch_swept_hits": [],
+  "v124_consolidation": {
+    "viewer_version": "v124",
+    "canonical_mech_stls": 48,
+    "canonical_shell_stls": 66,
+    "total_canonical_stls": 114,
+    "bambu_a1_plates": 18,
+    "overall_shell_extents_mm": [
+      196.2,
+      211.65,
+      593.1
+    ],
+    "stock_reference_extents_mm": [
+      196.84,
+      211.65,
+      593.15
+    ],
+    "archived_folders": [
+      "_superseded_v116_v122/03_V116_SnapFit_Exact_Q1",
+      "_superseded_v116_v122/04_V122_HiddenM3_Exact_Q1"
+    ],
+    "repaired_v1_glb_meshes": [
+      "V1__L/R_elbow_pitch_motor_drum",
+      "V1__mount_L/R_shoulder_pitch_roll_bridge",
+      "V1__mount_L/R_upper_arm_bowden_stop"
+    ],
+    "residual_micro_overlaps_mm3": {
+      "foot_L_grey_sole_trim^V2_L_foot_monolith": 2.27,
+      "thigh_R_white_back^V2_R_hip_roll_pelvis_yoke": 0.0,
+      "button_head_bolts_inner_rim": 0.04
+    },
+    "fabrication_ready_note": "All CAD/STL/3MF assets consolidated; stays false pending user Bambu Studio visual slice preview + physical DEAO/M3 fit check."
+  },
+  "v126_exact_stock_q1": {
+    "viewer_version": "v126",
+    "canonical_mech_stls": 48,
+    "canonical_shell_stls": 63,
+    "total_canonical_stls": 111,
+    "bambu_a1_plates": 19,
+    "overall_shell_extents_mm": [
+      196.84,
+      211.65,
+      593.15
+    ],
+    "stock_reference_extents_mm": [
+      196.84,
+      211.65,
+      593.15
+    ],
+    "removed_v1_bricks_and_fake_hole_rings": 86,
+    "archived_folders": [
+      "_superseded_v116_v122/03_V116_SnapFit_Exact_Q1",
+      "_superseded_v116_v122/04_V122_HiddenM3_Exact_Q1",
+      "_superseded_v124_v1_swapped/06_V124_Legs_Pelvis_Forearm_Trim_2pc"
+    ],
+    "fabrication_ready_note": "Exact stock Q1 exterior restored (0.00 mm diff on all 3 axes, real sculpted fists/forearms, 0 unwanted exterior holes, 0 fake hole rings). Stays false until hidden internal mounting/clearances for legs/forearms are finalized + Bambu Studio preview + bench DEAO/M3 fit check."
+  },
+  "v129_digital_print_ready": {
+    "shell_envelope_mm": [
+      196.84,
+      211.65,
+      593.15
+    ],
+    "stock_diff_mm": 0.0,
+    "stls_manifold_a1_fit": "143/143 PASS (48 V2 mech + 95 shell, BAD=0)",
+    "shell_vs_hw_overlaps_gt_0_5_mm3": 0,
+    "shell_vs_shell_overlaps_gt_0_5_mm3": 0,
+    "stepped_m3_shell_bores": 36,
+    "hidden_flange_m3_locks": 16,
+    "bambu_plates_cli_sliced": "21/21 OK (0 G-code conflicts; 4 minor overhang notices on Plates 01, 07, 08, 17)",
+    "petg_g": 634.35,
+    "pla_g": 896.75,
+    "total_filament_g": 1531.1,
+    "total_print_time": "129h 35m 06s",
+    "master_3mf": "bambu_a1_plates/Q1_V2_All_21_Plates_Master_BambuA1.3mf",
+    "bench_check_note": "Physical DEAO 20kg, M3x5x4 heat-set insert, and stepped-bore screw fit check pending before setting fabrication_ready=true"
+  },
+  "v130_strict_bambu_print_ready": {
+    "strict_edge_audit_111_stls": "111/111 (oe=0, nm=0, rev=0, deg=0, wt=True)",
+    "repaired_spine_backbone": "352,658 tris / 3,147 nm -> 27,470 tris / 0 nm / 0 rev / 0 deg (87.47 cm3)",
+    "rebuilt_ankle_cuffs": "4/4 smooth connected U-arches (758-1220 tris, 0 needles/shreds, 0.00 mm3 vs 625ZZ/carrier/crank/foot_monolith)",
+    "rebuilt_knee_cuffs": "4/4 clean 2.2mm curved cuffs with solid \u00d89.2mm M3 boss",
+    "rebuilt_forearms": "8/8 stepped M3 holes with solid \u00d89.6mm internal bosses + 1.56-1.70mm flat clamping shelf",
+    "plate_recheck_bambu_cli": "Plate01 (183.47g, 11.47h), Plate12 (68.47g, 6.23h), Plate18 (64.81g, 4.85h, 0 warnings)",
+    "total_filament_g": 1495.76,
+    "total_print_time": "125h 36m 22s",
+    "master_3mf_mb": 9.08
+  },
+  "v131_real_life_bearing_and_mesh_fixes": {
+    "mechanical_stls": 56,
+    "shell_stls": 63,
+    "total_stls": 119,
+    "plate04_pcs": 26,
+    "master_3mf_objects": 126,
+    "master_3mf_mb": 9.46,
+    "bearing_steel_hits_all_14_625zz_and_4_623zz": "0.00 mm3 (26/26 analytic checks PASS!)",
+    "split_parts_added": [
+      "V2_L/R_hip_pitch_spacer_sleeve (12.40 mm)",
+      "V2_L/R_hip_pitch_output_flange (4-bolt PCD 12)",
+      "V2_L/R_knee_tongue_hub (11.94 mm span)",
+      "V2_L/R_ankle_spacer_washer (1.43 mm)"
+    ],
+    "relay_arms_cleared": "0.00 mm3 vs 623ZZ #1 shield (was 41.91/34.02 mm3)",
+    "spine_cleaned": "22,670 tris, 1 solid, wt=True, wind=True, 87.47 cm3 (0.0004 mm3 specks dropped)",
+    "floating_islands_flattened_z0": [
+      "torso_torso_0_back (2)",
+      "torso_torso_1_trim (3)",
+      "torso_slate_waist (3)",
+      "shin_L/R_white_back (2 ea)"
+    ],
+    "bambu_cli_recheck": "Plate01/04/10/16/18/19 all rc=0 Success (0 warnings on P04/P10/P16/P18/P19!)",
+    "total_petg_g": 627.95,
+    "total_pla_g": 854.14,
+    "total_filament_g": 1482.09,
+    "total_print_time": "124h 37m 26s",
+    "assembly_guide_pdf": "06_Q1_V2_NoBowden_CAD/Q1_V2_Complete_Assembly_Guide.pdf (18 pages, 10.64 MB)",
+    "honest_open_items": [
+      "V2_chest_spine_backbone retains 9,754 tiny non-planar micro-tris + 1 overhang notice (wait for clean B-Rep CAD re-export if desired)",
+      "hip_pitch_R/L upper rim & shin_R/L back thin ears simplified cleanly (<10 um) but physical dry-fit check still needed",
+      "ankle_L_grey_cuff ^ foot_L_white_upper ~421 mm3 hidden seating overlap",
+      "DEAO 20kg caliper check + M3/insert bench test required before fabrication_ready=true"
+    ]
+  },
+  "cad_version": "v133",
+  "note": "v133 review fixes applied (37 FIX items, B-Rep spine restored, 3-pt foot/sole M3 mounts, TRUE thick torso/arm walls); pending bench DEAO/M3/insert dry-fit before RL training."
+}

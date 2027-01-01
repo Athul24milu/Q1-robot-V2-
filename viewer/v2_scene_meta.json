@@ -1,0 +1,1711 @@
+{
+  "parts": {
+    "SHELL__head_head_3": {
+      "cat": "shell",
+      "label": "head_visor_front (smoked visor + Z=568 concentric tapered cam funnel + OLED pocket, 2.75mm clear of OLED)",
+      "plate": "printable_stls_shells/02_Grey_Charcoal_Shells_2pc/head_visor_front.stl"
+    },
+    "V1__L_elbow_pitch_arm_cable_a": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_arm_cable_a"
+    },
+    "V1__L_elbow_pitch_arm_cable_b": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_arm_cable_b"
+    },
+    "V1__L_elbow_pitch_bowden_cable_a": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_cable_a"
+    },
+    "V1__L_elbow_pitch_bowden_cable_b": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_cable_b"
+    },
+    "V1__L_elbow_pitch_bowden_conn_arm_brass_a": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_conn_arm_brass_a"
+    },
+    "V1__L_elbow_pitch_bowden_conn_arm_brass_b": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_conn_arm_brass_b"
+    },
+    "V1__L_elbow_pitch_bowden_conn_arm_collet_a": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_conn_arm_collet_a"
+    },
+    "V1__L_elbow_pitch_bowden_conn_arm_collet_b": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_conn_arm_collet_b"
+    },
+    "V1__L_elbow_pitch_bowden_conn_chest_brass_a": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_conn_chest_brass_a"
+    },
+    "V1__L_elbow_pitch_bowden_conn_chest_brass_b": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_conn_chest_brass_b"
+    },
+    "V1__L_elbow_pitch_bowden_conn_chest_collet_a": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_conn_chest_collet_a"
+    },
+    "V1__L_elbow_pitch_bowden_conn_chest_collet_b": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_conn_chest_collet_b"
+    },
+    "V1__L_elbow_pitch_bowden_sheath_a": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_sheath_a"
+    },
+    "V1__L_elbow_pitch_bowden_sheath_b": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_bowden_sheath_b"
+    },
+    "V1__L_elbow_pitch_m3_fasteners": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_m3_fasteners"
+    },
+    "V1__L_elbow_pitch_motor_drum": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_motor_drum"
+    },
+    "V1__L_elbow_pitch_pivot_leaf": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_pivot_leaf"
+    },
+    "V1__L_elbow_pitch_pivot_left_bushing": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_pivot_left_bushing"
+    },
+    "V1__L_elbow_pitch_pivot_pin": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_pivot_pin"
+    },
+    "V1__L_elbow_pitch_pivot_right_bushing": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_pivot_right_bushing"
+    },
+    "V1__L_elbow_pitch_pivot_saddle": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_pivot_saddle"
+    },
+    "V1__L_elbow_pitch_servo": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_servo"
+    },
+    "V1__L_elbow_pitch_torso_mount": {
+      "cat": "v1_kept",
+      "label": "L_elbow_pitch_torso_mount"
+    },
+    "V1__L_shoulder_pitch_bearing": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_pitch_bearing"
+    },
+    "V1__L_shoulder_pitch_carrier": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_pitch_carrier"
+    },
+    "V1__L_shoulder_pitch_horn_reference": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_pitch_horn_reference"
+    },
+    "V1__L_shoulder_pitch_idler_pin": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_pitch_idler_pin"
+    },
+    "V1__L_shoulder_pitch_m3_fasteners": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_pitch_m3_fasteners"
+    },
+    "V1__L_shoulder_pitch_servo": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_pitch_servo"
+    },
+    "V1__L_shoulder_pitch_u_bracket": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_pitch_u_bracket"
+    },
+    "V1__L_shoulder_roll_bearing": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_roll_bearing"
+    },
+    "V1__L_shoulder_roll_carrier": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_roll_carrier"
+    },
+    "V1__L_shoulder_roll_horn_reference": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_roll_horn_reference"
+    },
+    "V1__L_shoulder_roll_idler_pin": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_roll_idler_pin"
+    },
+    "V1__L_shoulder_roll_m3_fasteners": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_roll_m3_fasteners"
+    },
+    "V1__L_shoulder_roll_servo": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_roll_servo"
+    },
+    "V1__L_shoulder_roll_u_bracket": {
+      "cat": "v1_kept",
+      "label": "L_shoulder_roll_u_bracket"
+    },
+    "V1__R_elbow_pitch_arm_cable_a": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_arm_cable_a"
+    },
+    "V1__R_elbow_pitch_arm_cable_b": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_arm_cable_b"
+    },
+    "V1__R_elbow_pitch_bowden_cable_a": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_cable_a"
+    },
+    "V1__R_elbow_pitch_bowden_cable_b": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_cable_b"
+    },
+    "V1__R_elbow_pitch_bowden_conn_arm_brass_a": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_conn_arm_brass_a"
+    },
+    "V1__R_elbow_pitch_bowden_conn_arm_brass_b": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_conn_arm_brass_b"
+    },
+    "V1__R_elbow_pitch_bowden_conn_arm_collet_a": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_conn_arm_collet_a"
+    },
+    "V1__R_elbow_pitch_bowden_conn_arm_collet_b": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_conn_arm_collet_b"
+    },
+    "V1__R_elbow_pitch_bowden_conn_chest_brass_a": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_conn_chest_brass_a"
+    },
+    "V1__R_elbow_pitch_bowden_conn_chest_brass_b": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_conn_chest_brass_b"
+    },
+    "V1__R_elbow_pitch_bowden_conn_chest_collet_a": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_conn_chest_collet_a"
+    },
+    "V1__R_elbow_pitch_bowden_conn_chest_collet_b": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_conn_chest_collet_b"
+    },
+    "V1__R_elbow_pitch_bowden_sheath_a": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_sheath_a"
+    },
+    "V1__R_elbow_pitch_bowden_sheath_b": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_bowden_sheath_b"
+    },
+    "V1__R_elbow_pitch_m3_fasteners": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_m3_fasteners"
+    },
+    "V1__R_elbow_pitch_motor_drum": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_motor_drum"
+    },
+    "V1__R_elbow_pitch_pivot_leaf": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_pivot_leaf"
+    },
+    "V1__R_elbow_pitch_pivot_left_bushing": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_pivot_left_bushing"
+    },
+    "V1__R_elbow_pitch_pivot_pin": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_pivot_pin"
+    },
+    "V1__R_elbow_pitch_pivot_right_bushing": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_pivot_right_bushing"
+    },
+    "V1__R_elbow_pitch_pivot_saddle": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_pivot_saddle"
+    },
+    "V1__R_elbow_pitch_servo": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_servo"
+    },
+    "V1__R_elbow_pitch_torso_mount": {
+      "cat": "v1_kept",
+      "label": "R_elbow_pitch_torso_mount"
+    },
+    "V1__R_shoulder_pitch_bearing": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_pitch_bearing"
+    },
+    "V1__R_shoulder_pitch_carrier": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_pitch_carrier"
+    },
+    "V1__R_shoulder_pitch_horn_reference": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_pitch_horn_reference"
+    },
+    "V1__R_shoulder_pitch_idler_pin": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_pitch_idler_pin"
+    },
+    "V1__R_shoulder_pitch_m3_fasteners": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_pitch_m3_fasteners"
+    },
+    "V1__R_shoulder_pitch_servo": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_pitch_servo"
+    },
+    "V1__R_shoulder_pitch_u_bracket": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_pitch_u_bracket"
+    },
+    "V1__R_shoulder_roll_bearing": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_roll_bearing"
+    },
+    "V1__R_shoulder_roll_carrier": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_roll_carrier"
+    },
+    "V1__R_shoulder_roll_horn_reference": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_roll_horn_reference"
+    },
+    "V1__R_shoulder_roll_idler_pin": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_roll_idler_pin"
+    },
+    "V1__R_shoulder_roll_m3_fasteners": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_roll_m3_fasteners"
+    },
+    "V1__R_shoulder_roll_servo": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_roll_servo"
+    },
+    "V1__R_shoulder_roll_u_bracket": {
+      "cat": "v1_kept",
+      "label": "R_shoulder_roll_u_bracket"
+    },
+    "V1__mount_L_shoulder_pitch_roll_bridge": {
+      "cat": "v1_kept",
+      "label": "mount_L_shoulder_pitch_roll_bridge"
+    },
+    "V1__mount_L_shoulder_pitch_servo_ear_pad_1": {
+      "cat": "v1_kept",
+      "label": "mount_L_shoulder_pitch_servo_ear_pad_1"
+    },
+    "V1__mount_L_shoulder_pitch_servo_ear_pad_2": {
+      "cat": "v1_kept",
+      "label": "mount_L_shoulder_pitch_servo_ear_pad_2"
+    },
+    "V1__mount_L_shoulder_roll_carrier_pad": {
+      "cat": "v1_kept",
+      "label": "mount_L_shoulder_roll_carrier_pad"
+    },
+    "V1__mount_L_upper_arm_bowden_stop": {
+      "cat": "v1_kept",
+      "label": "mount_L_upper_arm_bowden_stop"
+    },
+    "V1__mount_R_shoulder_pitch_roll_bridge": {
+      "cat": "v1_kept",
+      "label": "mount_R_shoulder_pitch_roll_bridge"
+    },
+    "V1__mount_R_shoulder_pitch_servo_ear_pad_1": {
+      "cat": "v1_kept",
+      "label": "mount_R_shoulder_pitch_servo_ear_pad_1"
+    },
+    "V1__mount_R_shoulder_pitch_servo_ear_pad_2": {
+      "cat": "v1_kept",
+      "label": "mount_R_shoulder_pitch_servo_ear_pad_2"
+    },
+    "V1__mount_R_shoulder_roll_carrier_pad": {
+      "cat": "v1_kept",
+      "label": "mount_R_shoulder_roll_carrier_pad"
+    },
+    "V1__mount_R_upper_arm_bowden_stop": {
+      "cat": "v1_kept",
+      "label": "mount_R_upper_arm_bowden_stop"
+    },
+    "V1__mount_back_battery_bay_frame": {
+      "cat": "v1_kept",
+      "label": "mount_back_battery_bay_frame"
+    },
+    "V1__mount_back_battery_cartridge": {
+      "cat": "v1_kept",
+      "label": "mount_back_battery_cartridge"
+    },
+    "V1__mount_back_dc_jack_bezel": {
+      "cat": "v1_kept",
+      "label": "mount_back_dc_jack_bezel"
+    },
+    "V1__mount_back_led_diffuser": {
+      "cat": "v1_kept",
+      "label": "mount_back_led_diffuser"
+    },
+    "V1__mount_chest_electronics_tray": {
+      "cat": "v1_kept",
+      "label": "mount_chest_electronics_tray"
+    },
+    "V1__mount_head_amp_clip": {
+      "cat": "v1_kept",
+      "label": "mount_head_amp_clip"
+    },
+    "V1__mount_head_esp32_tray": {
+      "cat": "v1_kept",
+      "label": "mount_head_esp32_tray"
+    },
+    "V1__mount_head_neck_collar": {
+      "cat": "v1_kept",
+      "label": "mount_head_neck_collar"
+    },
+    "V1__mount_head_oled_camera_carrier": {
+      "cat": "v1_kept",
+      "label": "mount_head_oled_camera_carrier"
+    },
+    "V1__mount_head_speaker_ring": {
+      "cat": "v1_kept",
+      "label": "mount_head_speaker_ring"
+    },
+    "V1__mount_rear_slot_screen": {
+      "cat": "v1_kept",
+      "label": "mount_rear_slot_screen"
+    },
+    "V2__V2_L_ankle_625ZZ_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_ankle_625ZZ_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_ankle_625ZZ_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_ankle_625ZZ_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_ankle_DEAO_ref": {
+      "cat": "v2_servo",
+      "label": "V2_L_ankle_DEAO_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_ankle_axle_5mm": {
+      "cat": "v2_metal",
+      "label": "V2_L_ankle_axle_5mm",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": false
+    },
+    "V2__V2_L_ankle_crank_leaf": {
+      "cat": "v2_mech",
+      "label": "V2_L_ankle_crank_leaf",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": true
+    },
+    "V2__V2_L_ankle_horn_10mm": {
+      "cat": "v2_horn",
+      "label": "V2_L_ankle_horn_10mm",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": true
+    },
+    "V2__V2_L_ankle_relay_623ZZ_1_ref": {
+      "cat": "v2_other",
+      "label": "V2_L_ankle_relay_623ZZ_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_ankle_relay_623ZZ_2_ref": {
+      "cat": "v2_other",
+      "label": "V2_L_ankle_relay_623ZZ_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_ankle_relay_arm_in": {
+      "cat": "v2_horn",
+      "label": "V2_L_ankle_relay_arm_in",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": true
+    },
+    "V2__V2_L_ankle_relay_arm_out": {
+      "cat": "v2_horn",
+      "label": "V2_L_ankle_relay_arm_out",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": true
+    },
+    "V2__V2_L_ankle_relay_shaft": {
+      "cat": "v2_metal",
+      "label": "V2_L_ankle_relay_shaft",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_ankle_spoke_rod_1": {
+      "cat": "v2_metal",
+      "label": "V2_L_ankle_spoke_rod_1",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_ankle_spoke_rod_2": {
+      "cat": "v2_metal",
+      "label": "V2_L_ankle_spoke_rod_2",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_ankle_universal_carrier": {
+      "cat": "v2_shin",
+      "label": "V2_L_ankle_universal_carrier",
+      "plate": "Plate 02 (Left Leg PETG, 3h 15m)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": true
+    },
+    "V2__V2_L_foot_brass_M3_0_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_foot_brass_M3_0_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": false
+    },
+    "V2__V2_L_foot_brass_M3_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_foot_brass_M3_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": false
+    },
+    "V2__V2_L_foot_brass_M3_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_foot_brass_M3_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": false
+    },
+    "V2__V2_L_foot_brass_M3_3_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_foot_brass_M3_3_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": false
+    },
+    "V2__V2_L_foot_monolith": {
+      "cat": "v2_shin",
+      "label": "V2_L_foot_monolith",
+      "plate": "Plate 06 (Center-Shaft V2 Feet PETG, 4h 32m)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": true
+    },
+    "V2__V2_L_hip_pitch_625ZZ_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_hip_pitch_625ZZ_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_L_hip_pitch_625ZZ_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_hip_pitch_625ZZ_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_L_hip_pitch_FT7125M_ref": {
+      "cat": "v2_servo",
+      "label": "V2_L_hip_pitch_FT7125M_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_L_hip_pitch_axle_5mm": {
+      "cat": "v2_metal",
+      "label": "V2_L_hip_pitch_axle_5mm",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": false
+    },
+    "V2__V2_L_hip_pitch_brass_M3_0_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_hip_pitch_brass_M3_0_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": false
+    },
+    "V2__V2_L_hip_pitch_brass_M3_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_hip_pitch_brass_M3_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": false
+    },
+    "V2__V2_L_hip_pitch_brass_M3_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_hip_pitch_brass_M3_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": false
+    },
+    "V2__V2_L_hip_pitch_horn_10mm": {
+      "cat": "v2_horn",
+      "label": "V2_L_hip_pitch_horn_10mm",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": true
+    },
+    "V2__V2_L_hip_pitch_spoke_rod": {
+      "cat": "v2_metal",
+      "label": "V2_L_hip_pitch_spoke_rod",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_L_hip_pitch_torque_tube": {
+      "cat": "v2_mech",
+      "label": "V2_L_hip_pitch_torque_tube",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": true
+    },
+    "V2__V2_L_hip_roll_625ZZ_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_hip_roll_625ZZ_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": false
+    },
+    "V2__V2_L_hip_roll_horn_disc": {
+      "cat": "v2_horn",
+      "label": "V2_L_hip_roll_horn_disc",
+      "plate": "Plate 05 (HipRoll PETG, 4h 51m)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": true
+    },
+    "V2__V2_L_hip_roll_idler_5mm": {
+      "cat": "v2_metal",
+      "label": "V2_L_hip_roll_idler_5mm",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_L_hip_roll_pelvis_yoke": {
+      "cat": "v2_chest",
+      "label": "V2_L_hip_roll_pelvis_yoke",
+      "plate": "Plate 05 (HipRoll PETG, 4h 51m)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": true
+    },
+    "V2__V2_L_hip_roll_servo_ref": {
+      "cat": "v2_servo",
+      "label": "V2_L_hip_roll_servo_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_L_hip_roll_thigh_cradle": {
+      "cat": "v2_thigh",
+      "label": "V2_L_hip_roll_thigh_cradle",
+      "plate": "Plate 05 (HipRoll PETG, 4h 51m)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": true
+    },
+    "V2__V2_L_knee_625ZZ_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_knee_625ZZ_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_L_knee_625ZZ_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_knee_625ZZ_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_L_knee_DEAO_ref": {
+      "cat": "v2_servo",
+      "label": "V2_L_knee_DEAO_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_L_knee_axle_5mm": {
+      "cat": "v2_metal",
+      "label": "V2_L_knee_axle_5mm",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_knee_crank_leaf": {
+      "cat": "v2_mech",
+      "label": "V2_L_knee_crank_leaf",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": true
+    },
+    "V2__V2_L_knee_horn_10mm": {
+      "cat": "v2_horn",
+      "label": "V2_L_knee_horn_10mm",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": true
+    },
+    "V2__V2_L_knee_spoke_rod": {
+      "cat": "v2_metal",
+      "label": "V2_L_knee_spoke_rod",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_L_knee_universal_carrier": {
+      "cat": "v2_thigh",
+      "label": "V2_L_knee_universal_carrier",
+      "plate": "Plate 02 (Left Leg PETG, 3h 15m)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": true
+    },
+    "V2__V2_L_shin_brass_M3_0_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_shin_brass_M3_0_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_shin_brass_M3_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_shin_brass_M3_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_shin_brass_M3_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_shin_brass_M3_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_shin_brass_M3_3_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_shin_brass_M3_3_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_L_thigh_brass_M3_0_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_thigh_brass_M3_0_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_L_thigh_brass_M3_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_L_thigh_brass_M3_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_R_ankle_625ZZ_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_ankle_625ZZ_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_ankle_625ZZ_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_ankle_625ZZ_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_ankle_DEAO_ref": {
+      "cat": "v2_servo",
+      "label": "V2_R_ankle_DEAO_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_ankle_axle_5mm": {
+      "cat": "v2_metal",
+      "label": "V2_R_ankle_axle_5mm",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": false
+    },
+    "V2__V2_R_ankle_crank_leaf": {
+      "cat": "v2_mech",
+      "label": "V2_R_ankle_crank_leaf",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": true
+    },
+    "V2__V2_R_ankle_horn_10mm": {
+      "cat": "v2_horn",
+      "label": "V2_R_ankle_horn_10mm",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": true
+    },
+    "V2__V2_R_ankle_relay_623ZZ_1_ref": {
+      "cat": "v2_other",
+      "label": "V2_R_ankle_relay_623ZZ_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_ankle_relay_623ZZ_2_ref": {
+      "cat": "v2_other",
+      "label": "V2_R_ankle_relay_623ZZ_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_ankle_relay_arm_in": {
+      "cat": "v2_horn",
+      "label": "V2_R_ankle_relay_arm_in",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": true
+    },
+    "V2__V2_R_ankle_relay_arm_out": {
+      "cat": "v2_horn",
+      "label": "V2_R_ankle_relay_arm_out",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": true
+    },
+    "V2__V2_R_ankle_relay_shaft": {
+      "cat": "v2_metal",
+      "label": "V2_R_ankle_relay_shaft",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_ankle_spoke_rod_1": {
+      "cat": "v2_metal",
+      "label": "V2_R_ankle_spoke_rod_1",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_ankle_spoke_rod_2": {
+      "cat": "v2_metal",
+      "label": "V2_R_ankle_spoke_rod_2",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_ankle_universal_carrier": {
+      "cat": "v2_shin",
+      "label": "V2_R_ankle_universal_carrier",
+      "plate": "Plate 03 (Right Leg PETG, 3h 16m)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": true
+    },
+    "V2__V2_R_foot_brass_M3_0_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_foot_brass_M3_0_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": false
+    },
+    "V2__V2_R_foot_brass_M3_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_foot_brass_M3_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": false
+    },
+    "V2__V2_R_foot_brass_M3_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_foot_brass_M3_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": false
+    },
+    "V2__V2_R_foot_brass_M3_3_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_foot_brass_M3_3_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": false
+    },
+    "V2__V2_R_foot_monolith": {
+      "cat": "v2_shin",
+      "label": "V2_R_foot_monolith",
+      "plate": "Plate 06 (Center-Shaft V2 Feet PETG, 4h 32m)",
+      "sdf_mm": null,
+      "owner": "L_ankle_pitch",
+      "printable": true
+    },
+    "V2__V2_R_hip_pitch_625ZZ_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_hip_pitch_625ZZ_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_R_hip_pitch_625ZZ_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_hip_pitch_625ZZ_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_R_hip_pitch_FT7125M_ref": {
+      "cat": "v2_servo",
+      "label": "V2_R_hip_pitch_FT7125M_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_R_hip_pitch_axle_5mm": {
+      "cat": "v2_metal",
+      "label": "V2_R_hip_pitch_axle_5mm",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": false
+    },
+    "V2__V2_R_hip_pitch_brass_M3_0_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_hip_pitch_brass_M3_0_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": false
+    },
+    "V2__V2_R_hip_pitch_brass_M3_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_hip_pitch_brass_M3_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": false
+    },
+    "V2__V2_R_hip_pitch_brass_M3_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_hip_pitch_brass_M3_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": false
+    },
+    "V2__V2_R_hip_pitch_horn_10mm": {
+      "cat": "v2_horn",
+      "label": "V2_R_hip_pitch_horn_10mm",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": true
+    },
+    "V2__V2_R_hip_pitch_steel_rod": {
+      "cat": "v2_metal",
+      "label": "V2_R_hip_pitch_steel_rod",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": null,
+      "printable": false
+    },
+    "V2__V2_R_hip_pitch_torque_tube": {
+      "cat": "v2_mech",
+      "label": "V2_R_hip_pitch_torque_tube",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": true
+    },
+    "V2__V2_R_hip_roll_625ZZ_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_hip_roll_625ZZ_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": false
+    },
+    "V2__V2_R_hip_roll_horn_disc": {
+      "cat": "v2_horn",
+      "label": "V2_R_hip_roll_horn_disc",
+      "plate": "Plate 05 (HipRoll PETG, 4h 51m)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": true
+    },
+    "V2__V2_R_hip_roll_idler_5mm": {
+      "cat": "v2_metal",
+      "label": "V2_R_hip_roll_idler_5mm",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_R_hip_roll_pelvis_yoke": {
+      "cat": "v2_chest",
+      "label": "V2_R_hip_roll_pelvis_yoke",
+      "plate": "Plate 05 (HipRoll PETG, 4h 51m)",
+      "sdf_mm": null,
+      "owner": "L_hip_pitch",
+      "printable": true
+    },
+    "V2__V2_R_hip_roll_servo_ref": {
+      "cat": "v2_servo",
+      "label": "V2_R_hip_roll_servo_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_R_hip_roll_thigh_cradle": {
+      "cat": "v2_thigh",
+      "label": "V2_R_hip_roll_thigh_cradle",
+      "plate": "Plate 05 (HipRoll PETG, 4h 51m)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": true
+    },
+    "V2__V2_R_knee_625ZZ_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_knee_625ZZ_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_R_knee_625ZZ_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_knee_625ZZ_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_R_knee_DEAO_ref": {
+      "cat": "v2_servo",
+      "label": "V2_R_knee_DEAO_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_R_knee_axle_5mm": {
+      "cat": "v2_metal",
+      "label": "V2_R_knee_axle_5mm",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_knee_crank_leaf": {
+      "cat": "v2_mech",
+      "label": "V2_R_knee_crank_leaf",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": true
+    },
+    "V2__V2_R_knee_horn_10mm": {
+      "cat": "v2_horn",
+      "label": "V2_R_knee_horn_10mm",
+      "plate": "Plate 04 (100% Solid PETG, 1h 29m)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": true
+    },
+    "V2__V2_R_knee_spoke_rod": {
+      "cat": "v2_metal",
+      "label": "V2_R_knee_spoke_rod",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_R_knee_universal_carrier": {
+      "cat": "v2_thigh",
+      "label": "V2_R_knee_universal_carrier",
+      "plate": "Plate 03 (Right Leg PETG, 3h 16m)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": true
+    },
+    "V2__V2_R_shin_brass_M3_0_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_shin_brass_M3_0_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_shin_brass_M3_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_shin_brass_M3_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_shin_brass_M3_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_shin_brass_M3_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_shin_brass_M3_3_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_shin_brass_M3_3_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_knee_pitch",
+      "printable": false
+    },
+    "V2__V2_R_thigh_brass_M3_0_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_thigh_brass_M3_0_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_R_thigh_brass_M3_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_R_thigh_brass_M3_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "L_hip_roll",
+      "printable": false
+    },
+    "V2__V2_chest_front_brace": {
+      "cat": "v2_chest",
+      "label": "V2_chest_front_brace",
+      "plate": "Plate 01 (4-Post Cage + Pelvis U-Bridge, 6h 22m)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": true
+    },
+    "V2__V2_chest_spine_backbone": {
+      "cat": "v2_chest",
+      "label": "V2 Unified Chest Spine Backbone (+ L/R Hip Cradles + Battery Boss L)",
+      "plate": "printable_stls/V2_chest_spine_backbone.stl"
+    },
+    "V2__V2_pelvis_brass_M3_0_ref": {
+      "cat": "v2_metal",
+      "label": "V2_pelvis_brass_M3_0_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_pelvis_brass_M3_1_ref": {
+      "cat": "v2_metal",
+      "label": "V2_pelvis_brass_M3_1_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_pelvis_brass_M3_2_ref": {
+      "cat": "v2_metal",
+      "label": "V2_pelvis_brass_M3_2_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_pelvis_brass_M3_3_ref": {
+      "cat": "v2_metal",
+      "label": "V2_pelvis_brass_M3_3_ref",
+      "plate": "Hardware (purchased)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": false
+    },
+    "V2__V2_pelvis_dual_625zz_cradle": {
+      "cat": "v2_chest",
+      "label": "V2_pelvis_dual_625zz_cradle",
+      "plate": "Plate 01 (4-Post Cage + Pelvis U-Bridge, 6h 22m)",
+      "sdf_mm": null,
+      "owner": "base",
+      "printable": true
+    },
+    "V2__V2_head_esp_rail_bracket": {
+      "cat": "v2_head",
+      "label": "V2 ESP32-S3 Rail Bracket (SEPARATE printable part!)",
+      "plate": "printable_stls/V2_head_esp_rail_bracket.stl"
+    },
+    "SHELL__head_head_0": {
+      "cat": "shell",
+      "label": "head_white_single (1-piece exact Q1 head + deg-6 clean speaker dome + 40mm ring + 19 grille + internal 2-bolt rib)",
+      "plate": "printable_stls_shells/01_White_Shells_2pc/head_white_single.stl"
+    },
+    "SHELL__torso_torso_0_front": {
+      "cat": "shell",
+      "label": "torso_torso_0_front (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/torso_torso_0_front.stl"
+    },
+    "SHELL__torso_torso_0_back": {
+      "cat": "shell",
+      "label": "torso_torso_0_back (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/torso_torso_0_back.stl"
+    },
+    "SHELL__shoulder_pitch_L_shoulder_front": {
+      "cat": "shell",
+      "label": "shoulder_pitch_L_shoulder_front (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/shoulder_pitch_L_shoulder_front.stl"
+    },
+    "SHELL__shoulder_pitch_L_shoulder_back": {
+      "cat": "shell",
+      "label": "shoulder_pitch_L_shoulder_back (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/shoulder_pitch_L_shoulder_back.stl"
+    },
+    "SHELL__shoulder_pitch_R_shoulder_front": {
+      "cat": "shell",
+      "label": "shoulder_pitch_R_shoulder_front (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/shoulder_pitch_R_shoulder_front.stl"
+    },
+    "SHELL__shoulder_pitch_R_shoulder_back": {
+      "cat": "shell",
+      "label": "shoulder_pitch_R_shoulder_back (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/shoulder_pitch_R_shoulder_back.stl"
+    },
+    "SHELL__upper_arm_L_shoulder_roll_front": {
+      "cat": "shell",
+      "label": "upper_arm_L_shoulder_roll_front (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/upper_arm_L_shoulder_roll_front.stl"
+    },
+    "SHELL__upper_arm_L_shoulder_roll_back": {
+      "cat": "shell",
+      "label": "upper_arm_L_shoulder_roll_back (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/upper_arm_L_shoulder_roll_back.stl"
+    },
+    "SHELL__upper_arm_R_shoulder_roll_front": {
+      "cat": "shell",
+      "label": "upper_arm_R_shoulder_roll_front (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/upper_arm_R_shoulder_roll_front.stl"
+    },
+    "SHELL__upper_arm_R_shoulder_roll_back": {
+      "cat": "shell",
+      "label": "upper_arm_R_shoulder_roll_back (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/upper_arm_R_shoulder_roll_back.stl"
+    },
+    "SHELL__upper_arm_L_upper_arm_front": {
+      "cat": "shell",
+      "label": "upper_arm_L_upper_arm_front (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/upper_arm_L_upper_arm_front.stl"
+    },
+    "SHELL__upper_arm_L_upper_arm_back": {
+      "cat": "shell",
+      "label": "upper_arm_L_upper_arm_back (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/upper_arm_L_upper_arm_back.stl"
+    },
+    "SHELL__upper_arm_R_upper_arm_front": {
+      "cat": "shell",
+      "label": "upper_arm_R_upper_arm_front (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/upper_arm_R_upper_arm_front.stl"
+    },
+    "SHELL__upper_arm_R_upper_arm_back": {
+      "cat": "shell",
+      "label": "upper_arm_R_upper_arm_back (0 exterior holes \u00b7 stepped lip + hidden joint-rim M3\u00d76 tab)",
+      "plate": "printable_stls_shells/05_V123_HiddenFlangeM3_Exact_Q1/upper_arm_R_upper_arm_back.stl"
+    },
+    "V2__V2_neck_post_core": {
+      "cat": "v2_head",
+      "label": "V2 Bolted A-Frame Neck Post Core (bolted to L/R upper motor units + 2x front head M3 @ Z=519.5 + wire tunnel)",
+      "plate": "printable_stls/V2_neck_post_core.stl"
+    },
+    "V2__V2_ref_neck_brass_M3_0": {
+      "cat": "v2_head",
+      "label": "Neck Front M3\u00d75\u00d74 Brass Insert #1 (horizontal)"
+    },
+    "V2__V2_ref_neck_bolt_M3_0": {
+      "cat": "v2_head",
+      "label": "Neck Front M3\u00d710 Bolt #1 (straight-in hex key!)"
+    },
+    "V2__V2_ref_neck_brass_M3_1": {
+      "cat": "v2_head",
+      "label": "Neck Front M3\u00d75\u00d74 Brass Insert #2 (horizontal)"
+    },
+    "V2__V2_ref_neck_bolt_M3_1": {
+      "cat": "v2_head",
+      "label": "Neck Front M3\u00d710 Bolt #2 (straight-in hex key!)"
+    },
+    "V2__V2_ref_neck_saddle_brass_0": {
+      "cat": "v2_head",
+      "label": "Neck Saddle M3\u00d75\u00d74 Brass Insert (L upper motor unit)"
+    },
+    "V2__V2_ref_neck_saddle_bolt_0": {
+      "cat": "v2_head",
+      "label": "Neck Saddle M3\u00d710 Bolt (L vertical clamp)"
+    },
+    "V2__V2_ref_neck_saddle_brass_1": {
+      "cat": "v2_head",
+      "label": "Neck Saddle M3\u00d75\u00d74 Brass Insert (R upper motor unit)"
+    },
+    "V2__V2_ref_neck_saddle_bolt_1": {
+      "cat": "v2_head",
+      "label": "Neck Saddle M3\u00d710 Bolt (R vertical clamp)"
+    },
+    "V2__V2_ref_shell_ins_T_WAIST_L": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (T_WAIST_L)"
+    },
+    "V2__V2_ref_shell_ins_T_WAIST_R": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (T_WAIST_R)"
+    },
+    "V2__V2_ref_shell_ins_T_NECK_L": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (T_NECK_L)"
+    },
+    "V2__V2_ref_shell_ins_T_NECK_R": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (T_NECK_R)"
+    },
+    "V2__V2_ref_shell_ins_UA_L_TOP": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (UA_L_TOP)"
+    },
+    "V2__V2_ref_shell_ins_UA_L_TOP_IN": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (UA_L_TOP_IN)"
+    },
+    "V2__V2_ref_shell_ins_UA_R_TOP": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (UA_R_TOP)"
+    },
+    "V2__V2_ref_shell_ins_UA_R_TOP_IN": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (UA_R_TOP_IN)"
+    },
+    "V2__V2_ref_shell_ins_SR_L_OUT": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (SR_L_OUT)"
+    },
+    "V2__V2_ref_shell_ins_SR_L_IN": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (SR_L_IN)"
+    },
+    "V2__V2_ref_shell_ins_SR_R_OUT": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (SR_R_OUT)"
+    },
+    "V2__V2_ref_shell_ins_SR_R_IN": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (SR_R_IN)"
+    },
+    "V2__V2_ref_shell_ins_SP_L_TOP_R": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (SP_L_TOP_R)"
+    },
+    "V2__V2_ref_shell_ins_SP_L_TOP_M": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (SP_L_TOP_M)"
+    },
+    "V2__V2_ref_shell_ins_SP_R_TOP_R": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (SP_R_TOP_R)"
+    },
+    "V2__V2_ref_shell_ins_SP_R_TOP_M": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d75\u00d74 Brass Insert (SP_R_TOP_M)"
+    },
+    "V2__V2_ref_shell_bolt_T_WAIST_L": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Button-Head Bolt (T_WAIST_L)"
+    },
+    "V2__V2_ref_shell_bolt_T_WAIST_R": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Button-Head Bolt (T_WAIST_R)"
+    },
+    "V2__V2_ref_shell_bolt_T_NECK_L": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Button-Head Bolt (T_NECK_L)"
+    },
+    "V2__V2_ref_shell_bolt_T_NECK_R": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Button-Head Bolt (T_NECK_R)"
+    },
+    "V2__V2_ref_shell_bolt_UA_L_TOP": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Bolt (UA_L_TOP)"
+    },
+    "V2__V2_ref_shell_bolt_UA_L_TOP_IN": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Button-Head Bolt (UA_L_TOP_IN)"
+    },
+    "V2__V2_ref_shell_bolt_UA_R_TOP": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Bolt (UA_R_TOP)"
+    },
+    "V2__V2_ref_shell_bolt_UA_R_TOP_IN": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Button-Head Bolt (UA_R_TOP_IN)"
+    },
+    "V2__V2_ref_shell_bolt_SR_L_OUT": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Bolt (SR_L_OUT)"
+    },
+    "V2__V2_ref_shell_bolt_SR_L_IN": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Button-Head Bolt (SR_L_IN)"
+    },
+    "V2__V2_ref_shell_bolt_SR_R_OUT": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Bolt (SR_R_OUT)"
+    },
+    "V2__V2_ref_shell_bolt_SR_R_IN": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Button-Head Bolt (SR_R_IN)"
+    },
+    "V2__V2_ref_shell_bolt_SP_L_TOP_R": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Bolt (SP_L_TOP_R)"
+    },
+    "V2__V2_ref_shell_bolt_SP_L_TOP_M": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Bolt (SP_L_TOP_M)"
+    },
+    "V2__V2_ref_shell_bolt_SP_R_TOP_R": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Bolt (SP_R_TOP_R)"
+    },
+    "V2__V2_ref_shell_bolt_SP_R_TOP_M": {
+      "cat": "v2_metal",
+      "label": "Hidden Flange M3\u00d76 Bolt (SP_R_TOP_M)"
+    },
+    "SHELL__forearm_L_white_upper": {
+      "cat": "shell",
+      "label": "forearm_L_white_upper (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/forearm_L_white_upper.stl"
+    },
+    "SHELL__forearm_L_white_lower": {
+      "cat": "shell",
+      "label": "forearm_L_white_lower (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/forearm_L_white_lower.stl"
+    },
+    "SHELL__forearm_R_white_upper": {
+      "cat": "shell",
+      "label": "forearm_R_white_upper (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/forearm_R_white_upper.stl"
+    },
+    "SHELL__forearm_R_white_lower": {
+      "cat": "shell",
+      "label": "forearm_R_white_lower (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/forearm_R_white_lower.stl"
+    },
+    "SHELL__forearm_L_grey_cuff_upper": {
+      "cat": "shell",
+      "label": "forearm_L_grey_cuff_upper (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/forearm_L_grey_cuff_upper.stl"
+    },
+    "SHELL__forearm_L_grey_cuff_lower": {
+      "cat": "shell",
+      "label": "forearm_L_grey_cuff_lower (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/forearm_L_grey_cuff_lower.stl"
+    },
+    "SHELL__forearm_R_grey_cuff_upper": {
+      "cat": "shell",
+      "label": "forearm_R_grey_cuff_upper (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/forearm_R_grey_cuff_upper.stl"
+    },
+    "SHELL__forearm_R_grey_cuff_lower": {
+      "cat": "shell",
+      "label": "forearm_R_grey_cuff_lower (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/forearm_R_grey_cuff_lower.stl"
+    },
+    "SHELL__torso_torso_1_trim": {
+      "cat": "shell",
+      "label": "torso_torso_1_trim (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/torso_torso_1_trim.stl"
+    },
+    "SHELL__torso_torso_2_trim": {
+      "cat": "shell",
+      "label": "torso_torso_2_trim (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/torso_torso_2_trim.stl"
+    },
+    "SHELL__torso_slate_waist": {
+      "cat": "shell",
+      "label": "torso_slate_waist (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/torso_slate_waist.stl"
+    },
+    "SHELL__torso_cosmetic_fixed_waist_trim": {
+      "cat": "shell",
+      "label": "torso_cosmetic_fixed_waist_trim (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/torso_cosmetic_fixed_waist_trim.stl"
+    },
+    "SHELL__torso_blue_chest_indicator": {
+      "cat": "shell",
+      "label": "torso_blue_chest_indicator (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/torso_blue_chest_indicator.stl"
+    },
+    "SHELL__pelvis_white_front": {
+      "cat": "shell",
+      "label": "pelvis_white_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/pelvis_white_front.stl"
+    },
+    "SHELL__pelvis_white_back": {
+      "cat": "shell",
+      "label": "pelvis_white_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/pelvis_white_back.stl"
+    },
+    "SHELL__pelvis_grey_collar_front": {
+      "cat": "shell",
+      "label": "pelvis_grey_collar_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/pelvis_grey_collar_front.stl"
+    },
+    "SHELL__pelvis_grey_collar_back": {
+      "cat": "shell",
+      "label": "pelvis_grey_collar_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/pelvis_grey_collar_back.stl"
+    },
+    "SHELL__hip_pitch_L_white_front": {
+      "cat": "shell",
+      "label": "hip_pitch_L_white_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/hip_pitch_L_white_front.stl"
+    },
+    "SHELL__hip_pitch_L_white_back": {
+      "cat": "shell",
+      "label": "hip_pitch_L_white_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/hip_pitch_L_white_back.stl"
+    },
+    "SHELL__hip_pitch_R_white_front": {
+      "cat": "shell",
+      "label": "hip_pitch_R_white_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/hip_pitch_R_white_front.stl"
+    },
+    "SHELL__hip_pitch_R_white_back": {
+      "cat": "shell",
+      "label": "hip_pitch_R_white_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/hip_pitch_R_white_back.stl"
+    },
+    "SHELL__hip_pitch_L_grey_cap": {
+      "cat": "shell",
+      "label": "hip_pitch_L_grey_cap (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/hip_pitch_L_grey_cap.stl"
+    },
+    "SHELL__hip_pitch_R_grey_cap": {
+      "cat": "shell",
+      "label": "hip_pitch_R_grey_cap (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/hip_pitch_R_grey_cap.stl"
+    },
+    "SHELL__thigh_L_hip_roll_front": {
+      "cat": "shell",
+      "label": "thigh_L_hip_roll_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/thigh_L_hip_roll_front.stl"
+    },
+    "SHELL__thigh_L_hip_roll_back": {
+      "cat": "shell",
+      "label": "thigh_L_hip_roll_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/thigh_L_hip_roll_back.stl"
+    },
+    "SHELL__thigh_R_hip_roll_front": {
+      "cat": "shell",
+      "label": "thigh_R_hip_roll_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/thigh_R_hip_roll_front.stl"
+    },
+    "SHELL__thigh_R_hip_roll_back": {
+      "cat": "shell",
+      "label": "thigh_R_hip_roll_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/thigh_R_hip_roll_back.stl"
+    },
+    "SHELL__thigh_L_white_front": {
+      "cat": "shell",
+      "label": "thigh_L_white_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/thigh_L_white_front.stl"
+    },
+    "SHELL__thigh_L_white_back": {
+      "cat": "shell",
+      "label": "thigh_L_white_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/thigh_L_white_back.stl"
+    },
+    "SHELL__thigh_R_white_front": {
+      "cat": "shell",
+      "label": "thigh_R_white_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/thigh_R_white_front.stl"
+    },
+    "SHELL__thigh_R_white_back": {
+      "cat": "shell",
+      "label": "thigh_R_white_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/thigh_R_white_back.stl"
+    },
+    "SHELL__shin_L_white_front": {
+      "cat": "shell",
+      "label": "shin_L_white_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/shin_L_white_front.stl"
+    },
+    "SHELL__shin_L_white_back": {
+      "cat": "shell",
+      "label": "shin_L_white_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/shin_L_white_back.stl"
+    },
+    "SHELL__shin_R_white_front": {
+      "cat": "shell",
+      "label": "shin_R_white_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/shin_R_white_front.stl"
+    },
+    "SHELL__shin_R_white_back": {
+      "cat": "shell",
+      "label": "shin_R_white_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/shin_R_white_back.stl"
+    },
+    "SHELL__shin_L_grey_knee_front": {
+      "cat": "shell",
+      "label": "shin_L_grey_knee_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/shin_L_grey_knee_front.stl"
+    },
+    "SHELL__shin_L_grey_knee_back": {
+      "cat": "shell",
+      "label": "shin_L_grey_knee_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/shin_L_grey_knee_back.stl"
+    },
+    "SHELL__shin_R_grey_knee_front": {
+      "cat": "shell",
+      "label": "shin_R_grey_knee_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/shin_R_grey_knee_front.stl"
+    },
+    "SHELL__shin_R_grey_knee_back": {
+      "cat": "shell",
+      "label": "shin_R_grey_knee_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/shin_R_grey_knee_back.stl"
+    },
+    "SHELL__ankle_L_grey_cuff_front": {
+      "cat": "shell",
+      "label": "ankle_L_grey_cuff_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/ankle_L_grey_cuff_front.stl"
+    },
+    "SHELL__ankle_L_grey_cuff_back": {
+      "cat": "shell",
+      "label": "ankle_L_grey_cuff_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/ankle_L_grey_cuff_back.stl"
+    },
+    "SHELL__ankle_R_grey_cuff_front": {
+      "cat": "shell",
+      "label": "ankle_R_grey_cuff_front (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/ankle_R_grey_cuff_front.stl"
+    },
+    "SHELL__ankle_R_grey_cuff_back": {
+      "cat": "shell",
+      "label": "ankle_R_grey_cuff_back (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/ankle_R_grey_cuff_back.stl"
+    },
+    "SHELL__foot_L_white_upper": {
+      "cat": "shell",
+      "label": "foot_L_white_upper (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/foot_L_white_upper.stl"
+    },
+    "SHELL__foot_R_white_upper": {
+      "cat": "shell",
+      "label": "foot_R_white_upper (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/foot_R_white_upper.stl"
+    },
+    "SHELL__foot_L_grey_sole_trim": {
+      "cat": "shell",
+      "label": "foot_L_grey_sole_trim (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/foot_L_grey_sole_trim.stl"
+    },
+    "SHELL__foot_R_grey_sole_trim": {
+      "cat": "shell",
+      "label": "foot_R_grey_sole_trim (v128 print-ready \u00b7 exact stock Q1 \u00b7 stepped M3 bores \u00b7 0 cracks)",
+      "plate": "printable_stls_shells/07_V126_Exact_Stock_Q1_Shells_2pc/foot_R_grey_sole_trim.stl"
+    }
+  },
+  "counts": {
+    "shell": 44,
+    "v1_kept": 95,
+    "v2_parts": 107
+  }
+}

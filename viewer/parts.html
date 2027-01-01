@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q1 V2 — Interactive 3D Part-by-Part Verification</title>
+  <link rel="stylesheet" href="parts.css?v=4" />
+</head>
+<body>
+  <div id="layout">
+    <!-- LEFT SIDEBAR: 21 PLATES & 126 PARTS -->
+    <aside id="left">
+      <div class="brand">
+        <div class="top-links">
+          <a href="index.html?v=129" class="nav-link">← Full Assembly</a>
+          <a href="../Q1_V2_Complete_Assembly_Guide.pdf" target="_blank" class="nav-link">PDF Guide</a>
+        </div>
+        <h1>3D Part Verifier <span class="badge-ver" id="ver-badge">v133</span></h1>
+        <p class="sub" id="summary-line">Loading 21 Bambu A1 plates…</p>
+        <div class="stats-bar">
+          <span class="st-chip ok" id="st-ok">0 OK</span>
+          <span class="st-chip fix" id="st-fix">0 Fix</span>
+          <span class="st-chip pend" id="st-pend">0 Pending</span>
+          <span class="st-chip img" id="st-img">0 Pics</span>
+        </div>
+        <input type="text" id="search-box" placeholder="Search parts (spine, forearm, hip, shin, ankle…)" />
+        <div class="filter-row">
+          <button class="fbtn active" data-f="all">All</button>
+          <button class="fbtn f-issues" data-f="issues" title="Show ONLY parts not marked OK (Fix + Pending)">Issues Only</button>
+          <button class="fbtn" data-f="fix">Needs Fix</button>
+          <button class="fbtn" data-f="hasimg">Has Image</button>
+          <button class="fbtn" data-f="flagged">Auto-Flag</button>
+          <button class="fbtn" data-f="pending">Pending</button>
+          <button class="fbtn" data-f="ok">OK</button>
+          <button class="fbtn" data-f="PETG">PETG</button>
+          <button class="fbtn" data-f="PLA">PLA</button>
+        </div>
+        <div class="ok-toolbar">
+          <button id="btn-sel-all-ok" class="ok-btn" title="Highlight & select all parts marked OK so you can hide or batch-manage them">☑ Select All OK</button>
+          <button id="btn-hide-ok" class="ok-btn" title="Hide all OK parts across every filter & auto-jump to next issue after clicking OK">🙈 Hide OK</button>
+          <button id="btn-import-json" class="ok-btn" title="Import a previously exported review JSON to keep your OK list">⇄ Import</button>
+          <input type="file" id="file-import-json" accept="application/json" class="hidden" />
+        </div>
+        <div id="ok-sel-bar" class="ok-sel-bar hidden">
+          <span id="ok-sel-info">0 OK selected</span>
+          <button id="btn-ok-hide-sel" class="ok-mini">Hide OK → Issues</button>
+          <button id="btn-ok-clear-sel" class="ok-mini">Clear</button>
+        </div>
+      </div>
+      <div id="plate-list"></div>
+    </aside>
+
+    <!-- CENTER: FULL-SCREEN THREE.JS WEBGL INSPECTOR -->
+    <main id="center">
+      <div id="hud-top">
+        <div class="btn-grp">
+          <button data-view="iso" class="active">Iso</button>
+          <button data-view="front">Front</button>
+          <button data-view="back">Back</button>
+          <button data-view="left">Left</button>
+          <button data-view="right">Right</button>
+          <button data-view="top">Top</button>
+          <button data-view="bottom">Bottom</button>
+          <button id="btn-center" title="Re-center camera on part (F)">🎯 Center</button>
+        </div>
+        <div class="btn-grp">
+          <button data-ctrl="trackball" class="active" title="Free 360° hand-spin tumbling (zero pole lock — easiest!)">Free Spin</button>
+          <button data-ctrl="orbit" title="Horizon-locked Z-up turntable orbit">Turntable</button>
+        </div>
+        <div class="btn-grp">
+          <button data-shade="smooth" class="active" title="42° crease-angle smooth normals">Smooth</button>
+          <button data-shade="flat" title="Raw flat facets — matches Bambu Studio">Flat</button>
+          <button data-shade="wire" title="Triangle wireframe overlay">Wire</button>
+          <button data-shade="inside" title="Highlights inside / reversed faces in bright RED">Inside X-Ray</button>
+          <button id="btn-edges" title="Toggle sharp feature edges">Edges</button>
+        </div>
+        <div class="btn-grp">
+          <button id="btn-snap-top" title="Snapshot current 3D angle & draw arrows/circles">📸 Mark 3D</button>
+          <button id="btn-prev" title="Previous part (← / K)">◀ Prev</button>
+          <button id="btn-next" title="Next part (→ / J)">Next ▶</button>
+        </div>
+      </div>
+
+      <div id="part-banner">
+        <span id="pb-plate">—</span>
+        <b id="pb-name">Select a part or click a Plate Bed</b>
+        <span id="pb-dims"></span>
+      </div>
+
+      <div id="clip-bar">
+        <label>Cutaway Slice:</label>
+        <select id="clip-axis">
+          <option value="none">Off</option>
+          <option value="z">Z (Top→Bot)</option>
+          <option value="y">Y (Side)</option>
+          <option value="x">X (Front→Back)</option>
+        </select>
+        <input type="range" id="clip-slider" min="0" max="100" value="100" disabled />
+        <span id="clip-val">100%</span>
+      </div>
+
+      <div id="canvas-wrap"></div>
+      <div id="hud-tip">Left-drag: spin freely · Right-drag / Shift+drag: pan · Scroll: zoom · F: center · Ctrl+V: paste screenshot · Double-click part on Bed to isolate</div>
+    </main>
+
+    <!-- RIGHT SIDEBAR: MESH STATS + IMAGES/MARKUP + REVIEW -->
+    <aside id="right">
+      <div class="panel">
+        <h2>Part Diagnostics</h2>
+        <div id="diag-grid" class="diag-grid">
+          <div class="dg"><span>Size (mm)</span><b id="d-ext">—</b></div>
+          <div class="dg"><span>Volume</span><b id="d-vol">—</b></div>
+          <div class="dg"><span>Triangles</span><b id="d-tris">—</b></div>
+          <div class="dg"><span>Islands</span><b id="d-comps">—</b></div>
+          <div class="dg"><span>Tiny (&lt;0.01 mm²)</span><b id="d-tiny">—</b></div>
+          <div class="dg"><span>Thin (S/V)</span><b id="d-sv">—</b></div>
+          <div class="dg"><span>Watertight</span><b id="d-wt">—</b></div>
+          <div class="dg"><span>Plate Spec</span><b id="d-spec">—</b></div>
+        </div>
+        <div id="auto-flags" class="flag-row"></div>
+        <button id="btn-show-plate" class="wide-btn">View Entire Plate Bed (256×256)</button>
+      </div>
+
+      <div class="panel">
+        <h2>Issue Images &amp; Drawing Markup</h2>
+        <p class="tiny" style="margin-bottom:6px">Capture this 3D view, upload a Bambu screenshot, or press <b>Ctrl+V</b> to paste — then draw arrows/circles &amp; add a description.</p>
+        <div class="img-actions">
+          <button id="btn-snap-side" class="act-btn blue">📸 Snapshot 3D</button>
+          <button id="btn-upload-img" class="act-btn">🖼️ Upload Image</button>
+          <input type="file" id="file-img-input" accept="image/*" class="hidden" />
+        </div>
+        <div id="img-gallery" class="img-gallery">
+          <div class="img-empty">No images attached to this part yet.</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Your Verification Verdict</h2>
+        <div class="verdict-row">
+          <button class="vbtn ok" data-v="ok">✅ OK / Keep</button>
+          <button class="vbtn fix" data-v="fix">⚠️ Fix Needed</button>
+          <button class="vbtn pending" data-v="pending">⬜ Pending</button>
+        </div>
+
+        <label class="sec-lbl">Issue Tags (click all that apply)</label>
+        <div id="tag-box" class="tag-grid">
+          <label><input type="checkbox" value="Cracks / Hole" />Cracks / Hole</label>
+          <label><input type="checkbox" value="Shredded / Thin" />Shredded / Thin</label>
+          <label><input type="checkbox" value="Bad Screw Step" />Bad Screw Step</label>
+          <label><input type="checkbox" value="Reversed / Black Patch" />Reversed / Black Patch</label>
+          <label><input type="checkbox" value="Wrong Split (Arm/Fist)" />Wrong Split (Arm/Fist)</label>
+          <label><input type="checkbox" value="Bearing / Fit Issue" />Bearing / Fit Issue</label>
+          <label><input type="checkbox" value="Missing / Extra Piece" />Missing / Extra Piece</label>
+          <label><input type="checkbox" value="Overhang / Support" />Overhang / Support</label>
+        </div>
+
+        <label class="sec-lbl" for="note-box">Your Notes for This Part</label>
+        <textarea id="note-box" rows="4" placeholder="Describe what looks wrong or how you want it changed…"></textarea>
+        <div class="saved-ind" id="saved-ind">Auto-saved in browser</div>
+      </div>
+
+      <div class="panel">
+        <h2>Send Review Back</h2>
+        <p class="tiny">Export your marked-up screenshots + notes, then paste or attach it here so we fix <b>only</b> what you flagged.</p>
+        <button id="btn-copy" class="primary-btn">📋 Copy Flagged Report Text</button>
+        <button id="btn-dl-html" class="wide-btn" style="margin-top:6px;background:#1e5642;border-color:#26785c;">📄 Download Visual Report (HTML + Pics)</button>
+        <button id="btn-dl" class="wide-btn" style="margin-top:6px">💾 Download Review JSON (with Pics)</button>
+        <button id="btn-reset-notes" class="ghost-btn" style="margin-top:6px">Reset Local Review to Defaults</button>
+        <textarea id="report-preview" class="hidden" rows="5" readonly></textarea>
+      </div>
+    </aside>
+  </div>
+
+  <!-- FULL-SCREEN IMAGE ANNOTATION / MARKUP MODAL -->
+  <div id="markup-modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-hdr">
+        <b id="mk-title">Annotate Issue Image</b>
+        <button id="mk-close" class="mk-x">✕</button>
+      </div>
+      <div class="mk-toolbar">
+        <div class="mk-grp">
+          <button class="mk-tool active" data-tool="arrow">↗ Arrow</button>
+          <button class="mk-tool" data-tool="pen">✏ Pen</button>
+          <button class="mk-tool" data-tool="circle">◯ Circle</button>
+          <button class="mk-tool" data-tool="rect">▭ Box</button>
+        </div>
+        <div class="mk-grp colors">
+          <button class="mk-col active" data-col="#ff3b30" style="background:#ff3b30" title="Red — Defect / Fix"></button>
+          <button class="mk-col" data-col="#ffcc00" style="background:#ffcc00" title="Yellow — Thin / Check"></button>
+          <button class="mk-col" data-col="#34c759" style="background:#34c759" title="Green — Good / Keep"></button>
+          <button class="mk-col" data-col="#00d4ff" style="background:#00d4ff" title="Cyan — Move / Align"></button>
+          <button class="mk-col" data-col="#ffffff" style="background:#ffffff" title="White"></button>
+        </div>
+        <div class="mk-grp">
+          <label class="mk-sz-lbl">Size <input type="range" id="mk-size" min="2" max="14" value="5" /></label>
+          <button id="mk-undo" class="mk-act">↶ Undo</button>
+          <button id="mk-clear" class="mk-act">🗑 Clear</button>
+        </div>
+      </div>
+      <div class="mk-stage">
+        <canvas id="mk-canvas"></canvas>
+      </div>
+      <div class="mk-foot">
+        <input type="text" id="mk-caption" placeholder="Describe the marked issue area (e.g., 'Thin hanging strip here — remove it', 'Hole breaks the rim')…" />
+        <button id="mk-cancel" class="mk-btn-sec">Cancel</button>
+        <button id="mk-save" class="mk-btn-pri">💾 Save Marked Image</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="parts_inspector.bundle.js?v=5"></script>
+</body>
+</html>

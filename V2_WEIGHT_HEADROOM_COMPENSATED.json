@@ -1,0 +1,204 @@
+{
+  "baseline_kg": 3.1271,
+  "note": "Same torque caps (FT7125M=2.30, DEAO=1.84, hip_roll=2.29, MG996R=0.92 Nm). Zero RL training.",
+  "results": [
+    {
+      "label": "BASE_0%",
+      "mass_kg": 3.127,
+      "pct": 0.0,
+      "walk": "6/6",
+      "walk_gs": 1.0,
+      "walk_fails": [],
+      "walk_nom": [
+        4.57,
+        1.37,
+        19.8
+      ],
+      "fall": "4/4",
+      "rise_gs": 0.55,
+      "arm_gs": 0.3,
+      "fall_fails": [],
+      "fall_worst_rms": 36.8,
+      "fall_worst_sat": 49.9
+    },
+    {
+      "label": "+10%_3.44kg",
+      "mass_kg": 3.44,
+      "pct": 10.0,
+      "walk": "6/6",
+      "walk_gs": 1.15,
+      "walk_fails": [],
+      "walk_nom": [
+        4.59,
+        1.36,
+        21.8
+      ],
+      "fall": "4/4",
+      "rise_gs": 1.05,
+      "arm_gs": 0.65,
+      "fall_fails": [],
+      "fall_worst_rms": 41.2,
+      "fall_worst_sat": 53.0
+    },
+    {
+      "label": "+15%_3.60kg",
+      "mass_kg": 3.596,
+      "pct": 15.0,
+      "walk": "6/6",
+      "walk_gs": 1.15,
+      "walk_fails": [],
+      "walk_nom": [
+        4.68,
+        1.47,
+        22.6
+      ],
+      "fall": "3/4",
+      "rise_gs": 1.8,
+      "arm_gs": 1.2,
+      "fall_fails": [
+        "RIGHT_SIDE"
+      ],
+      "fall_worst_rms": 43.3,
+      "fall_worst_sat": 54.2
+    },
+    {
+      "label": "+20%_3.75kg",
+      "mass_kg": 3.753,
+      "pct": 20.0,
+      "walk": "6/6",
+      "walk_gs": 1.35,
+      "walk_fails": [],
+      "walk_nom": [
+        4.51,
+        1.39,
+        23.7
+      ],
+      "fall": "0/4",
+      "rise_gs": null,
+      "arm_gs": null,
+      "fall_fails": [
+        "ALL"
+      ]
+    },
+    {
+      "label": "+25%_3.91kg",
+      "mass_kg": 3.909,
+      "pct": 25.0,
+      "walk": "6/6",
+      "walk_gs": 1.35,
+      "walk_fails": [],
+      "walk_nom": [
+        4.59,
+        1.42,
+        24.6
+      ],
+      "fall": "0/4",
+      "rise_gs": null,
+      "arm_gs": null,
+      "fall_fails": [
+        "ALL"
+      ]
+    },
+    {
+      "label": "+30%_4.07kg",
+      "mass_kg": 4.065,
+      "pct": 30.0,
+      "walk": "6/6",
+      "walk_gs": 1.5,
+      "walk_fails": [],
+      "walk_nom": [
+        4.46,
+        1.46,
+        25.5
+      ],
+      "fall": "0/4",
+      "rise_gs": null,
+      "arm_gs": null,
+      "fall_fails": [
+        "ALL"
+      ]
+    },
+    {
+      "label": "+40%_4.38kg",
+      "mass_kg": 4.378,
+      "pct": 40.0,
+      "walk": "6/6",
+      "walk_gs": 2.0,
+      "walk_fails": [],
+      "walk_nom": [
+        4.17,
+        1.15,
+        27.2
+      ],
+      "fall": "0/4",
+      "rise_gs": null,
+      "arm_gs": null,
+      "fall_fails": [
+        "ALL"
+      ]
+    },
+    {
+      "label": "REALISTIC_+690g",
+      "mass_kg": 3.877,
+      "pct": 24.0,
+      "walk": "6/6",
+      "walk_gs": 1.25,
+      "walk_fails": [],
+      "walk_nom": [
+        4.76,
+        1.5,
+        24.5
+      ],
+      "fall": "0/4",
+      "rise_gs": null,
+      "arm_gs": null,
+      "fall_fails": [
+        "ALL"
+      ]
+    },
+    {
+      "label": "TOP_+250g",
+      "mass_kg": 3.377,
+      "pct": 8.0,
+      "walk": "6/6",
+      "walk_gs": 1.15,
+      "walk_fails": [],
+      "walk_nom": [
+        4.51,
+        1.36,
+        21.2
+      ],
+      "fall": "1/4",
+      "rise_gs": 1.25,
+      "arm_gs": 0.8,
+      "fall_fails": [
+        "LEFT_SIDE",
+        "RIGHT_SIDE",
+        "PRONE_V2"
+      ],
+      "fall_worst_rms": 39.4,
+      "fall_worst_sat": 36.2
+    },
+    {
+      "label": "LEGS_+360g",
+      "mass_kg": 3.487,
+      "pct": 11.5,
+      "walk": "6/6",
+      "walk_gs": 1.35,
+      "walk_fails": [],
+      "walk_nom": [
+        4.35,
+        2.1,
+        23.5
+      ],
+      "fall": "3/4",
+      "rise_gs": 0.55,
+      "arm_gs": 0.3,
+      "fall_fails": [
+        "PRONE_V2"
+      ],
+      "fall_worst_rms": 34.8,
+      "fall_worst_sat": 29.7
+    }
+  ]
+}

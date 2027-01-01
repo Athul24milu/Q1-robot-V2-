@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q1 V2 No-Bowden — 3D Assembly &amp; Readiness Viewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="badge-row">
+          <span class="pill blue">V2 NO-BOWDEN</span>
+          <span class="pill amber">BENCH PENDING</span>
+        </div>
+        <h1>Q1 594 mm Humanoid</h1>
+        <p class="sub">2× FT7125M (hip) + 4× DEAO 20kg (knee/ankle) + 8× MG996R · ₹6,596 high-torque</p>
+      </div>
+
+      <section class="panel">
+        <h2>Readiness Gates</h2>
+        <div class="gate-grid">
+          <div class="gate ok"><span>Stock 593.15 mm shell</span><b>63/63 EXACT Q1</b></div>
+          <div class="gate ok"><span>Hip swept (-97°..+46°)</span><b>0.000 mm³</b></div>
+          <div class="gate ok"><span>Hip roll (-5°..+8.5°)</span><b>0.000 mm³</b></div>
+          <div class="gate ok"><span>Watertight V2+Shell STLs</span><b>111/111 PASS</b></div>
+          <div class="gate ok"><span>Bambu A1 .3mf plates</span><b>21/21 READY</b></div>
+          <div class="gate ok"><span>MuJoCo Walk 18 (20s+push)</span><b>6/6 PASS</b></div>
+          <div class="gate ok"><span>MuJoCo Fall Recovery</span><b>4/4 PASS</b></div>
+          <div class="gate warn"><span>Bench DEAO / Fit Check</span><b>PENDING</b></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Test Legs (4-Bar Rig)</h2>
+        <div class="seg-row">
+          <button id="leg-sync" class="active">Sync L = R</button>
+          <button id="leg-indep">Left / Right</button>
+          <button id="leg-reset" title="Reset all leg joints to 0°">Reset 0°</button>
+        </div>
+        <div id="leg-side-tabs" class="seg-row hidden">
+          <button data-lside="L" class="active">Left Leg (L)</button>
+          <button data-lside="R">Right Leg (R)</button>
+        </div>
+
+        <label class="slider-row"><span>Hip Pitch <small>(-97°..+46° 4-bar)</small></span><b id="val-hp">0°</b></label>
+        <input type="range" id="sl-hp" min="-97" max="46" step="1" value="0" />
+
+        <label class="slider-row"><span>Hip Roll <small>(-5°..+8.5° safe)</small></span><b id="val-hr">0°</b></label>
+        <input type="range" id="sl-hr" min="-5" max="8.5" step="0.5" value="0" />
+
+        <label class="slider-row"><span>Knee Pitch <small>(-2°..+130°)</small></span><b id="val-kp">0°</b></label>
+        <input type="range" id="sl-kp" min="-2" max="130" step="1" value="0" />
+
+        <label class="slider-row"><span>Ankle Pitch <small>(-55°..+23°)</small></span><b id="val-ap">0°</b></label>
+        <input type="range" id="sl-ap" min="-55" max="23" step="1" value="0" />
+
+        <div class="btn-grid two" style="margin-top:4px">
+          <button id="pose-walk">Walk Step</button>
+          <button id="pose-squat">Deep Squat</button>
+          <button id="pose-tuck">Max Tuck</button>
+          <button id="pose-anim">▶ Animate</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Test Arms (All Joints)</h2>
+        <div class="seg-row">
+          <button id="arm-sync" class="active">Sync L = R</button>
+          <button id="arm-indep">Left / Right</button>
+          <button id="arm-reset" title="Reset all arm joints to 0°">Reset 0°</button>
+        </div>
+        <div id="arm-side-tabs" class="seg-row hidden">
+          <button data-aside="L" class="active">Left Arm (L)</button>
+          <button data-aside="R">Right Arm (R)</button>
+        </div>
+
+        <label class="slider-row"><span>Shoulder Pitch <small>(-165°..+100°)</small></span><b id="val-sp">0°</b></label>
+        <input type="range" id="sl-sp" min="-165" max="100" step="1" value="0" />
+
+        <label class="slider-row"><span>Shoulder Roll <small>(0°..+110°)</small></span><b id="val-sr">0°</b></label>
+        <input type="range" id="sl-sr" min="0" max="110" step="1" value="0" />
+
+        <label class="slider-row"><span>Elbow Pitch <small>(-54°..+120° + drum)</small></span><b id="val-ep">0°</b></label>
+        <input type="range" id="sl-ep" min="-54" max="120" step="1" value="0" />
+
+        <div class="btn-grid" style="margin-top:4px">
+          <button id="apose-tpose">T-Pose</button>
+          <button id="apose-reach">Reach</button>
+          <button id="apose-wave">Wave</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Head &amp; Removable Face</h2>
+        <div class="btn-grid two">
+          <button id="face-remove">Remove Face</button>
+          <button id="face-isolate">Isolate Face</button>
+          <button id="face-empty">Hide OLED/Cam</button>
+          <button data-cam="head">Head View</button>
+        </div>
+        <label class="slider-row" style="margin-top:6px"><span>Slide Face Forward</span><b id="val-face">0 mm</b></label>
+        <input type="range" id="sl-face" min="0" max="55" step="1" value="0" />
+        <div class="btn-grid" style="margin-top:4px">
+          <button data-cam="headtop">Top Grille</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Camera Views</h2>
+        <div class="btn-grid">
+          <button data-cam="full" class="active">Full Body</button>
+          <button data-cam="chest">Chest FT7125M</button>
+          <button data-cam="elbow">Elbow Pulley</button>
+          <button data-cam="waist">Waist Rods</button>
+          <button data-cam="hiproll">Hip Roll Gimbal</button>
+          <button data-cam="knee">Left Knee DEAO</button>
+          <button data-cam="ankle">Left Ankle DEAO</button>
+          <button data-cam="side">Side</button>
+          <button data-cam="back">Back</button>
+          <button data-cam="front">Front</button>
+          <button id="btn-split2pc">2pc Split View</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Layers &amp; X-Ray</h2>
+        <label class="slider-row">
+          <span>Stock Shell Opacity</span>
+          <b id="shell-val">100%</b>
+        </label>
+        <input type="range" id="shell-opacity" min="0" max="100" value="100" />
+
+        <label class="slider-row">
+          <span>Split 2pc Shells <small>(Front / Back)</small></span>
+          <b id="split-val">0 mm</b>
+        </label>
+        <input type="range" id="shell-split" min="0" max="45" step="1" value="0" />
+        <label class="tool-chk" style="margin:2px 0 6px;padding:0;" title="Highlight back 2-piece shell halves in light blue to inspect seams"><input type="checkbox" id="tint-seam" />Tint 2pc Seam (Inspect)</label>
+
+        <label class="slider-row">
+          <span>Explode V2 Parts</span>
+          <b id="explode-val">0%</b>
+        </label>
+        <input type="range" id="explode-amount" min="0" max="100" value="0" />
+
+        <div class="toggles">
+          <label><input type="checkbox" data-cat="shell" checked /><i class="sw" style="background:#8ec5d9"></i>Stock 594 mm Shell</label>
+          <label><input type="checkbox" data-cat="v2_head" checked /><i class="sw" style="background:#1fb8a8"></i>Head Shell Mounts (OLED / Cam / Speaker / Neck)</label>
+          <label><input type="checkbox" data-cat="v1_kept" checked /><i class="sw" style="background:#84929e"></i>Retained V1 (elbows/arms/foot)</label>
+          <label><input type="checkbox" data-cat="v2_chest" checked /><i class="sw" style="background:#2e85db"></i>V2 Chest + Hip-Roll Pelvis Yoke</label>
+          <label><input type="checkbox" data-cat="v2_thigh" checked /><i class="sw" style="background:#149ee0"></i>V2 Hip-Roll &amp; Knee Carriers</label>
+          <label><input type="checkbox" data-cat="v2_shin" checked /><i class="sw" style="background:#17ad8a"></i>V2 Shin Ankle Carriers + Relay</label>
+          <label><input type="checkbox" data-cat="v2_horn" checked /><i class="sw" style="background:#f0b22e"></i>Slim 25T Cranks &amp; Relay Arms</label>
+          <label><input type="checkbox" data-cat="v2_mech" checked /><i class="sw" style="background:#5c758f"></i>Torque Tubes, Leaves &amp; Pillow Blocks</label>
+          <label><input type="checkbox" data-cat="v2_metal" checked /><i class="sw" style="background:#dce4ea"></i>Spokes, Ø5 Axles, 625ZZ &amp; 623ZZ</label>
+          <label><input type="checkbox" data-cat="v2_servo" checked /><i class="sw" style="background:#2a3038"></i>FT7125M, DEAO &amp; Hip-Roll Servos</label>
+        </div>
+      </section>
+
+      <section class="panel" id="inspector">
+        <h2>Part Inspector</h2>
+        <div id="part-info" class="info-empty">Click any part in the 3D view to inspect its clearance, plate, and role.</div>
+      </section>
+
+      <section class="panel">
+        <h2>Verified V2 Videos</h2>
+        <div class="btn-grid two">
+          <button id="open-walk18">▶ Walk 18</button>
+          <button id="open-supine19">▶ Recovery 19</button>
+        </div>
+        <div id="video-box" class="hidden">
+          <div class="video-hdr">
+            <span id="video-title"></span>
+            <button id="close-video" class="mini">✕</button>
+          </div>
+          <video id="ref-video" controls loop playsinline></video>
+        </div>
+      </section>
+
+      <section class="panel tiny-note">
+        <b>Center-Shaft Foot (Plate 06):</b> 11.2 mm wide hub on the <b>Ø5 mm center ankle axle</b> (+ front M3 locking grub hole) + tapered A-frame pylon + medial 2× M3 torque cheek + monolithic central heel counter fin (houses both rear M3 inserts).<br/>
+        <b>Rigid M3×5×4 Heat-Set Brackets (ZERO pipes!):</b> All <b>30/30 stock Q1 shell inserts</b> seated flush in solid gusseted flanges/webs (pelvis 4, hip_pitch 6, thigh 4, shin 8 + cross-bridge shelf, foot 8) — zero floating parts.<br/>
+        <b>Pushrod cut lengths (C-to-C):</b> L hip 54.59 · R hip 94.34 · Knee 31.47 · Ankle Stg1 43.72 / Stg2 35.11 mm.<br/>
+        <b>Power rails:</b> 2× FT7125M on 2S LiPo · 4× DEAO 20kg on <b>6.5–6.8 V ≥12 A</b> UBEC (never 8.4 V!) · 8× MG996R on 6.0 V ≥10 A UBEC.<br/>
+        <b>Factory ears UNCUT:</b> All 8 leg servos bolt flat via their original <b>54.5 mm ears (4× M3 @ 49.5 × 10.0 mm)</b> — 32/32 screws unobstructed!
+      </section>
+    </aside>
+
+    <main id="viewport">
+      <div id="loading">Loading Q1 V2 No-Bowden 3D assembly…</div>
+      <div id="hud-top">
+        <div id="hud-tools">
+          <button id="mode-view" class="active" title="Orbit view & click to inspect (V)">View / Inspect</button>
+          <button id="mode-move" title="Click any part to move/separate with 3D arrows (M)">Move Part</button>
+          <button id="mode-rot" title="Click any part to rotate (R)">Rotate</button>
+          <label class="tool-chk" title="Allow clicking and moving outer white shell parts too"><input type="checkbox" id="pick-shell" />Shell</label>
+          <button id="part-hide" title="Hide selected part (H)" disabled>Hide</button>
+          <button id="part-showall" title="Restore hidden parts" class="hidden">Show Hidden</button>
+          <button id="part-reset" title="Reset selected part to CAD position" disabled>Reset Part</button>
+          <button id="part-resetall" title="Reset all moved/rotated/hidden parts">Reset All</button>
+          <span id="moved-badge" class="hidden">0 moved</span>
+        </div>
+        <div id="hud-legend">
+          <a href="parts.html" style="color:#fff;background:#1e64a8;padding:3px 9px;border-radius:5px;text-decoration:none;font-size:11px;font-weight:600;margin-right:8px;">Verify 126 Parts →</a>
+          <span><b>v131 · Exact Q1 + Split Bearing Stack</b></span>
+        </div>
+      </div>
+      <div id="hud-tip">Left-drag: rotate · Right-drag: pan · Scroll: zoom · Click part: inspect · M: move part</div>
+    </main>
+  </div>
+  <script src="viewer_v2.bundle.js?v=129"></script>
+</body>
+</html>

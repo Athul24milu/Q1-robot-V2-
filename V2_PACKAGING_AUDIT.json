@@ -1,0 +1,86 @@
+{
+  "ft7125m_mm": [
+    40.16,
+    20.16,
+    40.05
+  ],
+  "a1_direct": [
+    {
+      "name": "Direct inboard, body +X (fwd)",
+      "worst_sdf_mm": 6.412015438079834,
+      "worst_pt": [
+        31.16,
+        45.62,
+        298.51
+      ],
+      "min_y_mm": 1.09,
+      "status": "PROTRUDES"
+    },
+    {
+      "name": "Direct inboard, body -X (rear)",
+      "worst_sdf_mm": 6.415684223175049,
+      "worst_pt": [
+        -29.16,
+        45.62,
+        298.51
+      ],
+      "min_y_mm": 1.09,
+      "status": "PROTRUDES"
+    },
+    {
+      "name": "Direct inboard, body +Z (up)",
+      "worst_sdf_mm": 5.845639705657959,
+      "worst_pt": [
+        -9.08,
+        52.49,
+        317.38
+      ],
+      "min_y_mm": 1.12,
+      "status": "PROTRUDES"
+    },
+    {
+      "name": "Direct inboard, body -Z (down)",
+      "worst_sdf_mm": 4.524179458618164,
+      "worst_pt": [
+        -9.08,
+        24.33,
+        263.44
+      ],
+      "min_y_mm": -5.78,
+      "status": "CROSSES Y=0"
+    },
+    {
+      "name": "Direct outboard, body +Z (up)",
+      "worst_sdf_mm": 28.0666446685791,
+      "worst_pt": [
+        -9.08,
+        95.76,
+        301.63
+      ],
+      "min_y_mm": 44.39,
+      "status": "PROTRUDES"
+    },
+    {
+      "name": "Direct outboard, body -X (rear)",
+      "worst_sdf_mm": 16.756362915039062,
+      "worst_pt": [
+        -29.16,
+        88.89,
+        282.76
+      ],
+      "min_y_mm": 44.36,
+      "status": "PROTRUDES"
+    }
+  ],
+  "a2_best": [
+    -18.89459800720215,
+    "L=Z(vert), W=Y(thin), H=X",
+    0,
+    400,
+    [
+      20.0,
+      21.66,
+      379.9
+    ]
+  ]
+}

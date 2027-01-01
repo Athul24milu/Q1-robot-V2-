@@ -1,0 +1,1338 @@
+{
+  "V2_L_ankle_625ZZ_1_ref": {
+    "groups": [
+      "shin_L",
+      "ankle_L",
+      "foot_L"
+    ],
+    "n_out": 161,
+    "worst_sdf_mm": 2.25,
+    "worst_pt": [
+      4.48,
+      71.28,
+      42.61
+    ],
+    "out_bbox": [
+      [
+        -6.3,
+        66.3,
+        37.6
+      ],
+      [
+        8.7,
+        71.3,
+        43.3
+      ]
+    ]
+  },
+  "V2_L_ankle_625ZZ_2_ref": {
+    "groups": [
+      "shin_L",
+      "ankle_L",
+      "foot_L"
+    ],
+    "n_out": 160,
+    "worst_sdf_mm": 2.25,
+    "worst_pt": [
+      4.48,
+      54.18,
+      42.61
+    ],
+    "out_bbox": [
+      [
+        -6.3,
+        49.2,
+        37.6
+      ],
+      [
+        8.7,
+        54.2,
+        43.3
+      ]
+    ]
+  },
+  "V2_L_ankle_DEAO_ref": {
+    "groups": [
+      "shin_L",
+      "ankle_L"
+    ],
+    "n_out": 11,
+    "worst_sdf_mm": 15.98,
+    "worst_pt": [
+      2.07,
+      68.13,
+      124.3
+    ],
+    "out_bbox": [
+      [
+        -11.4,
+        41.4,
+        124.3
+      ],
+      [
+        8.8,
+        81.5,
+        124.3
+      ]
+    ]
+  },
+  "V2_L_ankle_axle_5mm": {
+    "groups": [
+      "shin_L",
+      "ankle_L",
+      "foot_L"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -5.5,
+    "worst_pt": [
+      3.45,
+      45.9,
+      35.83
+    ],
+    "out_bbox": null
+  },
+  "V2_L_ankle_crank_leaf": {
+    "groups": [
+      "shin_L",
+      "ankle_L",
+      "foot_L"
+    ],
+    "n_out": 117,
+    "worst_sdf_mm": 0.9,
+    "worst_pt": [
+      -7.94,
+      47.1,
+      36.55
+    ],
+    "out_bbox": [
+      [
+        -8.2,
+        45.9,
+        35.5
+      ],
+      [
+        -6.8,
+        47.7,
+        37.8
+      ]
+    ]
+  },
+  "V2_L_ankle_horn_10mm": {
+    "groups": [
+      "shin_L",
+      "ankle_L"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -4.56,
+    "worst_pt": [
+      -9.46,
+      39.7,
+      118.04
+    ],
+    "out_bbox": null
+  },
+  "V2_L_ankle_relay_623ZZ_1_ref": {
+    "groups": [
+      "shin_L",
+      "ankle_L",
+      "foot_L"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -4.53,
+    "worst_pt": [
+      3.91,
+      42.2,
+      75.38
+    ],
+    "out_bbox": null
+  },
+  "V2_L_ankle_relay_623ZZ_2_ref": {
+    "groups": [
+      "shin_L",
+      "ankle_L",
+      "foot_L"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -13.61,
+    "worst_pt": [
+      4.56,
+      51.8,
+      76.44
+    ],
+    "out_bbox": null
+  },
+  "V2_L_ankle_relay_arm_in": {
+    "groups": [
+      "shin_L",
+      "ankle_L"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -8.31,
+    "worst_pt": [
+      4.28,
+      45.9,
+      77.48
+    ],
+    "out_bbox": null
+  },
+  "V2_L_ankle_relay_arm_out": {
+    "groups": [
+      "shin_L",
+      "ankle_L"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -2.24,
+    "worst_pt": [
+      4.28,
+      39.7,
+      77.5
+    ],
+    "out_bbox": null
+  },
+  "V2_L_ankle_relay_shaft": {
+    "groups": [
+      "shin_L",
+      "ankle_L"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -2.75,
+    "worst_pt": [
+      1.06,
+      39.7,
+      77.47
+    ],
+    "out_bbox": null
+  },
+  "V2_L_ankle_spoke_rod_1": {
+    "groups": [
+      "shin_L",
+      "ankle_L"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -2.0,
+    "worst_pt": [
+      -5.63,
+      37.6,
+      81.75
+    ],
+    "out_bbox": null
+  },
+  "V2_L_ankle_spoke_rod_2": {
+    "groups": [
+      "shin_L",
+      "ankle_L"
+    ],
+    "n_out": 134,
+    "worst_sdf_mm": 6.6,
+    "worst_pt": [
+      -5.37,
+      45.69,
+      50.06
+    ],
+    "out_bbox": [
+      [
+        -6.8,
+        43.8,
+        49.7
+      ],
+      [
+        -4.8,
+        45.8,
+        50.1
+      ]
+    ]
+  },
+  "V2_L_ankle_universal_carrier": {
+    "groups": [
+      "shin_L",
+      "ankle_L"
+    ],
+    "n_out": 6385,
+    "worst_sdf_mm": 23.47,
+    "worst_pt": [
+      -7.35,
+      55.0,
+      138.6
+    ],
+    "out_bbox": [
+      [
+        -13.4,
+        42.4,
+        37.5
+      ],
+      [
+        10.8,
+        72.2,
+        138.6
+      ]
+    ]
+  },
+  "V2_L_hip_pitch_625ZZ_1_ref": {
+    "groups": [
+      "torso",
+      "pelvis",
+      "hip_pitch_L"
+    ],
+    "n_out": 2020,
+    "worst_sdf_mm": 29.91,
+    "worst_pt": [
+      0.73,
+      12.05,
+      291.5
+    ],
+    "out_bbox": [
+      [
+        -7.0,
+        8.9,
+        290.9
+      ],
+      [
+        9.0,
+        19.1,
+        307.7
+      ]
+    ]
+  },
+  "V2_L_hip_pitch_625ZZ_2_ref": {
+    "groups": [
+      "torso",
+      "pelvis",
+      "hip_pitch_L"
+    ],
+    "n_out": 2020,
+    "worst_sdf_mm": 27.4,
+    "worst_pt": [
+      0.6,
+      16.42,
+      289.91
+    ],
+    "out_bbox": [
+      [
+        -7.0,
+        16.4,
+        288.2
+      ],
+      [
+        9.0,
+        26.6,
+        304.9
+      ]
+    ]
+  },
+  "V2_L_hip_pitch_FT7125M_ref": {
+    "groups": [
+      "torso",
+      "pelvis"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -2.85,
+    "worst_pt": [
+      -21.1,
+      18.17,
+      344.5
+    ],
+    "out_bbox": null
+  },
+  "V2_L_hip_pitch_axle_5mm": {
+    "groups": [
+      "torso",
+      "pelvis",
+      "hip_pitch_L"
+    ],
+    "n_out": 1006,
+    "worst_sdf_mm": 30.18,
+    "worst_pt": [
+      1.0,
+      5.13,
+      305.16
+    ],
+    "out_bbox": [
+      [
+        -1.5,
+        3.4,
+        292.5
+      ],
+      [
+        3.5,
+        27.0,
+        305.2
+      ]
+    ]
+  },
+  "V2_L_hip_pitch_cradle": {
+    "groups": [
+      "torso",
+      "pelvis"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -3.95,
+    "worst_pt": [
+      -23.2,
+      -21.3,
+      356.52
+    ],
+    "out_bbox": null
+  },
+  "V2_L_hip_pitch_horn_10mm": {
+    "groups": [
+      "torso",
+      "pelvis"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -4.14,
+    "worst_pt": [
+      14.17,
+      25.0,
+      353.32
+    ],
+    "out_bbox": null
+  },
+  "V2_L_hip_pitch_pillow_block": {
+    "groups": [
+      "torso",
+      "pelvis",
+      "hip_pitch_L"
+    ],
+    "n_out": 38899,
+    "worst_sdf_mm": 29.91,
+    "worst_pt": [
+      0.67,
+      12.05,
+      291.41
+    ],
+    "out_bbox": [
+      [
+        -18.5,
+        8.0,
+        286.4
+      ],
+      [
+        10.8,
+        29.6,
+        313.5
+      ]
+    ]
+  },
+  "V2_L_hip_pitch_spoke_rod": {
+    "groups": [
+      "torso",
+      "pelvis"
+    ],
+    "n_out": 1307,
+    "worst_sdf_mm": 25.58,
+    "worst_pt": [
+      -6.5,
+      6.15,
+      307.53
+    ],
+    "out_bbox": [
+      [
+        -8.3,
+        6.0,
+        306.0
+      ],
+      [
+        -6.3,
+        10.2,
+        308.9
+      ]
+    ]
+  },
+  "V2_L_hip_pitch_torque_tube": {
+    "groups": [
+      "torso",
+      "pelvis",
+      "hip_pitch_L"
+    ],
+    "n_out": 9320,
+    "worst_sdf_mm": 30.67,
+    "worst_pt": [
+      0.96,
+      5.45,
+      305.77
+    ],
+    "out_bbox": [
+      [
+        -9.9,
+        2.7,
+        287.7
+      ],
+      [
+        8.6,
+        28.8,
+        310.4
+      ]
+    ]
+  },
+  "V2_L_knee_625ZZ_1_ref": {
+    "groups": [
+      "thigh_L",
+      "shin_L"
+    ],
+    "n_out": 700,
+    "worst_sdf_mm": 20.48,
+    "worst_pt": [
+      -7.47,
+      66.28,
+      150.44
+    ],
+    "out_bbox": [
+      [
+        -17.0,
+        66.3,
+        146.5
+      ],
+      [
+        -1.0,
+        71.3,
+        150.5
+      ]
+    ]
+  },
+  "V2_L_knee_625ZZ_2_ref": {
+    "groups": [
+      "thigh_L",
+      "shin_L"
+    ],
+    "n_out": 700,
+    "worst_sdf_mm": 22.25,
+    "worst_pt": [
+      -6.7,
+      54.18,
+      147.42
+    ],
+    "out_bbox": [
+      [
+        -17.0,
+        49.2,
+        146.5
+      ],
+      [
+        -1.0,
+        54.2,
+        150.5
+      ]
+    ]
+  },
+  "V2_L_knee_DEAO_ref": {
+    "groups": [
+      "thigh_L"
+    ],
+    "n_out": 15,
+    "worst_sdf_mm": 18.97,
+    "worst_pt": [
+      3.07,
+      54.57,
+      168.6
+    ],
+    "out_bbox": [
+      [
+        -10.4,
+        41.2,
+        168.6
+      ],
+      [
+        9.8,
+        81.3,
+        171.0
+      ]
+    ]
+  },
+  "V2_L_knee_axle_5mm": {
+    "groups": [
+      "thigh_L",
+      "shin_L"
+    ],
+    "n_out": 606,
+    "worst_sdf_mm": 25.24,
+    "worst_pt": [
+      -7.55,
+      61.15,
+      150.47
+    ],
+    "out_bbox": [
+      [
+        -11.5,
+        39.0,
+        146.5
+      ],
+      [
+        -6.5,
+        72.2,
+        150.5
+      ]
+    ]
+  },
+  "V2_L_knee_crank_leaf": {
+    "groups": [
+      "thigh_L",
+      "shin_L"
+    ],
+    "n_out": 6225,
+    "worst_sdf_mm": 26.17,
+    "worst_pt": [
+      -5.11,
+      59.81,
+      149.48
+    ],
+    "out_bbox": [
+      [
+        -14.2,
+        39.0,
+        131.9
+      ],
+      [
+        -3.8,
+        65.2,
+        150.5
+      ]
+    ]
+  },
+  "V2_L_knee_horn_10mm": {
+    "groups": [
+      "thigh_L"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -3.09,
+    "worst_pt": [
+      8.52,
+      39.0,
+      184.92
+    ],
+    "out_bbox": null
+  },
+  "V2_L_knee_spoke_rod": {
+    "groups": [
+      "thigh_L"
+    ],
+    "n_out": 1625,
+    "worst_sdf_mm": 7.08,
+    "worst_pt": [
+      -3.57,
+      40.85,
+      155.34
+    ],
+    "out_bbox": [
+      [
+        -3.6,
+        36.9,
+        154.5
+      ],
+      [
+        1.2,
+        40.8,
+        166.0
+      ]
+    ]
+  },
+  "V2_L_knee_universal_carrier": {
+    "groups": [
+      "thigh_L"
+    ],
+    "n_out": 9345,
+    "worst_sdf_mm": 25.65,
+    "worst_pt": [
+      -7.68,
+      59.93,
+      157.85
+    ],
+    "out_bbox": [
+      [
+        -18.8,
+        42.2,
+        138.6
+      ],
+      [
+        12.0,
+        76.0,
+        175.3
+      ]
+    ]
+  },
+  "V2_R_ankle_625ZZ_1_ref": {
+    "groups": [
+      "shin_R",
+      "ankle_R",
+      "foot_R"
+    ],
+    "n_out": 160,
+    "worst_sdf_mm": 2.25,
+    "worst_pt": [
+      4.48,
+      -66.28,
+      42.61
+    ],
+    "out_bbox": [
+      [
+        -6.3,
+        -71.3,
+        37.6
+      ],
+      [
+        8.7,
+        -66.3,
+        43.3
+      ]
+    ]
+  },
+  "V2_R_ankle_625ZZ_2_ref": {
+    "groups": [
+      "shin_R",
+      "ankle_R",
+      "foot_R"
+    ],
+    "n_out": 161,
+    "worst_sdf_mm": 2.25,
+    "worst_pt": [
+      4.48,
+      -49.18,
+      42.61
+    ],
+    "out_bbox": [
+      [
+        -6.3,
+        -54.2,
+        37.6
+      ],
+      [
+        8.7,
+        -49.2,
+        43.3
+      ]
+    ]
+  },
+  "V2_R_ankle_DEAO_ref": {
+    "groups": [
+      "shin_R",
+      "ankle_R"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -1.35,
+    "worst_pt": [
+      8.8,
+      -81.5,
+      84.1
+    ],
+    "out_bbox": null
+  },
+  "V2_R_ankle_axle_5mm": {
+    "groups": [
+      "shin_R",
+      "ankle_R",
+      "foot_R"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -5.5,
+    "worst_pt": [
+      3.45,
+      -45.9,
+      35.83
+    ],
+    "out_bbox": null
+  },
+  "V2_R_ankle_crank_leaf": {
+    "groups": [
+      "shin_R",
+      "ankle_R",
+      "foot_R"
+    ],
+    "n_out": 340,
+    "worst_sdf_mm": 0.9,
+    "worst_pt": [
+      -7.95,
+      -47.7,
+      36.52
+    ],
+    "out_bbox": [
+      [
+        -8.2,
+        -47.7,
+        25.5
+      ],
+      [
+        3.6,
+        -42.0,
+        37.8
+      ]
+    ]
+  },
+  "V2_R_ankle_horn_10mm": {
+    "groups": [
+      "shin_R",
+      "ankle_R"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -4.19,
+    "worst_pt": [
+      -9.46,
+      -39.7,
+      118.04
+    ],
+    "out_bbox": null
+  },
+  "V2_R_ankle_relay_623ZZ_1_ref": {
+    "groups": [
+      "shin_R",
+      "ankle_R",
+      "foot_R"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -4.32,
+    "worst_pt": [
+      2.82,
+      -42.2,
+      74.37
+    ],
+    "out_bbox": null
+  },
+  "V2_R_ankle_relay_623ZZ_2_ref": {
+    "groups": [
+      "shin_R",
+      "ankle_R",
+      "foot_R"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -13.44,
+    "worst_pt": [
+      4.56,
+      -51.8,
+      76.44
+    ],
+    "out_bbox": null
+  },
+  "V2_R_ankle_relay_arm_in": {
+    "groups": [
+      "shin_R",
+      "ankle_R"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -7.99,
+    "worst_pt": [
+      3.11,
+      -45.9,
+      75.39
+    ],
+    "out_bbox": null
+  },
+  "V2_R_ankle_relay_arm_out": {
+    "groups": [
+      "shin_R",
+      "ankle_R"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -2.02,
+    "worst_pt": [
+      1.71,
+      -39.7,
+      74.44
+    ],
+    "out_bbox": null
+  },
+  "V2_R_ankle_relay_shaft": {
+    "groups": [
+      "shin_R",
+      "ankle_R"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -2.55,
+    "worst_pt": [
+      1.06,
+      -39.7,
+      77.47
+    ],
+    "out_bbox": null
+  },
+  "V2_R_ankle_spoke_rod_1": {
+    "groups": [
+      "shin_R",
+      "ankle_R"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -1.5,
+    "worst_pt": [
+      -5.63,
+      -37.6,
+      81.75
+    ],
+    "out_bbox": null
+  },
+  "V2_R_ankle_spoke_rod_2": {
+    "groups": [
+      "shin_R",
+      "ankle_R"
+    ],
+    "n_out": 134,
+    "worst_sdf_mm": 6.49,
+    "worst_pt": [
+      -5.25,
+      -45.61,
+      50.04
+    ],
+    "out_bbox": [
+      [
+        -6.8,
+        -45.8,
+        49.7
+      ],
+      [
+        -4.8,
+        -43.8,
+        50.1
+      ]
+    ]
+  },
+  "V2_R_ankle_universal_carrier": {
+    "groups": [
+      "shin_R",
+      "ankle_R"
+    ],
+    "n_out": 6372,
+    "worst_sdf_mm": 22.7,
+    "worst_pt": [
+      -7.35,
+      -65.4,
+      138.6
+    ],
+    "out_bbox": [
+      [
+        -13.4,
+        -72.2,
+        37.5
+      ],
+      [
+        10.8,
+        -42.4,
+        138.6
+      ]
+    ]
+  },
+  "V2_R_hip_pitch_625ZZ_1_ref": {
+    "groups": [
+      "torso",
+      "pelvis",
+      "hip_pitch_R"
+    ],
+    "n_out": 2020,
+    "worst_sdf_mm": 30.05,
+    "worst_pt": [
+      0.73,
+      -12.05,
+      291.5
+    ],
+    "out_bbox": [
+      [
+        -7.0,
+        -19.1,
+        290.9
+      ],
+      [
+        9.0,
+        -8.9,
+        307.7
+      ]
+    ]
+  },
+  "V2_R_hip_pitch_625ZZ_2_ref": {
+    "groups": [
+      "torso",
+      "pelvis",
+      "hip_pitch_R"
+    ],
+    "n_out": 2020,
+    "worst_sdf_mm": 27.51,
+    "worst_pt": [
+      0.6,
+      -16.42,
+      289.91
+    ],
+    "out_bbox": [
+      [
+        -7.0,
+        -26.6,
+        288.2
+      ],
+      [
+        9.0,
+        -16.4,
+        304.9
+      ]
+    ]
+  },
+  "V2_R_hip_pitch_FT7125M_ref": {
+    "groups": [
+      "torso",
+      "pelvis"
+    ],
+    "n_out": 1,
+    "worst_sdf_mm": 11.92,
+    "worst_pt": [
+      2.04,
+      -32.68,
+      384.36
+    ],
+    "out_bbox": [
+      [
+        2.0,
+        -32.7,
+        384.4
+      ],
+      [
+        2.0,
+        -32.7,
+        384.4
+      ]
+    ]
+  },
+  "V2_R_hip_pitch_axle_5mm": {
+    "groups": [
+      "torso",
+      "pelvis",
+      "hip_pitch_R"
+    ],
+    "n_out": 1006,
+    "worst_sdf_mm": 30.32,
+    "worst_pt": [
+      1.0,
+      -5.13,
+      305.16
+    ],
+    "out_bbox": [
+      [
+        -1.5,
+        -27.0,
+        292.5
+      ],
+      [
+        3.5,
+        -3.4,
+        305.2
+      ]
+    ]
+  },
+  "V2_R_hip_pitch_cradle": {
+    "groups": [
+      "torso",
+      "pelvis"
+    ],
+    "n_out": 114,
+    "worst_sdf_mm": 35.25,
+    "worst_pt": [
+      5.73,
+      -0.56,
+      416.6
+    ],
+    "out_bbox": [
+      [
+        -23.2,
+        -19.8,
+        384.1
+      ],
+      [
+        21.2,
+        -0.3,
+        417.2
+      ]
+    ]
+  },
+  "V2_R_hip_pitch_horn_10mm": {
+    "groups": [
+      "torso",
+      "pelvis"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -8.68,
+    "worst_pt": [
+      11.01,
+      -40.14,
+      394.92
+    ],
+    "out_bbox": null
+  },
+  "V2_R_hip_pitch_pillow_block": {
+    "groups": [
+      "torso",
+      "pelvis",
+      "hip_pitch_R"
+    ],
+    "n_out": 38899,
+    "worst_sdf_mm": 29.99,
+    "worst_pt": [
+      0.32,
+      -12.06,
+      291.43
+    ],
+    "out_bbox": [
+      [
+        -18.5,
+        -29.6,
+        286.4
+      ],
+      [
+        10.8,
+        -8.0,
+        313.5
+      ]
+    ]
+  },
+  "V2_R_hip_pitch_steel_rod": {
+    "groups": [
+      "torso",
+      "pelvis"
+    ],
+    "n_out": 1357,
+    "worst_sdf_mm": 25.93,
+    "worst_pt": [
+      -6.19,
+      -6.14,
+      307.5
+    ],
+    "out_bbox": [
+      [
+        -9.1,
+        -11.0,
+        304.9
+      ],
+      [
+        -6.1,
+        -5.7,
+        308.9
+      ]
+    ]
+  },
+  "V2_R_hip_pitch_torque_tube": {
+    "groups": [
+      "torso",
+      "pelvis",
+      "hip_pitch_R"
+    ],
+    "n_out": 9696,
+    "worst_sdf_mm": 30.83,
+    "worst_pt": [
+      0.88,
+      -5.45,
+      305.77
+    ],
+    "out_bbox": [
+      [
+        -10.7,
+        -28.8,
+        287.7
+      ],
+      [
+        8.6,
+        -2.7,
+        310.4
+      ]
+    ]
+  },
+  "V2_R_knee_625ZZ_1_ref": {
+    "groups": [
+      "thigh_R",
+      "shin_R"
+    ],
+    "n_out": 2020,
+    "worst_sdf_mm": 22.25,
+    "worst_pt": [
+      -8.73,
+      -66.28,
+      145.96
+    ],
+    "out_bbox": [
+      [
+        -17.0,
+        -71.3,
+        140.4
+      ],
+      [
+        -1.0,
+        -66.3,
+        156.4
+      ]
+    ]
+  },
+  "V2_R_knee_625ZZ_2_ref": {
+    "groups": [
+      "thigh_R",
+      "shin_R"
+    ],
+    "n_out": 2020,
+    "worst_sdf_mm": 20.48,
+    "worst_pt": [
+      -7.47,
+      -54.18,
+      150.44
+    ],
+    "out_bbox": [
+      [
+        -17.0,
+        -54.2,
+        140.4
+      ],
+      [
+        -1.0,
+        -49.2,
+        156.4
+      ]
+    ]
+  },
+  "V2_R_knee_DEAO_ref": {
+    "groups": [
+      "thigh_R"
+    ],
+    "n_out": 15,
+    "worst_sdf_mm": 18.64,
+    "worst_pt": [
+      3.07,
+      -54.57,
+      168.6
+    ],
+    "out_bbox": [
+      [
+        -10.4,
+        -81.3,
+        168.6
+      ],
+      [
+        9.8,
+        -41.2,
+        171.0
+      ]
+    ]
+  },
+  "V2_R_knee_axle_5mm": {
+    "groups": [
+      "thigh_R",
+      "shin_R"
+    ],
+    "n_out": 1006,
+    "worst_sdf_mm": 26.37,
+    "worst_pt": [
+      -6.57,
+      -61.15,
+      149.04
+    ],
+    "out_bbox": [
+      [
+        -11.5,
+        -72.2,
+        146.0
+      ],
+      [
+        -6.5,
+        -39.0,
+        150.9
+      ]
+    ]
+  },
+  "V2_R_knee_crank_leaf": {
+    "groups": [
+      "thigh_R",
+      "shin_R"
+    ],
+    "n_out": 14858,
+    "worst_sdf_mm": 26.08,
+    "worst_pt": [
+      -6.69,
+      -60.88,
+      151.72
+    ],
+    "out_bbox": [
+      [
+        -14.2,
+        -65.2,
+        131.9
+      ],
+      [
+        0.1,
+        -39.0,
+        158.2
+      ]
+    ]
+  },
+  "V2_R_knee_horn_10mm": {
+    "groups": [
+      "thigh_R"
+    ],
+    "n_out": 0,
+    "worst_sdf_mm": -2.85,
+    "worst_pt": [
+      8.22,
+      -39.0,
+      184.32
+    ],
+    "out_bbox": null
+  },
+  "V2_R_knee_spoke_rod": {
+    "groups": [
+      "thigh_R"
+    ],
+    "n_out": 1625,
+    "worst_sdf_mm": 7.3,
+    "worst_pt": [
+      -3.57,
+      -40.85,
+      155.34
+    ],
+    "out_bbox": [
+      [
+        -3.6,
+        -40.8,
+        154.5
+      ],
+      [
+        1.2,
+        -36.9,
+        166.0
+      ]
+    ]
+  },
+  "V2_R_knee_universal_carrier": {
+    "groups": [
+      "thigh_R"
+    ],
+    "n_out": 9345,
+    "worst_sdf_mm": 25.65,
+    "worst_pt": [
+      -7.69,
+      -60.38,
+      157.85
+    ],
+    "out_bbox": [
+      [
+        -18.8,
+        -76.0,
+        138.6
+      ],
+      [
+        12.0,
+        -42.2,
+        175.3
+      ]
+    ]
+  },
+  "V2_chest_spine_backbone": {
+    "groups": [
+      "torso",
+      "pelvis"
+    ],
+    "n_out": 12165,
+    "worst_sdf_mm": 19.5,
+    "worst_pt": [
+      -13.26,
+      -2.27,
+      305.21
+    ],
+    "out_bbox": [
+      [
+        -21.0,
+        -17.8,
+        294.0
+      ],
+      [
+        -13.0,
+        17.8,
+        312.7
+      ]
+    ]
+  }
+}

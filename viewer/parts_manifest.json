@@ -1,0 +1,3837 @@
+{
+  "version": "v133",
+  "total_plates": 21,
+  "total_parts": 125,
+  "total_petg_g": 583.1,
+  "total_pla_g": 1001.01,
+  "total_filament_g": 1584.11,
+  "total_print_time": "136h 09m 22s",
+  "plates": [
+    {
+      "code": "Plate01",
+      "filename": "Plate01_V2_Chest_Pelvis_Cage_PETG_4pcs.3mf",
+      "title": "Plate01 V2 Chest Pelvis Cage PETG 4pcs",
+      "material": "PETG",
+      "infill": "60%",
+      "walls": 5,
+      "filament_g": 133.36,
+      "print_time": "8h 27m 31s",
+      "warning": "Unsupported overhangs were detected. | Model \"V2_chest_spine_backbone.stl\" has 2 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object.",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate01_01",
+          "name": "V2_chest_spine_backbone.stl",
+          "plate": "Plate01",
+          "stl_url": "plate_parts/Plate01_01_V2_chest_spine_backbone.stl",
+          "bed_pos": [
+            62.92,
+            87.6,
+            0.0
+          ],
+          "ext": [
+            43.8,
+            125.7,
+            59.5
+          ],
+          "tris": 86100,
+          "vol_cm3": 41.37,
+          "sv_ratio": 0.75,
+          "tiny_tris": 54417,
+          "comps": 6,
+          "watertight": false,
+          "winding_ok": true,
+          "auto_flags": [
+            "Not watertight",
+            "6 islands",
+            "54417 tiny tris",
+            "Overhang notice"
+          ],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Rebuild/refine FT7125M motor mounts, rear battery bosses, front waist pillars, and check 2 overhang regions."
+        },
+        {
+          "id": "Plate01_02",
+          "name": "V2_chest_front_brace.stl",
+          "plate": "Plate01",
+          "stl_url": "plate_parts/Plate01_02_V2_chest_front_brace.stl",
+          "bed_pos": [
+            114.33,
+            62.95,
+            0.0
+          ],
+          "ext": [
+            31.0,
+            76.4,
+            3.9
+          ],
+          "tris": 2386,
+          "vol_cm3": 4.47,
+          "sv_ratio": 0.97,
+          "tiny_tris": 129,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate01_03",
+          "name": "V2_chest_electronics_tray.stl",
+          "plate": "Plate01",
+          "stl_url": "plate_parts/Plate01_03_V2_chest_electronics_tray.stl",
+          "bed_pos": [
+            179.41,
+            61.49,
+            0.0
+          ],
+          "ext": [
+            71.2,
+            73.5,
+            29.8
+          ],
+          "tris": 7092,
+          "vol_cm3": 11.99,
+          "sv_ratio": 1.09,
+          "tiny_tris": 268,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate01_04",
+          "name": "V2_pelvis_dual_625zz_cradle.stl",
+          "plate": "Plate01",
+          "stl_url": "plate_parts/Plate01_04_V2_pelvis_dual_625zz_cradle.stl",
+          "bed_pos": [
+            70.26,
+            197.85,
+            0.0
+          ],
+          "ext": [
+            58.5,
+            66.8,
+            38.1
+          ],
+          "tris": 12276,
+          "vol_cm3": 46.46,
+          "sv_ratio": 0.37,
+          "tiny_tris": 401,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate02",
+      "filename": "Plate02_V2_Left_Leg_Carriers_PETG_2pcs.3mf",
+      "title": "Plate02 V2 Left Leg Carriers PETG 2pcs",
+      "material": "PETG",
+      "infill": "60%",
+      "walls": 5,
+      "filament_g": 46.91,
+      "print_time": "3h 31m 30s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate02_01",
+          "name": "V2_L_ankle_universal_carrier.stl",
+          "plate": "Plate02",
+          "stl_url": "plate_parts/Plate02_01_V2_L_ankle_universal_carrier.stl",
+          "bed_pos": [
+            103.6,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            42.8,
+            113.1,
+            30.2
+          ],
+          "tris": 9056,
+          "vol_cm3": 20.08,
+          "sv_ratio": 0.7,
+          "tiny_tris": 653,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate02_02",
+          "name": "V2_L_knee_universal_carrier.stl",
+          "plate": "Plate02",
+          "stl_url": "plate_parts/Plate02_02_V2_L_knee_universal_carrier.stl",
+          "bed_pos": [
+            157.41,
+            93.25,
+            0.0
+          ],
+          "ext": [
+            32.8,
+            43.6,
+            80.8
+          ],
+          "tris": 26972,
+          "vol_cm3": 14.74,
+          "sv_ratio": 0.75,
+          "tiny_tris": 14194,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "14194 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate03",
+      "filename": "Plate03_V2_Right_Leg_Carriers_PETG_2pcs.3mf",
+      "title": "Plate03 V2 Right Leg Carriers PETG 2pcs",
+      "material": "PETG",
+      "infill": "60%",
+      "walls": 5,
+      "filament_g": 47.35,
+      "print_time": "3h 33m 50s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate03_01",
+          "name": "V2_R_ankle_universal_carrier.stl",
+          "plate": "Plate03",
+          "stl_url": "plate_parts/Plate03_01_V2_R_ankle_universal_carrier.stl",
+          "bed_pos": [
+            103.6,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            42.8,
+            113.1,
+            30.2
+          ],
+          "tris": 9342,
+          "vol_cm3": 20.15,
+          "sv_ratio": 0.7,
+          "tiny_tris": 639,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate03_02",
+          "name": "V2_R_knee_universal_carrier.stl",
+          "plate": "Plate03",
+          "stl_url": "plate_parts/Plate03_02_V2_R_knee_universal_carrier.stl",
+          "bed_pos": [
+            157.41,
+            93.25,
+            0.0
+          ],
+          "ext": [
+            32.8,
+            43.6,
+            80.8
+          ],
+          "tris": 26972,
+          "vol_cm3": 14.74,
+          "sv_ratio": 0.75,
+          "tiny_tris": 14208,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "14208 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate04",
+      "filename": "Plate04_V2_Horns_Cranks_Tubes_PETG_26pcs.3mf",
+      "title": "Plate04 V2 Horns Cranks Tubes PETG 26pcs",
+      "material": "PETG",
+      "infill": "100%",
+      "walls": 6,
+      "filament_g": 15.22,
+      "print_time": "1h 32m 07s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate04_01",
+          "name": "V2_L_knee_tongue_hub.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_01_V2_L_knee_tongue_hub.stl",
+          "bed_pos": [
+            15.18,
+            100.8,
+            0.0
+          ],
+          "ext": [
+            11.9,
+            20.4,
+            8.8
+          ],
+          "tris": 12616,
+          "vol_cm3": 1.34,
+          "sv_ratio": 0.94,
+          "tiny_tris": 4727,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "4727 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_02",
+          "name": "V2_R_knee_tongue_hub.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_02_V2_R_knee_tongue_hub.stl",
+          "bed_pos": [
+            39.12,
+            100.8,
+            0.0
+          ],
+          "ext": [
+            11.9,
+            20.4,
+            8.8
+          ],
+          "tris": 12616,
+          "vol_cm3": 1.34,
+          "sv_ratio": 0.94,
+          "tiny_tris": 4727,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "4727 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_03",
+          "name": "V2_L_shoulder_pitch_hub.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_03_V2_L_shoulder_pitch_hub.stl",
+          "bed_pos": [
+            66.89,
+            100.44,
+            0.0
+          ],
+          "ext": [
+            19.6,
+            19.6,
+            2.9
+          ],
+          "tris": 976,
+          "vol_cm3": 0.29,
+          "sv_ratio": 2.21,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 2.2)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_04",
+          "name": "V2_R_shoulder_pitch_hub.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_04_V2_R_shoulder_pitch_hub.stl",
+          "bed_pos": [
+            98.49,
+            100.44,
+            0.0
+          ],
+          "ext": [
+            19.6,
+            19.6,
+            2.9
+          ],
+          "tris": 976,
+          "vol_cm3": 0.29,
+          "sv_ratio": 2.21,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 2.2)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_05",
+          "name": "V2_L_ankle_crank_leaf.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_05_V2_L_ankle_crank_leaf.stl",
+          "bed_pos": [
+            127.49,
+            100.18,
+            0.0
+          ],
+          "ext": [
+            14.4,
+            19.1,
+            5.7
+          ],
+          "tris": 4504,
+          "vol_cm3": 0.54,
+          "sv_ratio": 1.4,
+          "tiny_tris": 50,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_06",
+          "name": "V2_R_ankle_crank_leaf.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_06_V2_R_ankle_crank_leaf.stl",
+          "bed_pos": [
+            153.89,
+            100.18,
+            0.0
+          ],
+          "ext": [
+            14.4,
+            19.1,
+            5.7
+          ],
+          "tris": 4504,
+          "vol_cm3": 0.54,
+          "sv_ratio": 1.4,
+          "tiny_tris": 50,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_07",
+          "name": "V2_L_hip_pitch_output_flange.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_07_V2_L_hip_pitch_output_flange.stl",
+          "bed_pos": [
+            182.06,
+            99.62,
+            0.0
+          ],
+          "ext": [
+            17.9,
+            18.0,
+            9.0
+          ],
+          "tris": 3544,
+          "vol_cm3": 0.63,
+          "sv_ratio": 1.25,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_08",
+          "name": "V2_R_hip_pitch_output_flange.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_08_V2_R_hip_pitch_output_flange.stl",
+          "bed_pos": [
+            212.0,
+            99.62,
+            0.0
+          ],
+          "ext": [
+            17.9,
+            18.0,
+            9.0
+          ],
+          "tris": 3544,
+          "vol_cm3": 0.63,
+          "sv_ratio": 1.25,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_09",
+          "name": "V2_R_hip_pitch_torque_tube.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_09_V2_R_hip_pitch_torque_tube.stl",
+          "bed_pos": [
+            239.88,
+            99.08,
+            0.0
+          ],
+          "ext": [
+            13.8,
+            16.9,
+            10.1
+          ],
+          "tris": 3750,
+          "vol_cm3": 0.35,
+          "sv_ratio": 1.67,
+          "tiny_tris": 315,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_10",
+          "name": "V2_R_hip_pitch_horn_10mm.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_10_V2_R_hip_pitch_horn_10mm.stl",
+          "bed_pos": [
+            15.81,
+            131.43,
+            0.0
+          ],
+          "ext": [
+            13.2,
+            16.9,
+            6.4
+          ],
+          "tris": 2028,
+          "vol_cm3": 0.19,
+          "sv_ratio": 1.81,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_11",
+          "name": "V2_L_hip_pitch_torque_tube.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_11_V2_L_hip_pitch_torque_tube.stl",
+          "bed_pos": [
+            41.35,
+            131.03,
+            0.0
+          ],
+          "ext": [
+            13.9,
+            16.1,
+            10.1
+          ],
+          "tris": 3682,
+          "vol_cm3": 0.33,
+          "sv_ratio": 1.67,
+          "tiny_tris": 291,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_12",
+          "name": "V2_L_hip_pitch_horn_10mm.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_12_V2_L_hip_pitch_horn_10mm.stl",
+          "bed_pos": [
+            66.91,
+            131.03,
+            0.0
+          ],
+          "ext": [
+            13.3,
+            16.1,
+            6.5
+          ],
+          "tris": 2028,
+          "vol_cm3": 0.18,
+          "sv_ratio": 1.81,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_13",
+          "name": "V2_L_knee_crank_leaf.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_13_V2_L_knee_crank_leaf.stl",
+          "bed_pos": [
+            92.67,
+            130.46,
+            0.0
+          ],
+          "ext": [
+            14.3,
+            15.0,
+            10.1
+          ],
+          "tris": 11298,
+          "vol_cm3": 0.39,
+          "sv_ratio": 1.69,
+          "tiny_tris": 3774,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "3774 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_14",
+          "name": "V2_R_knee_crank_leaf.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_14_V2_R_knee_crank_leaf.stl",
+          "bed_pos": [
+            118.92,
+            130.46,
+            0.0
+          ],
+          "ext": [
+            14.3,
+            15.0,
+            10.1
+          ],
+          "tris": 11298,
+          "vol_cm3": 0.39,
+          "sv_ratio": 1.69,
+          "tiny_tris": 3774,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "3774 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_15",
+          "name": "V2_L_knee_horn_10mm.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_15_V2_L_knee_horn_10mm.stl",
+          "bed_pos": [
+            145.03,
+            130.31,
+            0.0
+          ],
+          "ext": [
+            14.0,
+            14.7,
+            1.8
+          ],
+          "tris": 2048,
+          "vol_cm3": 0.15,
+          "sv_ratio": 1.97,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_16",
+          "name": "V2_R_knee_horn_10mm.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_16_V2_R_knee_horn_10mm.stl",
+          "bed_pos": [
+            170.99,
+            130.31,
+            0.0
+          ],
+          "ext": [
+            14.0,
+            14.7,
+            1.8
+          ],
+          "tris": 2048,
+          "vol_cm3": 0.15,
+          "sv_ratio": 1.97,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_17",
+          "name": "V2_L_hip_pitch_spacer_sleeve.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_17_V2_L_hip_pitch_spacer_sleeve.stl",
+          "bed_pos": [
+            195.7,
+            130.12,
+            0.0
+          ],
+          "ext": [
+            11.5,
+            14.3,
+            7.7
+          ],
+          "tris": 1008,
+          "vol_cm3": 0.31,
+          "sv_ratio": 1.79,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_18",
+          "name": "V2_R_hip_pitch_spacer_sleeve.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_18_V2_R_hip_pitch_spacer_sleeve.stl",
+          "bed_pos": [
+            219.18,
+            130.12,
+            0.0
+          ],
+          "ext": [
+            11.5,
+            14.3,
+            7.7
+          ],
+          "tris": 1008,
+          "vol_cm3": 0.31,
+          "sv_ratio": 1.79,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_19",
+          "name": "V2_L_ankle_relay_arm_in.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_19_V2_L_ankle_relay_arm_in.stl",
+          "bed_pos": [
+            241.32,
+            129.73,
+            0.0
+          ],
+          "ext": [
+            8.8,
+            13.5,
+            2.2
+          ],
+          "tris": 2716,
+          "vol_cm3": 0.13,
+          "sv_ratio": 1.86,
+          "tiny_tris": 4,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_20",
+          "name": "V2_R_ankle_relay_arm_in.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_20_V2_R_ankle_relay_arm_in.stl",
+          "bed_pos": [
+            13.61,
+            158.62,
+            0.0
+          ],
+          "ext": [
+            8.8,
+            13.5,
+            2.2
+          ],
+          "tris": 2716,
+          "vol_cm3": 0.13,
+          "sv_ratio": 1.86,
+          "tiny_tris": 4,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_21",
+          "name": "V2_L_ankle_horn_10mm.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_21_V2_L_ankle_horn_10mm.stl",
+          "bed_pos": [
+            35.19,
+            157.73,
+            0.0
+          ],
+          "ext": [
+            10.4,
+            11.7,
+            1.4
+          ],
+          "tris": 2000,
+          "vol_cm3": 0.07,
+          "sv_ratio": 2.62,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 2.6)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_22",
+          "name": "V2_R_ankle_horn_10mm.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_22_V2_R_ankle_horn_10mm.stl",
+          "bed_pos": [
+            57.54,
+            157.73,
+            0.0
+          ],
+          "ext": [
+            10.4,
+            11.7,
+            1.4
+          ],
+          "tris": 2000,
+          "vol_cm3": 0.07,
+          "sv_ratio": 2.62,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 2.6)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_23",
+          "name": "V2_L_ankle_relay_arm_out.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_23_V2_L_ankle_relay_arm_out.stl",
+          "bed_pos": [
+            79.79,
+            157.63,
+            0.0
+          ],
+          "ext": [
+            10.2,
+            11.5,
+            1.8
+          ],
+          "tris": 2684,
+          "vol_cm3": 0.1,
+          "sv_ratio": 2.2,
+          "tiny_tris": 4,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 2.2)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_24",
+          "name": "V2_R_ankle_relay_arm_out.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_24_V2_R_ankle_relay_arm_out.stl",
+          "bed_pos": [
+            101.95,
+            157.63,
+            0.0
+          ],
+          "ext": [
+            10.2,
+            11.5,
+            1.8
+          ],
+          "tris": 2684,
+          "vol_cm3": 0.1,
+          "sv_ratio": 2.2,
+          "tiny_tris": 4,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 2.2)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_25",
+          "name": "V2_L_ankle_spacer_washer.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_25_V2_L_ankle_spacer_washer.stl",
+          "bed_pos": [
+            122.82,
+            155.67,
+            0.0
+          ],
+          "ext": [
+            7.6,
+            7.6,
+            1.4
+          ],
+          "tris": 1008,
+          "vol_cm3": 0.03,
+          "sv_ratio": 3.1,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 3.1)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate04_26",
+          "name": "V2_R_ankle_spacer_washer.stl",
+          "plate": "Plate04",
+          "stl_url": "plate_parts/Plate04_26_V2_R_ankle_spacer_washer.stl",
+          "bed_pos": [
+            142.42,
+            155.67,
+            0.0
+          ],
+          "ext": [
+            7.6,
+            7.6,
+            1.4
+          ],
+          "tris": 1008,
+          "vol_cm3": 0.03,
+          "sv_ratio": 3.1,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 3.1)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate05",
+      "filename": "Plate05_V2_HipRoll_Gimbals_PETG_6pcs.3mf",
+      "title": "Plate05 V2 HipRoll Gimbals PETG 6pcs",
+      "material": "PETG",
+      "infill": "60%",
+      "walls": 5,
+      "filament_g": 82.41,
+      "print_time": "4h 54m 35s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate05_01",
+          "name": "V2_L_hip_roll_thigh_cradle.stl",
+          "plate": "Plate05",
+          "stl_url": "plate_parts/Plate05_01_V2_L_hip_roll_thigh_cradle.stl",
+          "bed_pos": [
+            45.3,
+            111.0,
+            0.0
+          ],
+          "ext": [
+            40.8,
+            56.5,
+            25.2
+          ],
+          "tris": 11746,
+          "vol_cm3": 12.04,
+          "sv_ratio": 0.94,
+          "tiny_tris": 3103,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "3103 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate05_02",
+          "name": "V2_R_hip_roll_thigh_cradle.stl",
+          "plate": "Plate05",
+          "stl_url": "plate_parts/Plate05_02_V2_R_hip_roll_thigh_cradle.stl",
+          "bed_pos": [
+            100.1,
+            111.0,
+            0.0
+          ],
+          "ext": [
+            40.8,
+            56.5,
+            25.2
+          ],
+          "tris": 11746,
+          "vol_cm3": 12.04,
+          "sv_ratio": 0.94,
+          "tiny_tris": 3103,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "3103 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate05_03",
+          "name": "V2_L_hip_roll_pelvis_yoke.stl",
+          "plate": "Plate05",
+          "stl_url": "plate_parts/Plate05_03_V2_L_hip_roll_pelvis_yoke.stl",
+          "bed_pos": [
+            155.15,
+            108.58,
+            0.0
+          ],
+          "ext": [
+            41.3,
+            51.7,
+            53.5
+          ],
+          "tris": 3468,
+          "vol_cm3": 16.69,
+          "sv_ratio": 0.57,
+          "tiny_tris": 40,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate05_04",
+          "name": "V2_R_hip_roll_pelvis_yoke.stl",
+          "plate": "Plate05",
+          "stl_url": "plate_parts/Plate05_04_V2_R_hip_roll_pelvis_yoke.stl",
+          "bed_pos": [
+            210.45,
+            108.58,
+            0.0
+          ],
+          "ext": [
+            41.3,
+            51.7,
+            53.5
+          ],
+          "tris": 3468,
+          "vol_cm3": 16.69,
+          "sv_ratio": 0.57,
+          "tiny_tris": 40,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate05_05",
+          "name": "V2_L_hip_roll_horn_disc.stl",
+          "plate": "Plate05",
+          "stl_url": "plate_parts/Plate05_05_V2_L_hip_roll_horn_disc.stl",
+          "bed_pos": [
+            34.9,
+            163.25,
+            0.0
+          ],
+          "ext": [
+            20.0,
+            20.0,
+            2.0
+          ],
+          "tris": 3040,
+          "vol_cm3": 0.5,
+          "sv_ratio": 1.49,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate05_06",
+          "name": "V2_R_hip_roll_horn_disc.stl",
+          "plate": "Plate05",
+          "stl_url": "plate_parts/Plate05_06_V2_R_hip_roll_horn_disc.stl",
+          "bed_pos": [
+            68.89,
+            163.25,
+            0.0
+          ],
+          "ext": [
+            20.0,
+            20.0,
+            2.0
+          ],
+          "tris": 3040,
+          "vol_cm3": 0.5,
+          "sv_ratio": 1.49,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate06",
+      "filename": "Plate06_V2_Clean_Feet_PETG_2pcs.3mf",
+      "title": "Plate06 V2 Clean Feet PETG 2pcs",
+      "material": "PETG",
+      "infill": "60%",
+      "walls": 5,
+      "filament_g": 78.79,
+      "print_time": "4h 45m 43s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate06_01",
+          "name": "V2_L_foot_monolith.stl",
+          "plate": "Plate06",
+          "stl_url": "plate_parts/Plate06_01_V2_L_foot_monolith.stl",
+          "bed_pos": [
+            102.6,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            34.8,
+            105.0,
+            43.2
+          ],
+          "tris": 15228,
+          "vol_cm3": 39.99,
+          "sv_ratio": 0.35,
+          "tiny_tris": 2521,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "2521 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate06_02",
+          "name": "V2_R_foot_monolith.stl",
+          "plate": "Plate06",
+          "stl_url": "plate_parts/Plate06_02_V2_R_foot_monolith.stl",
+          "bed_pos": [
+            153.4,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            34.8,
+            105.0,
+            43.2
+          ],
+          "tris": 15044,
+          "vol_cm3": 39.84,
+          "sv_ratio": 0.35,
+          "tiny_tris": 2545,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "2545 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate07",
+      "filename": "Plate07_V2_UpperBody_Motors_Neck_Forearms_PETG_10pcs.3mf",
+      "title": "Plate07 V2 UpperBody Motors Neck Forearms PETG 10pcs",
+      "material": "PETG",
+      "infill": "60%",
+      "walls": 5,
+      "filament_g": 127.18,
+      "print_time": "8h 23m 04s",
+      "warning": "Unsupported overhangs were detected. | Model \"V2_head_esp_rail_bracket.stl\" has 12 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object.",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate07_01",
+          "name": "V2_L_forearm_spar_beam.stl",
+          "plate": "Plate07",
+          "stl_url": "plate_parts/Plate07_01_V2_L_forearm_spar_beam.stl",
+          "bed_pos": [
+            19.81,
+            96.48,
+            0.0
+          ],
+          "ext": [
+            13.4,
+            81.8,
+            22.1
+          ],
+          "tris": 3938,
+          "vol_cm3": 8.52,
+          "sv_ratio": 0.64,
+          "tiny_tris": 246,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate07_02",
+          "name": "V2_R_forearm_spar_beam.stl",
+          "plate": "Plate07",
+          "stl_url": "plate_parts/Plate07_02_V2_R_forearm_spar_beam.stl",
+          "bed_pos": [
+            45.21,
+            96.48,
+            0.0
+          ],
+          "ext": [
+            13.4,
+            81.8,
+            22.1
+          ],
+          "tris": 3938,
+          "vol_cm3": 8.52,
+          "sv_ratio": 0.64,
+          "tiny_tris": 246,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate07_03",
+          "name": "V2_neck_post_core.stl",
+          "plate": "Plate07",
+          "stl_url": "plate_parts/Plate07_03_V2_neck_post_core.stl",
+          "bed_pos": [
+            81.21,
+            94.37,
+            0.0
+          ],
+          "ext": [
+            34.6,
+            77.6,
+            24.5
+          ],
+          "tris": 2280,
+          "vol_cm3": 18.34,
+          "sv_ratio": 0.39,
+          "tiny_tris": 186,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate07_04",
+          "name": "V2_L_upper_motor_unit.stl",
+          "plate": "Plate07",
+          "stl_url": "plate_parts/Plate07_04_V2_L_upper_motor_unit.stl",
+          "bed_pos": [
+            140.61,
+            87.31,
+            0.0
+          ],
+          "ext": [
+            60.2,
+            63.5,
+            80.7
+          ],
+          "tris": 11970,
+          "vol_cm3": 25.06,
+          "sv_ratio": 0.65,
+          "tiny_tris": 1052,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Verify/refine reinforced outer elbow & shoulder screw ear flanges and mounting clearances."
+        },
+        {
+          "id": "Plate07_05",
+          "name": "V2_R_upper_motor_unit.stl",
+          "plate": "Plate07",
+          "stl_url": "plate_parts/Plate07_05_V2_R_upper_motor_unit.stl",
+          "bed_pos": [
+            212.79,
+            87.31,
+            0.0
+          ],
+          "ext": [
+            60.2,
+            63.5,
+            80.7
+          ],
+          "tris": 12054,
+          "vol_cm3": 23.17,
+          "sv_ratio": 0.69,
+          "tiny_tris": 1054,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Verify/refine reinforced outer elbow & shoulder screw ear flanges (mirrored from L) and mounting clearances."
+        },
+        {
+          "id": "Plate07_06",
+          "name": "V2_head_esp_rail_bracket.stl",
+          "plate": "Plate07",
+          "stl_url": "plate_parts/Plate07_06_V2_head_esp_rail_bracket.stl",
+          "bed_pos": [
+            36.86,
+            174.9,
+            0.0
+          ],
+          "ext": [
+            47.5,
+            51.0,
+            3.7
+          ],
+          "tris": 2152,
+          "vol_cm3": 1.79,
+          "sv_ratio": 1.22,
+          "tiny_tris": 686,
+          "comps": 2,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "2 islands",
+            "Overhang notice"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate07_07",
+          "name": "V2_L_forearm_shell_bracket_rear.stl",
+          "plate": "Plate07",
+          "stl_url": "plate_parts/Plate07_07_V2_L_forearm_shell_bracket_rear.stl",
+          "bed_pos": [
+            85.36,
+            164.58,
+            0.0
+          ],
+          "ext": [
+            25.5,
+            30.4,
+            7.2
+          ],
+          "tris": 3134,
+          "vol_cm3": 2.76,
+          "sv_ratio": 0.84,
+          "tiny_tris": 297,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate07_08",
+          "name": "V2_R_forearm_shell_bracket_rear.stl",
+          "plate": "Plate07",
+          "stl_url": "plate_parts/Plate07_08_V2_R_forearm_shell_bracket_rear.stl",
+          "bed_pos": [
+            122.85,
+            164.58,
+            0.0
+          ],
+          "ext": [
+            25.5,
+            30.4,
+            7.2
+          ],
+          "tris": 3134,
+          "vol_cm3": 2.76,
+          "sv_ratio": 0.84,
+          "tiny_tris": 297,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate07_09",
+          "name": "V2_L_forearm_shell_bracket_fwd.stl",
+          "plate": "Plate07",
+          "stl_url": "plate_parts/Plate07_09_V2_L_forearm_shell_bracket_fwd.stl",
+          "bed_pos": [
+            159.59,
+            163.43,
+            0.0
+          ],
+          "ext": [
+            24.0,
+            28.1,
+            7.2
+          ],
+          "tris": 2770,
+          "vol_cm3": 2.24,
+          "sv_ratio": 0.93,
+          "tiny_tris": 141,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate07_10",
+          "name": "V2_R_forearm_shell_bracket_fwd.stl",
+          "plate": "Plate07",
+          "stl_url": "plate_parts/Plate07_10_V2_R_forearm_shell_bracket_fwd.stl",
+          "bed_pos": [
+            195.59,
+            163.43,
+            0.0
+          ],
+          "ext": [
+            24.0,
+            28.1,
+            7.2
+          ],
+          "tris": 2770,
+          "vol_cm3": 2.24,
+          "sv_ratio": 0.93,
+          "tiny_tris": 140,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate08",
+      "filename": "Plate08_V2_Battery_Cartridge_Trim_PETG_4pcs.3mf",
+      "title": "Plate08 V2 Battery Cartridge Trim PETG 4pcs",
+      "material": "PETG",
+      "infill": "40%",
+      "walls": 4,
+      "filament_g": 51.88,
+      "print_time": "5h 31m 33s",
+      "warning": "Unsupported overhangs were detected. | Model \"V2_back_led_diffuser.stl\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object.",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate08_01",
+          "name": "V2_back_battery_cartridge.stl",
+          "plate": "Plate08",
+          "stl_url": "plate_parts/Plate08_01_V2_back_battery_cartridge.stl",
+          "bed_pos": [
+            78.32,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            64.8,
+            83.6,
+            22.3
+          ],
+          "tris": 8968,
+          "vol_cm3": 22.0,
+          "sv_ratio": 1.05,
+          "tiny_tris": 214,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate08_02",
+          "name": "V2_back_battery_bay_frame.stl",
+          "plate": "Plate08",
+          "stl_url": "plate_parts/Plate08_02_V2_back_battery_bay_frame.stl",
+          "bed_pos": [
+            146.34,
+            123.84,
+            0.0
+          ],
+          "ext": [
+            47.2,
+            75.3,
+            17.6
+          ],
+          "tris": 5196,
+          "vol_cm3": 6.94,
+          "sv_ratio": 1.13,
+          "tiny_tris": 225,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate08_03",
+          "name": "V2_back_led_diffuser.stl",
+          "plate": "Plate08",
+          "stl_url": "plate_parts/Plate08_03_V2_back_led_diffuser.stl",
+          "bed_pos": [
+            184.39,
+            94.7,
+            0.0
+          ],
+          "ext": [
+            4.9,
+            17.0,
+            3.7
+          ],
+          "tris": 1036,
+          "vol_cm3": 0.16,
+          "sv_ratio": 1.85,
+          "tiny_tris": 203,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Overhang notice"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate08_04",
+          "name": "V2_back_dc_jack_bezel.stl",
+          "plate": "Plate08",
+          "stl_url": "plate_parts/Plate08_04_V2_back_dc_jack_bezel.stl",
+          "bed_pos": [
+            204.47,
+            92.1,
+            0.0
+          ],
+          "ext": [
+            11.3,
+            11.8,
+            2.0
+          ],
+          "tris": 432,
+          "vol_cm3": 0.08,
+          "sv_ratio": 2.71,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 2.7)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate09",
+      "filename": "Plate09_Q1_White_Head_Trim_PLA_2pcs.3mf",
+      "title": "Plate09 Q1 White Head Trim PLA 2pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 71.74,
+      "print_time": "6h 43m 10s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate09_01",
+          "name": "torso_torso_2_trim.stl",
+          "plate": "Plate09",
+          "stl_url": "plate_parts/Plate09_01_torso_torso_2_trim.stl",
+          "bed_pos": [
+            83.44,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            36.0,
+            107.6,
+            14.8
+          ],
+          "tris": 4346,
+          "vol_cm3": 1.26,
+          "sv_ratio": 1.76,
+          "tiny_tris": 781,
+          "comps": 2,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "2 islands"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate09_02",
+          "name": "head_white_single.stl",
+          "plate": "Plate09",
+          "stl_url": "plate_parts/Plate09_02_head_white_single.stl",
+          "bed_pos": [
+            153.0,
+            125.43,
+            0.0
+          ],
+          "ext": [
+            75.1,
+            102.5,
+            65.6
+          ],
+          "tris": 28956,
+          "vol_cm3": 41.54,
+          "sv_ratio": 1.38,
+          "tiny_tris": 520,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Refine curved cheek/temple surface smoothness (preserve 1-piece shell, visor fit, cam taper, OLED rect, and speaker ring)."
+        }
+      ]
+    },
+    {
+      "code": "Plate10",
+      "filename": "Plate10_Q1_White_TorsoBack_Trim_PLA_2pcs.3mf",
+      "title": "Plate10 Q1 White TorsoBack Trim PLA 2pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 105.35,
+      "print_time": "11h 54m 43s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate10_01",
+          "name": "torso_torso_0_back.stl",
+          "plate": "Plate10",
+          "stl_url": "plate_parts/Plate10_01_torso_torso_0_back.stl",
+          "bed_pos": [
+            74.07,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            120.1,
+            163.8,
+            55.3
+          ],
+          "tris": 281678,
+          "vol_cm3": 55.92,
+          "sv_ratio": 1.6,
+          "tiny_tris": 104144,
+          "comps": 1,
+          "watertight": false,
+          "winding_ok": true,
+          "auto_flags": [
+            "Not watertight",
+            "104144 tiny tris"
+          ],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean up shell cracks/seams & internal micro-void bubbles from inward thickening; verify smooth back exterior."
+        },
+        {
+          "id": "Plate10_02",
+          "name": "torso_torso_1_trim_pt3.stl",
+          "plate": "Plate10",
+          "stl_url": "plate_parts/Plate10_02_torso_torso_1_trim_pt3.stl",
+          "bed_pos": [
+            149.8,
+            78.7,
+            0.0
+          ],
+          "ext": [
+            11.4,
+            65.2,
+            9.8
+          ],
+          "tris": 4618,
+          "vol_cm3": 0.91,
+          "sv_ratio": 2.33,
+          "tiny_tris": 336,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 2.3)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate10_03",
+          "name": "torso_torso_1_trim_pt1.stl",
+          "plate": "Plate10",
+          "stl_url": "plate_parts/Plate10_03_torso_torso_1_trim_pt1.stl",
+          "bed_pos": [
+            182.11,
+            68.18,
+            0.0
+          ],
+          "ext": [
+            33.2,
+            44.1,
+            10.8
+          ],
+          "tris": 4998,
+          "vol_cm3": 1.19,
+          "sv_ratio": 2.33,
+          "tiny_tris": 107,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 2.3)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate10_04",
+          "name": "torso_torso_1_trim_pt2.stl",
+          "plate": "Plate10",
+          "stl_url": "plate_parts/Plate10_04_torso_torso_1_trim_pt2.stl",
+          "bed_pos": [
+            225.36,
+            68.18,
+            0.0
+          ],
+          "ext": [
+            33.2,
+            44.1,
+            10.8
+          ],
+          "tris": 5144,
+          "vol_cm3": 1.19,
+          "sv_ratio": 2.33,
+          "tiny_tris": 177,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 2.3)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate11",
+      "filename": "Plate11_Q1_White_UpperArms_PLA_8pcs.3mf",
+      "title": "Plate11 Q1 White UpperArms PLA 8pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 80.39,
+      "print_time": "8h 40m 59s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate11_01",
+          "name": "upper_arm_L_shoulder_roll_back.stl",
+          "plate": "Plate11",
+          "stl_url": "plate_parts/Plate11_01_upper_arm_L_shoulder_roll_back.stl",
+          "bed_pos": [
+            38.51,
+            89.21,
+            0.0
+          ],
+          "ext": [
+            43.8,
+            69.1,
+            31.6
+          ],
+          "tris": 12726,
+          "vol_cm3": 5.55,
+          "sv_ratio": 1.99,
+          "tiny_tris": 739,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate11_02",
+          "name": "upper_arm_R_shoulder_roll_back.stl",
+          "plate": "Plate11",
+          "stl_url": "plate_parts/Plate11_02_upper_arm_R_shoulder_roll_back.stl",
+          "bed_pos": [
+            91.28,
+            89.21,
+            0.0
+          ],
+          "ext": [
+            43.8,
+            69.1,
+            31.6
+          ],
+          "tris": 12424,
+          "vol_cm3": 5.82,
+          "sv_ratio": 1.73,
+          "tiny_tris": 971,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate11_03",
+          "name": "upper_arm_R_upper_arm_back.stl",
+          "plate": "Plate11",
+          "stl_url": "plate_parts/Plate11_03_upper_arm_R_upper_arm_back.stl",
+          "bed_pos": [
+            136.97,
+            88.97,
+            0.0
+          ],
+          "ext": [
+            29.6,
+            68.6,
+            40.9
+          ],
+          "tris": 115184,
+          "vol_cm3": 7.28,
+          "sv_ratio": 1.95,
+          "tiny_tris": 55284,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "55284 tiny tris"
+          ],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Verify solid wall thickness, seal seam crack, and clean internal micro-void bubbles."
+        },
+        {
+          "id": "Plate11_04",
+          "name": "upper_arm_L_upper_arm_back.stl",
+          "plate": "Plate11",
+          "stl_url": "plate_parts/Plate11_04_upper_arm_L_upper_arm_back.stl",
+          "bed_pos": [
+            175.59,
+            88.96,
+            0.0
+          ],
+          "ext": [
+            29.6,
+            68.6,
+            40.9
+          ],
+          "tris": 112826,
+          "vol_cm3": 7.29,
+          "sv_ratio": 2.04,
+          "tiny_tris": 55264,
+          "comps": 1,
+          "watertight": false,
+          "winding_ok": true,
+          "auto_flags": [
+            "Not watertight",
+            "55264 tiny tris",
+            "Thin (S/V 2.0)"
+          ],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Verify solid wall thickness and clean internal micro-void bubbles (mirror cleanly with R)."
+        },
+        {
+          "id": "Plate11_05",
+          "name": "upper_arm_L_upper_arm_front.stl",
+          "plate": "Plate11",
+          "stl_url": "plate_parts/Plate11_05_upper_arm_L_upper_arm_front.stl",
+          "bed_pos": [
+            219.39,
+            88.96,
+            0.0
+          ],
+          "ext": [
+            40.0,
+            68.6,
+            26.3
+          ],
+          "tris": 4774,
+          "vol_cm3": 4.5,
+          "sv_ratio": 1.83,
+          "tiny_tris": 16,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate11_06",
+          "name": "upper_arm_R_upper_arm_front.stl",
+          "plate": "Plate11",
+          "stl_url": "plate_parts/Plate11_06_upper_arm_R_upper_arm_front.stl",
+          "bed_pos": [
+            36.61,
+            167.04,
+            0.0
+          ],
+          "ext": [
+            40.0,
+            68.6,
+            26.3
+          ],
+          "tris": 4774,
+          "vol_cm3": 4.5,
+          "sv_ratio": 1.83,
+          "tiny_tris": 16,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate11_07",
+          "name": "upper_arm_L_shoulder_roll_front.stl",
+          "plate": "Plate11",
+          "stl_url": "plate_parts/Plate11_07_upper_arm_L_shoulder_roll_front.stl",
+          "bed_pos": [
+            87.49,
+            166.29,
+            0.0
+          ],
+          "ext": [
+            43.8,
+            67.1,
+            28.2
+          ],
+          "tris": 10184,
+          "vol_cm3": 5.43,
+          "sv_ratio": 1.65,
+          "tiny_tris": 578,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean up ragged/notched top mating rim and snap seam edges cleanly."
+        },
+        {
+          "id": "Plate11_08",
+          "name": "upper_arm_R_shoulder_roll_front.stl",
+          "plate": "Plate11",
+          "stl_url": "plate_parts/Plate11_08_upper_arm_R_shoulder_roll_front.stl",
+          "bed_pos": [
+            140.27,
+            166.28,
+            0.0
+          ],
+          "ext": [
+            43.8,
+            67.1,
+            28.2
+          ],
+          "tris": 10286,
+          "vol_cm3": 5.44,
+          "sv_ratio": 1.65,
+          "tiny_tris": 553,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean up ragged/notched top mating rim and snap seam edges cleanly (mirror with L)."
+        }
+      ]
+    },
+    {
+      "code": "Plate12",
+      "filename": "Plate12_Q1_White_Forearms_Fists_PLA_4pcs.3mf",
+      "title": "Plate12 Q1 White Forearms Fists PLA 4pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 96.14,
+      "print_time": "9h 26m 14s",
+      "warning": "Unsupported overhangs were detected. | Model \"forearm_R_white_lower.stl\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object.",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate12_01",
+          "name": "forearm_L_white_lower.stl",
+          "plate": "Plate12",
+          "stl_url": "plate_parts/Plate12_01_forearm_L_white_lower.stl",
+          "bed_pos": [
+            43.03,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            39.6,
+            133.0,
+            23.1
+          ],
+          "tris": 23536,
+          "vol_cm3": 17.98,
+          "sv_ratio": 0.97,
+          "tiny_tris": 973,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate12_02",
+          "name": "forearm_R_white_lower.stl",
+          "plate": "Plate12",
+          "stl_url": "plate_parts/Plate12_02_forearm_R_white_lower.stl",
+          "bed_pos": [
+            96.58,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            39.6,
+            133.0,
+            23.1
+          ],
+          "tris": 24888,
+          "vol_cm3": 18.22,
+          "sv_ratio": 0.97,
+          "tiny_tris": 2070,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "2070 tiny tris",
+            "Overhang notice"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate12_03",
+          "name": "forearm_L_white_upper.stl",
+          "plate": "Plate12",
+          "stl_url": "plate_parts/Plate12_03_forearm_L_white_upper.stl",
+          "bed_pos": [
+            152.45,
+            120.38,
+            0.0
+          ],
+          "ext": [
+            44.2,
+            117.8,
+            22.4
+          ],
+          "tris": 30982,
+          "vol_cm3": 22.07,
+          "sv_ratio": 0.89,
+          "tiny_tris": 1594,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "1594 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate12_04",
+          "name": "forearm_R_white_upper.stl",
+          "plate": "Plate12",
+          "stl_url": "plate_parts/Plate12_04_forearm_R_white_upper.stl",
+          "bed_pos": [
+            210.65,
+            120.38,
+            0.0
+          ],
+          "ext": [
+            44.2,
+            117.8,
+            22.4
+          ],
+          "tris": 32170,
+          "vol_cm3": 22.06,
+          "sv_ratio": 0.95,
+          "tiny_tris": 2423,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "2423 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate13",
+      "filename": "Plate13_Q1_White_Pelvis_HipPitch_PLA_6pcs.3mf",
+      "title": "Plate13 Q1 White Pelvis HipPitch PLA 6pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 80.71,
+      "print_time": "8h 33m 39s",
+      "warning": "Unsupported overhangs were detected. | Model \"hip_pitch_L_white_back.stl\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object.",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate13_01",
+          "name": "pelvis_white_front.stl",
+          "plate": "Plate13",
+          "stl_url": "plate_parts/Plate13_01_pelvis_white_front.stl",
+          "bed_pos": [
+            60.37,
+            83.33,
+            0.0
+          ],
+          "ext": [
+            62.8,
+            96.3,
+            36.7
+          ],
+          "tris": 5934,
+          "vol_cm3": 9.09,
+          "sv_ratio": 1.72,
+          "tiny_tris": 61,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate13_02",
+          "name": "pelvis_white_back.stl",
+          "plate": "Plate13",
+          "stl_url": "plate_parts/Plate13_02_pelvis_white_back.stl",
+          "bed_pos": [
+            132.17,
+            83.32,
+            0.0
+          ],
+          "ext": [
+            62.8,
+            96.3,
+            34.7
+          ],
+          "tris": 8170,
+          "vol_cm3": 7.97,
+          "sv_ratio": 1.61,
+          "tiny_tris": 94,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate13_03",
+          "name": "hip_pitch_L_white_front.stl",
+          "plate": "Plate13",
+          "stl_url": "plate_parts/Plate13_03_hip_pitch_L_white_front.stl",
+          "bed_pos": [
+            199.8,
+            75.65,
+            0.0
+          ],
+          "ext": [
+            54.5,
+            80.9,
+            26.8
+          ],
+          "tris": 7662,
+          "vol_cm3": 6.55,
+          "sv_ratio": 1.21,
+          "tiny_tris": 322,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Remove remaining thin cutout extensions/strands and verify clean stepped M3 boss."
+        },
+        {
+          "id": "Plate13_04",
+          "name": "hip_pitch_R_white_front.stl",
+          "plate": "Plate13",
+          "stl_url": "plate_parts/Plate13_04_hip_pitch_R_white_front.stl",
+          "bed_pos": [
+            56.23,
+            180.65,
+            0.0
+          ],
+          "ext": [
+            54.5,
+            80.3,
+            26.6
+          ],
+          "tris": 6046,
+          "vol_cm3": 5.96,
+          "sv_ratio": 1.21,
+          "tiny_tris": 242,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean circular rim notch, thin strands, and stepped M3 boss cleanly."
+        },
+        {
+          "id": "Plate13_05",
+          "name": "hip_pitch_L_white_back.stl",
+          "plate": "Plate13",
+          "stl_url": "plate_parts/Plate13_05_hip_pitch_L_white_back.stl",
+          "bed_pos": [
+            119.73,
+            179.7,
+            0.0
+          ],
+          "ext": [
+            54.5,
+            78.4,
+            24.7
+          ],
+          "tris": 6148,
+          "vol_cm3": 6.66,
+          "sv_ratio": 1.19,
+          "tiny_tris": 143,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Overhang notice"
+          ],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean shredded inner window strips, thin lips, and minor overhang region."
+        },
+        {
+          "id": "Plate13_06",
+          "name": "hip_pitch_R_white_back.stl",
+          "plate": "Plate13",
+          "stl_url": "plate_parts/Plate13_06_hip_pitch_R_white_back.stl",
+          "bed_pos": [
+            183.22,
+            179.54,
+            0.0
+          ],
+          "ext": [
+            54.5,
+            78.1,
+            24.3
+          ],
+          "tris": 6528,
+          "vol_cm3": 6.03,
+          "sv_ratio": 1.24,
+          "tiny_tris": 1007,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean shredded inner window strips and thin edge lips (mirror cleanly with L)."
+        }
+      ]
+    },
+    {
+      "code": "Plate14",
+      "filename": "Plate14_Q1_White_HipRoll_Shells_PLA_4pcs.3mf",
+      "title": "Plate14 Q1 White HipRoll Shells PLA 4pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 31.18,
+      "print_time": "3h 08m 04s",
+      "warning": "",
+      "cached_slice": true,
+      "parts": [
+        {
+          "id": "Plate14_01",
+          "name": "thigh_R_hip_roll_front.stl",
+          "plate": "Plate14",
+          "stl_url": "plate_parts/Plate14_01_thigh_R_hip_roll_front.stl",
+          "bed_pos": [
+            62.74,
+            92.57,
+            0.0
+          ],
+          "ext": [
+            53.3,
+            58.9,
+            31.4
+          ],
+          "tris": 5156,
+          "vol_cm3": 5.15,
+          "sv_ratio": 1.66,
+          "tiny_tris": 51,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate14_02",
+          "name": "thigh_L_hip_roll_back.stl",
+          "plate": "Plate14",
+          "stl_url": "plate_parts/Plate14_02_thigh_L_hip_roll_back.stl",
+          "bed_pos": [
+            128.02,
+            92.57,
+            0.0
+          ],
+          "ext": [
+            53.3,
+            58.9,
+            29.4
+          ],
+          "tris": 5482,
+          "vol_cm3": 4.92,
+          "sv_ratio": 1.64,
+          "tiny_tris": 135,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate14_03",
+          "name": "thigh_R_hip_roll_back.stl",
+          "plate": "Plate14",
+          "stl_url": "plate_parts/Plate14_03_thigh_R_hip_roll_back.stl",
+          "bed_pos": [
+            193.28,
+            92.56,
+            0.0
+          ],
+          "ext": [
+            53.3,
+            58.9,
+            29.4
+          ],
+          "tris": 5486,
+          "vol_cm3": 4.92,
+          "sv_ratio": 1.64,
+          "tiny_tris": 143,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate14_04",
+          "name": "thigh_L_hip_roll_front.stl",
+          "plate": "Plate14",
+          "stl_url": "plate_parts/Plate14_04_thigh_L_hip_roll_front.stl",
+          "bed_pos": [
+            62.74,
+            163.44,
+            0.0
+          ],
+          "ext": [
+            53.3,
+            58.9,
+            31.4
+          ],
+          "tris": 3920,
+          "vol_cm3": 5.16,
+          "sv_ratio": 1.65,
+          "tiny_tris": 14,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate15",
+      "filename": "Plate15_Q1_White_Thighs_Shins_L_PLA_4pcs.3mf",
+      "title": "Plate15 Q1 White Thighs Shins L PLA 4pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 86.25,
+      "print_time": "8h 03m 36s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate15_01",
+          "name": "shin_L_white_front.stl",
+          "plate": "Plate15",
+          "stl_url": "plate_parts/Plate15_01_shin_L_white_front.stl",
+          "bed_pos": [
+            62.49,
+            86.56,
+            0.0
+          ],
+          "ext": [
+            50.6,
+            138.0,
+            30.2
+          ],
+          "tris": 4574,
+          "vol_cm3": 13.86,
+          "sv_ratio": 1.21,
+          "tiny_tris": 29,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate15_02",
+          "name": "thigh_L_white_back.stl",
+          "plate": "Plate15",
+          "stl_url": "plate_parts/Plate15_02_thigh_L_white_back.stl",
+          "bed_pos": [
+            125.28,
+            63.23,
+            0.0
+          ],
+          "ext": [
+            57.0,
+            91.3,
+            29.2
+          ],
+          "tris": 14376,
+          "vol_cm3": 11.66,
+          "sv_ratio": 1.39,
+          "tiny_tris": 516,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Smooth and neatly blend the filled upper horizontal slot inside the curved thigh arch."
+        },
+        {
+          "id": "Plate15_03",
+          "name": "thigh_L_white_front.stl",
+          "plate": "Plate15",
+          "stl_url": "plate_parts/Plate15_03_thigh_L_white_front.stl",
+          "bed_pos": [
+            190.79,
+            62.46,
+            0.0
+          ],
+          "ext": [
+            56.0,
+            89.8,
+            27.6
+          ],
+          "tris": 6122,
+          "vol_cm3": 12.46,
+          "sv_ratio": 1.03,
+          "tiny_tris": 150,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate15_04",
+          "name": "shin_L_white_back_pt1.stl",
+          "plate": "Plate15",
+          "stl_url": "plate_parts/Plate15_04_shin_L_white_back_pt1.stl",
+          "bed_pos": [
+            62.71,
+            201.5,
+            0.0
+          ],
+          "ext": [
+            51.0,
+            73.9,
+            30.1
+          ],
+          "tris": 5546,
+          "vol_cm3": 7.77,
+          "sv_ratio": 1.65,
+          "tiny_tris": 108,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate15_05",
+          "name": "shin_L_white_back_pt2.stl",
+          "plate": "Plate15",
+          "stl_url": "plate_parts/Plate15_05_shin_L_white_back_pt2.stl",
+          "bed_pos": [
+            118.93,
+            189.06,
+            0.0
+          ],
+          "ext": [
+            43.4,
+            49.0,
+            21.5
+          ],
+          "tris": 3048,
+          "vol_cm3": 2.36,
+          "sv_ratio": 1.33,
+          "tiny_tris": 91,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate16",
+      "filename": "Plate16_Q1_White_Thighs_Shins_R_PLA_4pcs.3mf",
+      "title": "Plate16 Q1 White Thighs Shins R PLA 4pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 85.7,
+      "print_time": "8h 06m 42s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate16_01",
+          "name": "shin_R_white_front.stl",
+          "plate": "Plate16",
+          "stl_url": "plate_parts/Plate16_01_shin_R_white_front.stl",
+          "bed_pos": [
+            62.49,
+            86.55,
+            0.0
+          ],
+          "ext": [
+            50.6,
+            138.0,
+            30.2
+          ],
+          "tris": 6894,
+          "vol_cm3": 13.73,
+          "sv_ratio": 1.24,
+          "tiny_tris": 128,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate16_02",
+          "name": "thigh_R_white_back.stl",
+          "plate": "Plate16",
+          "stl_url": "plate_parts/Plate16_02_thigh_R_white_back.stl",
+          "bed_pos": [
+            125.28,
+            63.23,
+            0.0
+          ],
+          "ext": [
+            57.0,
+            91.3,
+            29.2
+          ],
+          "tris": 14266,
+          "vol_cm3": 11.66,
+          "sv_ratio": 1.4,
+          "tiny_tris": 503,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Smooth and neatly blend the filled upper horizontal slot (mirror cleanly with L)."
+        },
+        {
+          "id": "Plate16_03",
+          "name": "thigh_R_white_front.stl",
+          "plate": "Plate16",
+          "stl_url": "plate_parts/Plate16_03_thigh_R_white_front.stl",
+          "bed_pos": [
+            190.79,
+            62.46,
+            0.0
+          ],
+          "ext": [
+            56.0,
+            89.8,
+            27.6
+          ],
+          "tris": 6198,
+          "vol_cm3": 12.46,
+          "sv_ratio": 1.03,
+          "tiny_tris": 166,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate16_04",
+          "name": "shin_R_white_back_pt1.stl",
+          "plate": "Plate16",
+          "stl_url": "plate_parts/Plate16_04_shin_R_white_back_pt1.stl",
+          "bed_pos": [
+            62.71,
+            201.5,
+            0.0
+          ],
+          "ext": [
+            51.0,
+            73.9,
+            30.1
+          ],
+          "tris": 5904,
+          "vol_cm3": 7.77,
+          "sv_ratio": 1.66,
+          "tiny_tris": 164,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean bottom hook ear & upper seam edge cleanly to match approved L side."
+        },
+        {
+          "id": "Plate16_05",
+          "name": "shin_R_white_back_pt2.stl",
+          "plate": "Plate16",
+          "stl_url": "plate_parts/Plate16_05_shin_R_white_back_pt2.stl",
+          "bed_pos": [
+            118.9,
+            189.16,
+            0.0
+          ],
+          "ext": [
+            43.4,
+            49.2,
+            21.8
+          ],
+          "tris": 3918,
+          "vol_cm3": 2.29,
+          "sv_ratio": 1.44,
+          "tiny_tris": 78,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean and strengthen torn right horseshoe arch tip to match approved L side."
+        }
+      ]
+    },
+    {
+      "code": "Plate17",
+      "filename": "Plate17_Q1_Grey_Shoulders_Pelvis_Hips_PLA_8pcs.3mf",
+      "title": "Plate17 Q1 Grey Shoulders Pelvis Hips PLA 8pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 76.15,
+      "print_time": "7h 38m 22s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate17_01",
+          "name": "pelvis_grey_collar_front.stl",
+          "plate": "Plate17",
+          "stl_url": "plate_parts/Plate17_01_pelvis_grey_collar_front.stl",
+          "bed_pos": [
+            32.7,
+            99.01,
+            0.0
+          ],
+          "ext": [
+            47.8,
+            73.8,
+            36.8
+          ],
+          "tris": 6770,
+          "vol_cm3": 5.75,
+          "sv_ratio": 1.87,
+          "tiny_tris": 377,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Remove extra small jagged lower inner tabs/spurs cleanly."
+        },
+        {
+          "id": "Plate17_02",
+          "name": "pelvis_grey_collar_back.stl",
+          "plate": "Plate17",
+          "stl_url": "plate_parts/Plate17_02_pelvis_grey_collar_back.stl",
+          "bed_pos": [
+            89.47,
+            99.0,
+            0.0
+          ],
+          "ext": [
+            47.7,
+            73.8,
+            34.7
+          ],
+          "tris": 3752,
+          "vol_cm3": 5.55,
+          "sv_ratio": 1.84,
+          "tiny_tris": 20,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate17_03",
+          "name": "hip_pitch_L_grey_cap.stl",
+          "plate": "Plate17",
+          "stl_url": "plate_parts/Plate17_03_hip_pitch_L_grey_cap.stl",
+          "bed_pos": [
+            140.21,
+            89.15,
+            0.0
+          ],
+          "ext": [
+            35.7,
+            54.1,
+            25.7
+          ],
+          "tris": 4804,
+          "vol_cm3": 4.42,
+          "sv_ratio": 1.02,
+          "tiny_tris": 379,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate17_04",
+          "name": "hip_pitch_R_grey_cap.stl",
+          "plate": "Plate17",
+          "stl_url": "plate_parts/Plate17_04_hip_pitch_R_grey_cap.stl",
+          "bed_pos": [
+            184.94,
+            89.15,
+            0.0
+          ],
+          "ext": [
+            35.7,
+            54.1,
+            25.7
+          ],
+          "tris": 3826,
+          "vol_cm3": 4.42,
+          "sv_ratio": 1.02,
+          "tiny_tris": 344,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate17_05",
+          "name": "shoulder_pitch_R_shoulder_back.stl",
+          "plate": "Plate17",
+          "stl_url": "plate_parts/Plate17_05_shoulder_pitch_R_shoulder_back.stl",
+          "bed_pos": [
+            229.51,
+            86.58,
+            0.0
+          ],
+          "ext": [
+            35.4,
+            49.0,
+            24.2
+          ],
+          "tris": 5422,
+          "vol_cm3": 3.42,
+          "sv_ratio": 1.82,
+          "tiny_tris": 55,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate17_06",
+          "name": "shoulder_pitch_L_shoulder_back.stl",
+          "plate": "Plate17",
+          "stl_url": "plate_parts/Plate17_06_shoulder_pitch_L_shoulder_back.stl",
+          "bed_pos": [
+            26.49,
+            169.42,
+            0.0
+          ],
+          "ext": [
+            35.4,
+            49.0,
+            24.2
+          ],
+          "tris": 5252,
+          "vol_cm3": 3.42,
+          "sv_ratio": 1.83,
+          "tiny_tris": 34,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate17_07",
+          "name": "shoulder_pitch_L_shoulder_front.stl",
+          "plate": "Plate17",
+          "stl_url": "plate_parts/Plate17_07_shoulder_pitch_L_shoulder_front.stl",
+          "bed_pos": [
+            70.16,
+            169.41,
+            0.0
+          ],
+          "ext": [
+            33.9,
+            49.0,
+            24.2
+          ],
+          "tris": 9016,
+          "vol_cm3": 6.45,
+          "sv_ratio": 1.27,
+          "tiny_tris": 101,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Finish blending the 2 plugged cheek slits so outer dome is glass-smooth."
+        },
+        {
+          "id": "Plate17_08",
+          "name": "shoulder_pitch_R_shoulder_front.stl",
+          "plate": "Plate17",
+          "stl_url": "plate_parts/Plate17_08_shoulder_pitch_R_shoulder_front.stl",
+          "bed_pos": [
+            113.09,
+            169.41,
+            0.0
+          ],
+          "ext": [
+            33.9,
+            49.0,
+            24.2
+          ],
+          "tris": 9044,
+          "vol_cm3": 6.45,
+          "sv_ratio": 1.27,
+          "tiny_tris": 93,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Finish blending the 2 plugged cheek slits so outer dome is glass-smooth."
+        }
+      ]
+    },
+    {
+      "code": "Plate18",
+      "filename": "Plate18_Q1_Grey_Knees_Ankles_Forearms_PLA_12pcs.3mf",
+      "title": "Plate18 Q1 Grey Knees Ankles Forearms PLA 12pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 67.59,
+      "print_time": "4h 46m 10s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate18_01",
+          "name": "shin_R_grey_knee_front.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_01_shin_R_grey_knee_front.stl",
+          "bed_pos": [
+            25.78,
+            74.43,
+            0.0
+          ],
+          "ext": [
+            30.5,
+            46.9,
+            43.6
+          ],
+          "tris": 5470,
+          "vol_cm3": 5.15,
+          "sv_ratio": 1.02,
+          "tiny_tris": 190,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Remove remaining unwanted edge overhangs/tabs cleanly around stepped M3 boss."
+        },
+        {
+          "id": "Plate18_02",
+          "name": "shin_L_grey_knee_front.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_02_shin_L_grey_knee_front.stl",
+          "bed_pos": [
+            68.22,
+            74.43,
+            0.0
+          ],
+          "ext": [
+            30.4,
+            46.9,
+            43.6
+          ],
+          "tris": 4750,
+          "vol_cm3": 4.75,
+          "sv_ratio": 1.06,
+          "tiny_tris": 109,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Remove remaining unwanted edge overhangs/tabs cleanly around stepped M3 boss."
+        },
+        {
+          "id": "Plate18_03",
+          "name": "forearm_L_grey_cuff_upper.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_03_forearm_L_grey_cuff_upper.stl",
+          "bed_pos": [
+            116.44,
+            73.04,
+            0.0
+          ],
+          "ext": [
+            42.0,
+            44.1,
+            20.2
+          ],
+          "tris": 5120,
+          "vol_cm3": 3.67,
+          "sv_ratio": 1.04,
+          "tiny_tris": 742,
+          "comps": 2,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "2 islands"
+          ],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean outer dome seam & verify zero upper-rim slit openings (note: 2 symmetric half-domes)."
+        },
+        {
+          "id": "Plate18_04",
+          "name": "forearm_R_grey_cuff_upper.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_04_forearm_R_grey_cuff_upper.stl",
+          "bed_pos": [
+            170.45,
+            73.04,
+            0.0
+          ],
+          "ext": [
+            42.0,
+            44.1,
+            20.2
+          ],
+          "tris": 4502,
+          "vol_cm3": 3.62,
+          "sv_ratio": 1.03,
+          "tiny_tris": 684,
+          "comps": 2,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "2 islands"
+          ],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean outer dome seam & verify zero upper-rim slit openings (note: 2 symmetric half-domes)."
+        },
+        {
+          "id": "Plate18_05",
+          "name": "forearm_R_grey_cuff_lower.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_05_forearm_R_grey_cuff_lower.stl",
+          "bed_pos": [
+            224.45,
+            73.03,
+            0.0
+          ],
+          "ext": [
+            42.0,
+            44.1,
+            20.2
+          ],
+          "tris": 3804,
+          "vol_cm3": 3.41,
+          "sv_ratio": 1.03,
+          "tiny_tris": 602,
+          "comps": 2,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "2 islands"
+          ],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean outer dome slit area & bottom trailing lip cleanly (note: 2 symmetric half-domes)."
+        },
+        {
+          "id": "Plate18_06",
+          "name": "forearm_L_grey_cuff_lower.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_06_forearm_L_grey_cuff_lower.stl",
+          "bed_pos": [
+            31.55,
+            131.95,
+            0.0
+          ],
+          "ext": [
+            42.0,
+            44.1,
+            20.2
+          ],
+          "tris": 4334,
+          "vol_cm3": 3.59,
+          "sv_ratio": 1.08,
+          "tiny_tris": 543,
+          "comps": 2,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "2 islands"
+          ],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Clean outer dome slit area & bottom trailing lip cleanly (note: 2 symmetric half-domes)."
+        },
+        {
+          "id": "Plate18_07",
+          "name": "shin_R_grey_knee_back.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_07_shin_R_grey_knee_back.stl",
+          "bed_pos": [
+            84.68,
+            131.27,
+            0.0
+          ],
+          "ext": [
+            40.2,
+            42.8,
+            33.6
+          ],
+          "tris": 3398,
+          "vol_cm3": 5.34,
+          "sv_ratio": 1.09,
+          "tiny_tris": 52,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Remove unwanted trailing flange ribbons/ears and leave clean solid 2.4 mm arch."
+        },
+        {
+          "id": "Plate18_08",
+          "name": "shin_L_grey_knee_back.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_08_shin_L_grey_knee_back.stl",
+          "bed_pos": [
+            137.61,
+            131.23,
+            0.0
+          ],
+          "ext": [
+            41.6,
+            42.7,
+            33.6
+          ],
+          "tris": 3356,
+          "vol_cm3": 5.35,
+          "sv_ratio": 1.11,
+          "tiny_tris": 40,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Remove unwanted trailing flange ribbons/ears and leave clean solid 2.4 mm arch."
+        },
+        {
+          "id": "Plate18_09",
+          "name": "ankle_R_grey_cuff_front.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_09_ankle_R_grey_cuff_front.stl",
+          "bed_pos": [
+            185.43,
+            129.44,
+            0.0
+          ],
+          "ext": [
+            30.0,
+            39.1,
+            17.8
+          ],
+          "tris": 758,
+          "vol_cm3": 3.26,
+          "sv_ratio": 0.93,
+          "tiny_tris": 22,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate18_10",
+          "name": "ankle_R_grey_cuff_back.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_10_ankle_R_grey_cuff_back.stl",
+          "bed_pos": [
+            227.44,
+            129.44,
+            0.0
+          ],
+          "ext": [
+            30.0,
+            39.1,
+            19.9
+          ],
+          "tris": 936,
+          "vol_cm3": 5.92,
+          "sv_ratio": 0.57,
+          "tiny_tris": 28,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate18_11",
+          "name": "ankle_L_grey_cuff_front.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_11_ankle_L_grey_cuff_front.stl",
+          "bed_pos": [
+            25.55,
+            185.51,
+            0.0
+          ],
+          "ext": [
+            30.0,
+            39.0,
+            21.3
+          ],
+          "tris": 776,
+          "vol_cm3": 6.27,
+          "sv_ratio": 0.56,
+          "tiny_tris": 20,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate18_12",
+          "name": "ankle_L_grey_cuff_back.stl",
+          "plate": "Plate18",
+          "stl_url": "plate_parts/Plate18_12_ankle_L_grey_cuff_back.stl",
+          "bed_pos": [
+            67.55,
+            185.51,
+            0.0
+          ],
+          "ext": [
+            30.0,
+            39.0,
+            19.9
+          ],
+          "tris": 1220,
+          "vol_cm3": 5.99,
+          "sv_ratio": 0.59,
+          "tiny_tris": 47,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate19",
+      "filename": "Plate19_Q1_Trim_Waist_Soles_Visor_LED_PLA_6pcs.3mf",
+      "title": "Plate19 Q1 Trim Waist Soles Visor LED PLA 6pcs",
+      "material": "PLA",
+      "infill": "20%",
+      "walls": 3,
+      "filament_g": 63.35,
+      "print_time": "3h 41m 44s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate19_01",
+          "name": "foot_L_grey_sole_trim.stl",
+          "plate": "Plate19",
+          "stl_url": "plate_parts/Plate19_01_foot_L_grey_sole_trim.stl",
+          "bed_pos": [
+            32.22,
+            111.36,
+            0.0
+          ],
+          "ext": [
+            45.1,
+            118.6,
+            13.7
+          ],
+          "tris": 10986,
+          "vol_cm3": 17.26,
+          "sv_ratio": 0.98,
+          "tiny_tris": 924,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate19_02",
+          "name": "foot_R_grey_sole_trim.stl",
+          "plate": "Plate19",
+          "stl_url": "plate_parts/Plate19_02_foot_R_grey_sole_trim.stl",
+          "bed_pos": [
+            87.34,
+            111.36,
+            0.0
+          ],
+          "ext": [
+            45.1,
+            118.6,
+            13.7
+          ],
+          "tris": 11016,
+          "vol_cm3": 17.26,
+          "sv_ratio": 0.98,
+          "tiny_tris": 931,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate19_03",
+          "name": "head_visor_front.stl",
+          "plate": "Plate19",
+          "stl_url": "plate_parts/Plate19_03_head_visor_front.stl",
+          "bed_pos": [
+            147.21,
+            84.06,
+            0.0
+          ],
+          "ext": [
+            54.6,
+            64.0,
+            18.0
+          ],
+          "tris": 4316,
+          "vol_cm3": 10.01,
+          "sv_ratio": 0.93,
+          "tiny_tris": 91,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate19_04",
+          "name": "torso_cosmetic_fixed_waist_trim.stl",
+          "plate": "Plate19",
+          "stl_url": "plate_parts/Plate19_04_torso_cosmetic_fixed_waist_trim.stl",
+          "bed_pos": [
+            215.43,
+            83.72,
+            0.0
+          ],
+          "ext": [
+            61.8,
+            63.3,
+            10.5
+          ],
+          "tris": 1536,
+          "vol_cm3": 3.02,
+          "sv_ratio": 1.52,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate19_05",
+          "name": "torso_slate_waist_pt2.stl",
+          "plate": "Plate19",
+          "stl_url": "plate_parts/Plate19_05_torso_slate_waist_pt2.stl",
+          "bed_pos": [
+            15.89,
+            192.31,
+            0.0
+          ],
+          "ext": [
+            12.5,
+            23.3,
+            2.7
+          ],
+          "tris": 84,
+          "vol_cm3": 0.72,
+          "sv_ratio": 0.99,
+          "tiny_tris": 0,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate19_06",
+          "name": "torso_slate_waist_pt3.stl",
+          "plate": "Plate19",
+          "stl_url": "plate_parts/Plate19_06_torso_slate_waist_pt3.stl",
+          "bed_pos": [
+            41.1,
+            192.31,
+            0.0
+          ],
+          "ext": [
+            18.0,
+            23.3,
+            2.7
+          ],
+          "tris": 272,
+          "vol_cm3": 0.69,
+          "sv_ratio": 1.4,
+          "tiny_tris": 13,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate19_07",
+          "name": "torso_slate_waist_pt1.stl",
+          "plate": "Plate19",
+          "stl_url": "plate_parts/Plate19_07_torso_slate_waist_pt1.stl",
+          "bed_pos": [
+            66.39,
+            191.91,
+            0.0
+          ],
+          "ext": [
+            12.6,
+            22.5,
+            4.8
+          ],
+          "tris": 524,
+          "vol_cm3": 1.35,
+          "sv_ratio": 0.65,
+          "tiny_tris": 204,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate19_08",
+          "name": "torso_blue_chest_indicator.stl",
+          "plate": "Plate19",
+          "stl_url": "plate_parts/Plate19_08_torso_blue_chest_indicator.stl",
+          "bed_pos": [
+            84.29,
+            188.17,
+            0.0
+          ],
+          "ext": [
+            3.2,
+            15.0,
+            1.1
+          ],
+          "tris": 148,
+          "vol_cm3": 0.04,
+          "sv_ratio": 3.05,
+          "tiny_tris": 35,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "Thin (S/V 3.1)"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate20",
+      "filename": "Plate20_Q1_White_Feet_Uppers_PLA_2pcs.3mf",
+      "title": "Plate20 Q1 White Feet Uppers PLA 2pcs",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 57.02,
+      "print_time": "4h 19m 36s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate20_01",
+          "name": "foot_L_white_upper.stl",
+          "plate": "Plate20",
+          "stl_url": "plate_parts/Plate20_01_foot_L_white_upper.stl",
+          "bed_pos": [
+            101.33,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            37.3,
+            116.2,
+            43.7
+          ],
+          "tris": 21990,
+          "vol_cm3": 27.43,
+          "sv_ratio": 0.57,
+          "tiny_tris": 3997,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "3997 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        },
+        {
+          "id": "Plate20_02",
+          "name": "foot_R_white_upper.stl",
+          "plate": "Plate20",
+          "stl_url": "plate_parts/Plate20_02_foot_R_white_upper.stl",
+          "bed_pos": [
+            154.67,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            37.3,
+            116.2,
+            43.7
+          ],
+          "tris": 21994,
+          "vol_cm3": 27.43,
+          "sv_ratio": 0.57,
+          "tiny_tris": 3994,
+          "comps": 1,
+          "watertight": true,
+          "winding_ok": true,
+          "auto_flags": [
+            "3994 tiny tris"
+          ],
+          "default_status": "ok",
+          "default_tags": [],
+          "default_note": "APPROVED (GREEN) \u2014 OK as-is in v133."
+        }
+      ]
+    },
+    {
+      "code": "Plate21",
+      "filename": "Plate21_Q1_White_TorsoFront_PLA_1pc.3mf",
+      "title": "Plate21 Q1 White TorsoFront PLA 1pc",
+      "material": "PLA",
+      "infill": "15%",
+      "walls": 3,
+      "filament_g": 99.44,
+      "print_time": "10h 26m 30s",
+      "warning": "",
+      "cached_slice": false,
+      "parts": [
+        {
+          "id": "Plate21_01",
+          "name": "torso_torso_0_front.stl",
+          "plate": "Plate21",
+          "stl_url": "plate_parts/Plate21_01_torso_torso_0_front.stl",
+          "bed_pos": [
+            128.0,
+            128.0,
+            0.0
+          ],
+          "ext": [
+            120.1,
+            161.5,
+            55.7
+          ],
+          "tris": 137412,
+          "vol_cm3": 52.16,
+          "sv_ratio": 1.37,
+          "tiny_tris": 52564,
+          "comps": 1,
+          "watertight": false,
+          "winding_ok": true,
+          "auto_flags": [
+            "Not watertight",
+            "52564 tiny tris"
+          ],
+          "default_status": "fix",
+          "default_tags": [
+            "Needs Modification"
+          ],
+          "default_note": "NEEDS MODIFICATION: Smooth LED-corner seam notch and clean internal micro-void bubbles from inward thickening."
+        }
+      ]
+    }
+  ],
+  "status_summary": {
+    "version": "v133",
+    "total_objects": 125,
+    "ok_green": 96,
+    "needs_modification_red": 29,
+    "pending": 0,
+    "fabrication_ready": false
+  }
+}

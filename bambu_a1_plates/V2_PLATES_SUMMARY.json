@@ -1,0 +1,233 @@
+[
+  {
+    "plate": "Plate01_V2_Chest_Pelvis_Cage_PETG_4pcs.3mf",
+    "material": "PETG",
+    "parts": 4,
+    "infill": "60%",
+    "walls": 5,
+    "min_gap_mm": 14.0,
+    "vol_cm3": 104.3,
+    "est_hours_approx": 5.3,
+    "size_kb": 1376.9
+  },
+  {
+    "plate": "Plate02_V2_Left_Leg_Carriers_PETG_2pcs.3mf",
+    "material": "PETG",
+    "parts": 2,
+    "infill": "60%",
+    "walls": 5,
+    "min_gap_mm": 16.0,
+    "vol_cm3": 34.8,
+    "est_hours_approx": 1.9,
+    "size_kb": 425.1
+  },
+  {
+    "plate": "Plate03_V2_Right_Leg_Carriers_PETG_2pcs.3mf",
+    "material": "PETG",
+    "parts": 2,
+    "infill": "60%",
+    "walls": 5,
+    "min_gap_mm": 16.0,
+    "vol_cm3": 34.9,
+    "est_hours_approx": 1.9,
+    "size_kb": 430.6
+  },
+  {
+    "plate": "Plate04_V2_Horns_Cranks_Tubes_PETG_26pcs.3mf",
+    "material": "PETG",
+    "parts": 26,
+    "infill": "100%",
+    "walls": 6,
+    "min_gap_mm": 12.0,
+    "vol_cm3": 9.0,
+    "est_hours_approx": 0.9,
+    "size_kb": 1251.3
+  },
+  {
+    "plate": "Plate05_V2_HipRoll_Gimbals_PETG_6pcs.3mf",
+    "material": "PETG",
+    "parts": 6,
+    "infill": "60%",
+    "walls": 5,
+    "min_gap_mm": 14.0,
+    "vol_cm3": 58.5,
+    "est_hours_approx": 3.1,
+    "size_kb": 421.0
+  },
+  {
+    "plate": "Plate06_V2_Clean_Feet_PETG_2pcs.3mf",
+    "material": "PETG",
+    "parts": 2,
+    "infill": "60%",
+    "walls": 5,
+    "min_gap_mm": 16.0,
+    "vol_cm3": 79.8,
+    "est_hours_approx": 4.1,
+    "size_kb": 336.8
+  },
+  {
+    "plate": "Plate07_V2_UpperBody_Motors_Neck_Forearms_PETG_10pcs.3mf",
+    "material": "PETG",
+    "parts": 10,
+    "infill": "60%",
+    "walls": 5,
+    "min_gap_mm": 12.0,
+    "vol_cm3": 95.4,
+    "est_hours_approx": 4.8,
+    "size_kb": 551.0
+  },
+  {
+    "plate": "Plate08_V2_Battery_Cartridge_Trim_PETG_4pcs.3mf",
+    "material": "PETG",
+    "parts": 4,
+    "infill": "40%",
+    "walls": 4,
+    "min_gap_mm": 12.0,
+    "vol_cm3": 29.2,
+    "est_hours_approx": 1.4,
+    "size_kb": 212.5
+  },
+  {
+    "plate": "Plate09_Q1_White_Head_Trim_PLA_2pcs.3mf",
+    "material": "PLA",
+    "parts": 2,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 14.0,
+    "vol_cm3": 42.8,
+    "est_hours_approx": 1.6,
+    "size_kb": 441.0
+  },
+  {
+    "plate": "Plate10_Q1_White_TorsoBack_Trim_PLA_2pcs.3mf",
+    "material": "PLA",
+    "parts": 4,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 10.0,
+    "vol_cm3": 59.2,
+    "est_hours_approx": 2.1,
+    "size_kb": 3879.8
+  },
+  {
+    "plate": "Plate11_Q1_White_UpperArms_PLA_8pcs.3mf",
+    "material": "PLA",
+    "parts": 8,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 9.0,
+    "vol_cm3": 45.8,
+    "est_hours_approx": 1.7,
+    "size_kb": 3618.5
+  },
+  {
+    "plate": "Plate12_Q1_White_Forearms_Fists_PLA_4pcs.3mf",
+    "material": "PLA",
+    "parts": 4,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 14.0,
+    "vol_cm3": 80.3,
+    "est_hours_approx": 2.8,
+    "size_kb": 1314.8
+  },
+  {
+    "plate": "Plate20_Q1_White_Feet_Uppers_PLA_2pcs.3mf",
+    "material": "PLA",
+    "parts": 2,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 16.0,
+    "vol_cm3": 54.9,
+    "est_hours_approx": 2.0,
+    "size_kb": 501.7
+  },
+  {
+    "plate": "Plate21_Q1_White_TorsoFront_PLA_1pc.3mf",
+    "material": "PLA",
+    "parts": 1,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 999.0,
+    "vol_cm3": 52.2,
+    "est_hours_approx": 1.9,
+    "size_kb": 1773.2
+  },
+  {
+    "plate": "Plate13_Q1_White_Pelvis_HipPitch_PLA_6pcs.3mf",
+    "material": "PLA",
+    "parts": 6,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 9.0,
+    "vol_cm3": 42.3,
+    "est_hours_approx": 1.6,
+    "size_kb": 529.7
+  },
+  {
+    "plate": "Plate14_Q1_White_HipRoll_Shells_PLA_4pcs.3mf",
+    "material": "PLA",
+    "parts": 4,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 12.0,
+    "vol_cm3": 20.2,
+    "est_hours_approx": 0.9,
+    "size_kb": 252.8
+  },
+  {
+    "plate": "Plate15_Q1_White_Thighs_Shins_L_PLA_4pcs.3mf",
+    "material": "PLA",
+    "parts": 5,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 9.0,
+    "vol_cm3": 48.1,
+    "est_hours_approx": 1.8,
+    "size_kb": 461.3
+  },
+  {
+    "plate": "Plate16_Q1_White_Thighs_Shins_R_PLA_4pcs.3mf",
+    "material": "PLA",
+    "parts": 5,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 9.0,
+    "vol_cm3": 47.9,
+    "est_hours_approx": 1.8,
+    "size_kb": 507.9
+  },
+  {
+    "plate": "Plate17_Q1_Grey_Shoulders_Pelvis_Hips_PLA_8pcs.3mf",
+    "material": "PLA",
+    "parts": 8,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 9.0,
+    "vol_cm3": 39.9,
+    "est_hours_approx": 1.5,
+    "size_kb": 640.0
+  },
+  {
+    "plate": "Plate18_Q1_Grey_Knees_Ankles_Forearms_PLA_12pcs.3mf",
+    "material": "PLA",
+    "parts": 12,
+    "infill": "15%",
+    "walls": 3,
+    "min_gap_mm": 12.0,
+    "vol_cm3": 56.3,
+    "est_hours_approx": 2.1,
+    "size_kb": 503.8
+  },
+  {
+    "plate": "Plate19_Q1_Trim_Waist_Soles_Visor_LED_PLA_6pcs.3mf",
+    "material": "PLA",
+    "parts": 8,
+    "infill": "20%",
+    "walls": 3,
+    "min_gap_mm": 10.0,
+    "vol_cm3": 50.3,
+    "est_hours_approx": 1.9,
+    "size_kb": 358.5
+  }
+]

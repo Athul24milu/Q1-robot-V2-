@@ -1,0 +1,132 @@
+{
+  "walk": {
+    "nom_20s": {
+      "ok": true,
+      "X": 4.57,
+      "pStd": 1.37,
+      "avgRoll": 3.44,
+      "avgRMS": 19.8,
+      "hpRMS": 31.9,
+      "kpRMS": 21.1,
+      "apRMS": 32.3,
+      "apPk": 85.8
+    },
+    "mu_0.40": {
+      "ok": true,
+      "X": 4.57,
+      "pStd": 1.37,
+      "avgRoll": 3.44,
+      "avgRMS": 19.8,
+      "hpRMS": 31.9,
+      "kpRMS": 21.1,
+      "apRMS": 32.3,
+      "apPk": 85.8
+    },
+    "push_fwd_+4N": {
+      "ok": true,
+      "X": 4.55,
+      "pStd": 2.34,
+      "avgRoll": 3.42,
+      "avgRMS": 20.1,
+      "hpRMS": 31.2,
+      "kpRMS": 22.4,
+      "apRMS": 34.1,
+      "apPk": 100.0
+    },
+    "push_bwd_-4N": {
+      "ok": true,
+      "X": 4.53,
+      "pStd": 2.64,
+      "avgRoll": 3.41,
+      "avgRMS": 20.4,
+      "hpRMS": 31.5,
+      "kpRMS": 23.7,
+      "apRMS": 33.2,
+      "apPk": 93.3
+    },
+    "push_lat_+6N": {
+      "ok": true,
+      "X": 4.49,
+      "pStd": 1.46,
+      "avgRoll": 3.53,
+      "avgRMS": 20.0,
+      "hpRMS": 32.5,
+      "kpRMS": 21.7,
+      "apRMS": 33.3,
+      "apPk": 90.8
+    },
+    "push_lat_-3N": {
+      "ok": true,
+      "X": 4.54,
+      "pStd": 1.61,
+      "avgRoll": 3.55,
+      "avgRMS": 20.0,
+      "hpRMS": 32.1,
+      "kpRMS": 21.8,
+      "apRMS": 32.9,
+      "apPk": 85.8
+    }
+  },
+  "falls": {
+    "SUPINE": {
+      "name": "SUPINE",
+      "ok": true,
+      "minZ": 273.0,
+      "maxTilt": 0.21,
+      "t_s": 8.3,
+      "avgRMS": 33.2,
+      "avgSat": 6.2,
+      "maxSat": 27.0,
+      "hpRMS": 30.0,
+      "kpRMS": 36.6
+    },
+    "LEFT_SIDE": {
+      "name": "LEFT_SIDE",
+      "ok": true,
+      "minZ": 273.0,
+      "maxTilt": 0.21,
+      "t_s": 10.9,
+      "avgRMS": 32.8,
+      "avgSat": 7.1,
+      "maxSat": 28.4,
+      "hpRMS": 29.8,
+      "kpRMS": 34.0
+    },
+    "RIGHT_SIDE": {
+      "name": "RIGHT_SIDE",
+      "ok": true,
+      "minZ": 273.0,
+      "maxTilt": 0.21,
+      "t_s": 10.9,
+      "avgRMS": 32.9,
+      "avgSat": 7.1,
+      "maxSat": 28.3,
+      "hpRMS": 26.6,
+      "kpRMS": 31.2
+    },
+    "PRONE_soft": {
+      "name": "PRONE_soft",
+      "ok": false,
+      "minZ": 28.1,
+      "maxTilt": 86.09,
+      "t_s": 12.8,
+      "avgRMS": 30.1,
+      "avgSat": 4.0,
+      "maxSat": 22.9,
+      "hpRMS": 45.3,
+      "kpRMS": 32.4
+    },
+    "PRONE_firm": {
+      "name": "PRONE_firm",
+      "ok": false,
+      "minZ": 28.1,
+      "maxTilt": 86.1,
+      "t_s": 12.8,
+      "avgRMS": 30.6,
+      "avgSat": 4.3,
+      "maxSat": 24.0,
+      "hpRMS": 45.8,
+      "kpRMS": 31.8
+    }
+  }
+}
